@@ -1,0 +1,28 @@
+.ak-article{font-family:Heebo,sans-serif;color:#15324D;max-width:800px;margin:0 auto;padding:0 32px 48px}
+.ak-article *{box-sizing:border-box}
+.ak-article .ak-breadcrumb{display:flex;flex-wrap:wrap;gap:8px;font-size:14px;line-height:1.7;padding:23px 0;color:#526172}
+.ak-article a{color:#15324D;text-underline-offset:5px}
+.ak-article .ak-breadcrumb a{text-decoration:none}
+.ak-article .ak-heading{padding:22px 0 12px}
+.ak-article h1{font-size:clamp(30px,3.6vw,41px);font-weight:600;line-height:1.35;letter-spacing:normal;margin:0 0 16px;color:#15324D}
+.ak-article .ak-subtitle{font-size:20px;line-height:1.65;color:#526172;margin:0 0 15px}
+.ak-article .ak-byline{font-size:14px;line-height:1.7;color:#526172;margin:0}
+.ak-article .ak-eyebrow{font-size:14px;line-height:1.7;color:#7F600D;font-weight:500;margin:0 0 12px}
+.ak-article h2{font-size:25px;font-weight:600;line-height:1.5;color:#15324D;margin:0 0 15px}
+.ak-article p,.ak-article li{font-size:18px;line-height:1.85;color:#526172}
+.ak-article p{margin:0 0 15px}
+.ak-article p:last-child{margin-bottom:0}
+.ak-article .ak-content section{padding:23px 0}
+.ak-article ul{padding-inline-start:24px;margin:12px 0 18px}
+.ak-article li{margin:0 0 10px;padding-inline-start:3px}
+.ak-article .ak-content .ak-example{background:#FFFFFF;border-radius:14px;padding:23px 25px;margin:12px 0}
+.ak-article .ak-content .ak-takeaway{border-top:1px solid #DCCBB3;margin-top:6px;padding-top:27px}
+.ak-article .ak-sources{border-top:1px solid #EAE6DF}
+.ak-article .ak-sources h2{font-size:21px}
+.ak-article .ak-sources p,.ak-article .ak-sources li{font-size:16px;line-height:1.8}
+.ak-article .ak-next{padding:27px 0 0;border-top:1px solid #DCCBB3}
+.ak-article .ak-next h2{font-size:23px}
+.ak-article .ak-actions{display:flex;align-items:center;gap:15px 23px;flex-wrap:wrap;margin-top:17px}
+.ak-article .ak-primary{display:inline-flex;align-items:center;justify-content:center;min-height:48px;border-radius:7px;padding:12px 20px;background:#15324D;color:#FFFFFF;text-decoration:none;font-size:16px;font-weight:500;line-height:1.5}
+.ak-article .ak-secondary{font-size:16px;min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:760px){.ak-article{padding:0 22px 35px}.ak-article .ak-heading{padding-top:12px}.ak-article h2{font-size:23px}.ak-article p,.ak-article li{font-size:17px;line-height:1.8}.ak-article .ak-subtitle{font-size:18px}.ak-article .ak-content section{padding:20px 0}.ak-article .ak-content .ak-example{padding:21px 20px}.ak-article .ak-sources p,.ak-article .ak-sources li{font-size:16px}.ak-article .ak-actions{gap:10px 20px}.ak-article .ak-primary{max-width:100%;white-space:normal;text-align:center}}

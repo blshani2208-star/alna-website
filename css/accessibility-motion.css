@@ -1,0 +1,10 @@
+/* No marketing copy or palette changes. */
+html[lang] #alna-complete-preview .aw-description{color:#1F364F}
+.ak-article .ak-content p a,.ak-article .ak-content li a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+body.alna-accessibility main nav[aria-label=breadcrumb],body.alna-accessibility main nav[aria-label=breadcrumb] a,body.alna-accessibility main nav[aria-label=breadcrumb] span{color:#526172!important}
+body.alna-legacy-report{--gold:#7F600D}
+body.alna-legacy-report .done small{color:#EDF1F5}
+#hero-content:focus-visible,#demo:focus-visible,main[tabindex="-1"]:focus-visible{outline:2px solid #7F600D;outline-offset:4px}
+#alna-complete-preview .ap-source-motion{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+#alna-complete-preview .ap-source-motion circle{fill:#7F600D}
+@media(prefers-reduced-motion:reduce){#alna-complete-preview .ap-source-motion{display:none}html{scroll-behavior:auto!important}}

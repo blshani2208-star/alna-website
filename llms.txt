@@ -1,12 +1,12 @@
 # ALNA Systems
 
-> ALNA develops organisational diagnosis and process improvement software for care, rehabilitation and social care organisations. The system is in development. Hebrew and English information are available.
+> ALNA combines professional expertise and technology for organisational diagnosis and process improvement in care, rehabilitation and social care organisations. Hebrew and English information are available.
 
 ## Product scope
 
 The initial stage focuses on one defined process: mapping the organisational context, connecting existing documents, operational data and staff questionnaire perspectives, examining possible explanations, and developing reasoned options for action. Outputs undergo professional review. Findings, hypotheses and missing information are distinguished.
 
-Subsequent implementation, measurement and learning cycles are a separate continuation under development, agreed explicitly. The aim is to update the map using observed changes; causal impact is not assumed. Example reports contain fictional data and are not client outcomes.
+Scope, measures and responsibilities for follow-up work are agreed explicitly. Observed changes do not by themselves establish causal impact. Example reports contain fictional data and are not client outcomes.
 
 ## Main pages
 - [Overview (he)](https://alnasystems.com/)

@@ -1,0 +1,11 @@
+/* Language direction and text fit only; approved palette, illustration and spacing remain. */
+#alna-complete-preview{direction:ltr;text-align:left}
+#alna-complete-preview .ap-pain-copy,#alna-complete-preview .ap-scene,#alna-complete-preview .ap-stage-copy,#alna-complete-preview .ac-heading,#alna-complete-preview .ac-case,#alna-complete-preview .as-service,#alna-complete-preview .ae-professional,#alna-complete-preview .ae-fit,#alna-complete-preview .ae-faq-item button,#alna-complete-preview .ae-answer,#alna-complete-preview .ae-layer-label{text-align:left}
+#alna-complete-preview .aw-caption{direction:ltr}
+#alna-complete-preview .ap-tabs button,#alna-complete-preview .aw-primary,#alna-complete-preview .aw-secondary,#alna-complete-preview .as-contact{white-space:normal}
+#alna-complete-preview .aw-nav{gap:22px}
+#alna-complete-preview .ae-layer-label{font-size:14px;line-height:1.5}
+#alna-complete-preview .ae-invitation h2,#alna-complete-preview .ae-faq h2,#alna-complete-preview .aw-copy{text-align:center}
+#alna-complete-preview .ae-answer{padding-inline:0 37px}
+#alna-complete-preview .ap-stage-copy{min-height:190px}
+@media(max-width:760px){#alna-complete-preview .aw-header .aw-primary{max-width:158px;text-align:center}#alna-complete-preview .ap-stage-copy{min-height:230px}#alna-complete-preview .ap-tabs{grid-template-columns:repeat(5,max-content);justify-content:space-between;gap:4px}#alna-complete-preview .ap-tabs button{font-size:12px;word-break:normal;overflow-wrap:normal}#alna-complete-preview .ae-layer-label{font-size:13px}#alna-complete-preview .ae-answer{padding-inline:0}#alna-complete-preview .aw-caption{gap:7px;flex-wrap:wrap}}

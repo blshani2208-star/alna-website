@@ -2,6 +2,16 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/sample-report.html",
+      "destination": "/sample-report-r04.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/sample-report.html",
+      "destination": "/sample-report-r04.html",
+      "permanent": true
+    },
+    {
       "source": "/site",
       "destination": "/",
       "permanent": true
