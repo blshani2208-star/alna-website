@@ -2,6 +2,16 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/privacy.html",
+      "destination": "/privacy-policy.html",
+      "permanent": true
+    },
+    {
+      "source": "/cookies.html",
+      "destination": "/privacy-policy.html",
+      "permanent": true
+    },
+    {
       "source": "/sample-report.html",
       "destination": "/sample-report-r04.html",
       "permanent": true
