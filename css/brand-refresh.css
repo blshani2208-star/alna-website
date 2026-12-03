@@ -1,0 +1,15 @@
+/* Selected ALNA brand palette. No content or tracking changes. */
+:root{--alna-cream:#FAF8F2;--alna-blue:#214669;--alna-gold:#D4A017;--navy:#214669;--cream:#FAF8F2}
+html,body{background:#FAF8F2;color:#214669}
+#alna-complete-preview{--cream:#FAF8F2;--navy:#214669;--gold:#D4A017;background:#FAF8F2;color:#214669;padding:0!important}
+.af-header{background:#FAF8F2;color:#214669;border-radius:0;border:0;border-bottom:1px solid #21466918;box-shadow:none}
+.af-home img{mix-blend-mode:normal;filter:none;width:164px;height:auto}
+.af-cta,a.cta-btn-primary,a.alna-button:not(.secondary),a.mobile-nav-cta{background:#D4A017!important;color:#214669!important;border-color:#D4A017!important}
+.af-nav a,.af-menu{color:#214669}
+.af-nav{background:#FAF8F2}
+@media(max-width:1050px){.af-nav{background:#FAF8F2}.af-nav.is-open{display:flex!important}.af-home img{width:120px;height:auto}}
+@media(max-width:350px){.af-home img{width:100px}}
+/* Meaning-bearing gold labels need the darker accessible gold on cream. */
+.eyebrow,.kicker{color:#7F600D}
+#cookie-banner a,.cookie-banner a{color:#D4A017}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}

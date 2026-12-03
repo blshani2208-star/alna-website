@@ -44,11 +44,11 @@
 }
 
 :root {
-  --navy: #0F1D2E;
-  --navy-light: #1F364F;
+  --navy: #214669;
+  --navy-light: #214669;
   --gold: #D4A017;
   --gold-dark: #7f600d;
-  --cream: #F5F1EA;
+  --cream: #FAF8F2;
   --tan: #DCCBB3;
   --neutral: #EAE6DF;
 }
@@ -188,8 +188,8 @@ a:focus-visible, button:focus-visible {
   color: #273545 !important; border-radius: 7px; font-size: 14px !important;
   font-weight: 600 !important; line-height: 1.25; white-space: nowrap;
 }
-a.language-option:hover { background: #F5F1EA; color: #0F1D2E !important; }
-.language-option.is-current { background: #F5F1EA; color: #0F1D2E !important; }
+a.language-option:hover { background: #FAF8F2; color: #214669 !important; }
+.language-option.is-current { background: #FAF8F2; color: #214669 !important; }
 .language-check { color: #7f600d; font-weight: 800; }
 
 /* ---- mobile navigation ---- */

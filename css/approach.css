@@ -1,19 +1,19 @@
-.alna-approach{color:#15324D;font-family:Heebo,sans-serif}
+.alna-approach{color:#214669;font-family:Heebo,sans-serif}
 .alna-approach .alna-wrap{max-width:1080px;padding-block:0}
 .alna-approach p{font-size:18px;line-height:1.85;color:#526172;margin:0 0 17px}
 .alna-approach h1{font-size:clamp(30px,3.5vw,43px);line-height:1.35;font-weight:600;max-width:940px;margin:0 0 25px}
-.alna-approach h2{font-size:31px;line-height:1.4;font-weight:600;margin:0 0 21px;color:#15324D}
-.alna-approach h3{font-size:22px;line-height:1.5;font-weight:600;margin:0 0 10px;color:#15324D}
+.alna-approach h2{font-size:31px;line-height:1.4;font-weight:600;margin:0 0 21px;color:#214669}
+.alna-approach h3{font-size:22px;line-height:1.5;font-weight:600;margin:0 0 10px;color:#214669}
 .alna-approach .approach-eyebrow{font-size:14px;font-weight:600;color:#7F600D;margin-bottom:15px}
 .alna-approach section{padding-block:49px}
 .alna-approach .approach-intro{padding-block:55px 44px}
 .alna-approach .approach-intro p{max-width:900px}
-.alna-approach .approach-lead{font-size:23px;line-height:1.6;color:#15324D;font-weight:500;margin-bottom:21px}
+.alna-approach .approach-lead{font-size:23px;line-height:1.6;color:#214669;font-weight:500;margin-bottom:21px}
 .alna-approach .approach-example,.alna-approach .approach-research{background:#FFFFFF}
 .alna-approach .approach-example-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px}
 .alna-approach .approach-principle-list{display:grid;grid-template-columns:repeat(3,1fr);gap:35px;margin-top:30px}
 .alna-approach .approach-principle-list p{font-size:17px;margin:0}
-.alna-approach .approach-methods{background:#15324D}
+.alna-approach .approach-methods{background:#214669}
 .alna-approach .approach-methods h2,.alna-approach .approach-methods h3{color:#FFFFFF}
 .alna-approach .approach-methods p{color:#EDF1F5}
 .alna-approach .approach-methods .approach-eyebrow{color:#E6C481}
@@ -24,7 +24,7 @@
 .alna-approach .approach-lenses span{font-size:14px;color:#E6C481;line-height:1.7}
 .alna-approach .approach-research-list>div{display:grid;grid-template-columns:.7fr 1.3fr;gap:45px;padding:23px 0;border-bottom:1px solid #EAE6DF}
 .alna-approach .approach-research-list p{font-size:17px;margin:0}
-.alna-approach a{color:#15324D;text-underline-offset:4px}
+.alna-approach a{color:#214669;text-underline-offset:4px}
 .alna-approach .approach-sources{margin-top:23px;max-width:960px}
 .alna-approach .approach-sources summary{font-size:17px;font-weight:500;padding-block:12px;min-height:44px}
 .alna-approach .approach-sources p,.alna-approach .approach-sources li{font-size:16px;color:#526172;line-height:1.8}
@@ -32,10 +32,10 @@
 .alna-approach .approach-sources li{margin-bottom:9px}
 .alna-approach .approach-end p{max-width:850px}
 .alna-approach .approach-end h3{margin-top:25px}
-.alna-approach .alna-button{background:#15324D;color:#FFFFFF;max-width:100%;white-space:normal}
+.alna-approach .alna-button{background:#214669;color:#FFFFFF;max-width:100%;white-space:normal}
 .alna-approach .approach-report-link{display:inline-flex;margin-inline-start:24px;padding-block:12px;font-size:16px}
 #alna-complete-preview .ac-full-report{display:flex;align-items:center;flex-wrap:wrap;gap:11px 23px;margin:23px 0 0;font-size:15px;line-height:1.7}
-#alna-complete-preview .ac-full-report a{color:#15324D;text-underline-offset:5px;font-family:Heebo,sans-serif}
+#alna-complete-preview .ac-full-report a{color:#214669;text-underline-offset:5px;font-family:Heebo,sans-serif}
 #alna-complete-preview .ac-full-report .ac-pdf{font-size:14px;color:#526172}
 @media(max-width:760px){.alna-approach section{padding-block:33px}.alna-approach .approach-intro{padding-block:32px}.alna-approach p{font-size:17px;line-height:1.8}.alna-approach .approach-lead{font-size:21px}.alna-approach h2{font-size:27px}.alna-approach h3{font-size:21px}.alna-approach .approach-example-grid,.alna-approach .approach-principle-list,.alna-approach .approach-lenses,.alna-approach .approach-research-list>div{grid-template-columns:1fr;gap:14px}.alna-approach .approach-principle-list{gap:25px}.alna-approach .approach-lenses{gap:0}.alna-approach .approach-lenses>div{padding-block:22px}.alna-approach .approach-research-list>div{padding-block:20px;gap:4px}.alna-approach .approach-report-link{display:flex;margin-inline-start:0;margin-top:6px}#alna-complete-preview .ac-full-report a{min-height:44px;display:inline-flex;align-items:center}}
 
