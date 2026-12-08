@@ -1,0 +1,18 @@
+{
+  "approvedBy": "User",
+  "approvalDate": "2026-12-08",
+  "pdf": "ALNA-One-Pager-HE.pdf",
+  "pdfSha256": "6ef3fc273986066ef23b83d430ec78e21166328b977424cded7f9be6e3e05b92",
+  "source": "build.py",
+  "language": "he-IL",
+  "pages": 1,
+  "words": 235,
+  "branding": {
+    "blue": "#214669",
+    "cream": "#FAF8F2",
+    "gold": "#D4A017"
+  },
+  "reviewedArtifact": "C:\\ALNA-Work\\artifacts\\ALNA-ONE-PAGER-FINAL-REVIEW-R01-20261208",
+  "sent": false,
+  "websiteContentChanged": false
+}
