@@ -1,0 +1,4 @@
+reportlab
+python-bidi
+pypdfium2
+pypdf
