@@ -13,3 +13,8 @@
 - This handoff and current site audit: `C:/ALNA-Work/artifacts/ALNA-ONEPAGER-APPROVED-SAVE-AND-SITE-AUDIT-R01-20261208/`.
 
 Future website updates start from current main, preserve an exact backup, and keep content changes separate from document/source management. Current SEO/GEO recommendations require content review; this save does not publish them.
+
+
+## Pending document successor — 2026-12-09
+
+The user approved the shortened hero preview in PR #6, commit8577f75996955cdcddf7fbf185b43b706a8a689a; it is not yet published. The One Pager alignment is under review on review/onepager-hero-alignment-20261209, built from current main. Its editable source is docs/one-pager/build.py on that branch. Its PDF is pending user review and must not be treated as approved for distribution. Previous approved main PDF/source remain preserved. This document-only branch changes no public website files. After an approved merge, use latest main for subsequent updates.
