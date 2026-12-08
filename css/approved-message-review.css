@@ -1,0 +1,16 @@
+/* Local review successor. Original brand assets and other sections preserved. */
+#alna-complete-preview #brand-hero h1,
+#alna-complete-preview #brand-hero .hero-pain { font-weight: 500; }
+#alna-complete-preview #brand-hero .aw-description { font-weight: 400; }
+#alna-complete-preview #brand-hero .aw-description + .aw-description { margin-top: 16px; }
+@media (min-width: 1000px) {
+  #alna-complete-preview #brand-hero h1 { grid-row: 2 / 5; }
+  #alna-complete-preview #brand-hero .aw-description + .aw-description { grid-row: 4; }
+  #alna-complete-preview #brand-hero .aw-actions { grid-row: 5; }
+}
+#alna-complete-preview .ae-expertise .ae-professional p + p { margin-top: 14px; }
+@media (max-width: 736px) {
+  html[dir="rtl"] #alna-complete-preview #brand-hero .bh-copy { text-align: right; }
+  html[dir="rtl"] #alna-complete-preview #brand-hero .aw-actions { justify-content: flex-start; }
+  #alna-complete-preview #brand-hero .aw-description { line-height: 1.8; }
+}
