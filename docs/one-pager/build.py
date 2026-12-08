@@ -3,7 +3,8 @@ import sys,json,hashlib
 R=Path(__file__).parent
 PREV=R
 BR=R
-(R/'evidence').mkdir(exist_ok=True)
+O=R;E=R/'evidence'
+O.mkdir(parents=True,exist_ok=True);E.mkdir(exist_ok=True)
 from bidi.algorithm import get_display
 from reportlab.pdfgen import canvas
 from reportlab.pdfbase import pdfmetrics
@@ -16,8 +17,8 @@ from pypdf import PdfReader
 for name in ['Heebo','HeeboMedium']:
  pdfmetrics.registerFont(TTFont(name,str(PREV/'fonts'/f'{name}.ttf')))
 CREAM='#FAF8F2';BLUE='#214669';GOLD='#D4A017';MUTED='#526172';DG='#7F600D'
-P=R/'ALNA-One-Pager-HE.pdf'
-c=canvas.Canvas(str(P),pagesize=(595.276,841.89));c.setTitle('ALNA | תמונה ארגונית, החלטות ולמידה');c.setAuthor('ALNA Systems');c._doc.Catalog.Lang=PDFString('he-IL')
+P=O/'ALNA-One-Pager-HE.pdf'
+c=canvas.Canvas(str(P),pagesize=(595.276,841.89));c.setTitle('ALNA | תמונה ארגונית, החלטות ולמידה');c.setAuthor('ALNA Systems');c.setCreator('ALNA Systems');c._doc.Catalog.Lang=PDFString('he-IL')
 boxes=[];copy=[]
 def rect(x,y,w,h,color,r=0):
  c.setFillColor(HexColor(color));c.roundRect(x,y,w,h,r,fill=1,stroke=0)
@@ -42,9 +43,11 @@ text('להבין. לשנות. ללמוד.',795,11,right=210,width=166)
 text('לארגוני טיפול, שיקום ורווחה',774,10,color=MUTED,right=210,width=166)
 text('עוד ישיבה. עוד החלטה.',738,27,'HeeboMedium')
 text('ומה באמת משתנה בשטח?',702,27,'HeeboMedium')
-text('ממידע לתובנות. מתובנות להחלטות.',670,16,'HeeboMedium')
-text('הצוותים מתאמצים. הדחוף עדיין מנהל את היום.',643,14,'HeeboMedium')
-para('יש נתונים, יש ניסיון ויש החלטות. אבל מה נכון לשנות קודם? ומה מכל מה שכבר ניסיתם באמת עזר? בלי תמונה משותפת, קשה לצאת מהסבב הבא של כיבוי השריפות.',620,11.5,18)
+text('הצוותים מתאמצים. הדחוף עדיין מנהל את היום.',670,14,'HeeboMedium')
+text('בתוך העומס מתקבלות החלטות בכל יום. אבל איפה נכון להשקיע את המאמץ?',648,11.5)
+text('ואיך יודעים אם השינויים שכבר ניסיתם עזרו?',630,11.5)
+text('ALNA מחברת נתונים, מסמכים וידע מהשטח לתמונה משותפת ולצעדים מנומקים.',610,11.5)
+text('כל זאת בשילוב מערכת טכנולוגית וליווי מקצועי.',592,11.5)
 rect(44,531,507,51,'#FFFFFF',9)
 for right,label,sub in [(534,'רשימות המתנה','שלא מתקצרות'),(365,'עומס ותיאום','כשהדחוף מנהל את היום'),(196,'רצף הטיפול','כשהמידע והאחריות לא עוברים')]:
  text(label,561,12,'HeeboMedium',right=right,width=152)
@@ -57,8 +60,8 @@ text('בהמשך, לבחירתכם: מנוי מערכת וליווי מקצוע�
 para('מתכננים את הצעד שנבחר, עוקבים אחר היישום ובוחנים מה השתנה. בכל מחזור משתמשים במה שכבר נלמד כדי להחליט מה לשמר ומה להתאים.',378,11,17,color='#FFFFFF',right=531,width=467)
 text('איך מתחילים',338,11,'HeeboMedium',color=DG)
 text('מתחילים בסוגיה אחת שחשוב לכם לקדם.',316,15,'HeeboMedium')
-para('בוחרים יחד את המיקוד, מחברים מידע קיים עם הידע של הצוותים והמנהלים ומגבשים צעדים שמתאימים למציאות הארגונית.',294,11.5,18)
-para('אבחון ממוקד עד 10 ימי עסקים לאחר קבלת המידע שסוכם ובהתאם להיקף. נדרשים שאלון קצר, מסמכים קיימים ותיאום מקצועי עם הארגון.',250,10.5,16,color=MUTED)
+para('בוחרים יחד את המיקוד ואת המידע שנדרש. הארגון מביא מסמכים קיימים, ידע מהשטח ואשת קשר לתיאום, ובוחן איתנו את הממצאים וצעדי הפעולה.',294,11.5,18)
+para('האבחון נמשך עד 10 ימי עסקים לאחר קבלת המידע שסוכם ובהתאם להיקף. שאלון קצר נשלח למשתתפים שנבחר יחד.',250,10.5,16,color=MUTED)
 rect(44,91,507,123,'#FFFFFF',10)
 c.drawImage(ImageReader(str(R/'assets/founder.jpg')),475,141,width=62,height=56,preserveAspectRatio=True,mask='auto')
 text('שני שמשיאן | מייסדת ALNA',193,12,'HeeboMedium',right=454,width=389)
@@ -70,8 +73,8 @@ c.linkURL('https://calendly.com/alna-insights',(335,44,551,78),relative=0)
 c.setFillColor(HexColor(BLUE));c.setFont('Heebo',10);c.drawString(44,64,'alnasystems.com');c.drawString(44,46,'alna.insights@gmail.com')
 c.linkURL('https://alnasystems.com/',(44,60,160,75),relative=0);c.linkURL('mailto:alna.insights@gmail.com',(44,42,199,57),relative=0)
 c.showPage();c.save()
-doc=pdfium.PdfDocument(str(P));doc[0].render(scale=2).to_pil().save(R/'preview.png')
+doc=pdfium.PdfDocument(str(P));doc[0].render(scale=2).to_pil().save(O/'preview.png')
 reader=PdfReader(P);assert len(reader.pages)==1 and len(reader.pages[0]['/Annots'])==3
-(R/'copy-he.txt').write_text('\n'.join(copy),encoding='utf-8')
-(R/'evidence/onepager-qa.json').write_text(json.dumps({'pages':1,'fonts':['Heebo 400','Heebo 500'],'links':3,'wordCount':len(' '.join(copy).split()),'boxes':boxes,'sha256':hashlib.sha256(P.read_bytes()).hexdigest(),'status':'review only; not sent'},ensure_ascii=False,indent=2),encoding='utf-8')
+(O/'copy-he.txt').write_text('\n'.join(copy),encoding='utf-8')
+(E/'onepager-qa.json').write_text(json.dumps({'pages':1,'fonts':['Heebo 400','Heebo 500'],'links':3,'wordCount':len(' '.join(copy).split()),'boxes':boxes,'sha256':hashlib.sha256(P.read_bytes()).hexdigest(),'status':'review only; not sent'},ensure_ascii=False,indent=2),encoding='utf-8')
 print(json.dumps({'pdf':str(P),'pages':1,'words':len(' '.join(copy).split())},ensure_ascii=False))
