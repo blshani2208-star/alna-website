@@ -4,9 +4,10 @@
 #alna-complete-preview #brand-hero .aw-description { font-weight: 400; }
 #alna-complete-preview #brand-hero .aw-description + .aw-description { margin-top: 16px; }
 @media (min-width: 1000px) {
-  #alna-complete-preview #brand-hero h1 { grid-row: 2 / 5; }
-  #alna-complete-preview #brand-hero .aw-description + .aw-description { grid-row: 4; }
-  #alna-complete-preview #brand-hero .aw-actions { grid-row: 5; }
+  #alna-complete-preview #brand-hero .aw-description { grid-row: 2; }
+  #alna-complete-preview #brand-hero h1 { grid-row: 2 / 4; }
+  #alna-complete-preview #brand-hero .aw-description + .aw-description { grid-row: 3; }
+  #alna-complete-preview #brand-hero .aw-actions { grid-row: 4; }
 }
 #alna-complete-preview .ae-expertise .ae-professional p + p { margin-top: 14px; }
 @media (max-width: 736px) {
