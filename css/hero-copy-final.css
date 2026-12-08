@@ -1,0 +1,15 @@
+/* Approved bilingual hero copy only. Existing site sections are unchanged. */
+#alna-complete-preview #brand-hero h1 { font-weight: 500; }
+#alna-complete-preview #brand-hero .aw-description { font-weight: 400; }
+#alna-complete-preview #brand-hero .aw-description + .aw-description { margin-top: 16px; }
+@media (min-width: 1000px) {
+  #alna-complete-preview #brand-hero .aw-description { grid-row: 2; }
+  #alna-complete-preview #brand-hero h1 { grid-row: 2 / 4; }
+  #alna-complete-preview #brand-hero .aw-description + .aw-description { grid-row: 3; }
+  #alna-complete-preview #brand-hero .aw-actions { grid-row: 4; }
+}
+@media (max-width: 736px) {
+  html[dir="rtl"] #alna-complete-preview #brand-hero .bh-copy { text-align: right; }
+  html[dir="rtl"] #alna-complete-preview #brand-hero .aw-actions { justify-content: flex-start; }
+  #alna-complete-preview #brand-hero .aw-description { line-height: 1.8; }
+}
