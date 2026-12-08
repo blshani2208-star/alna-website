@@ -10,7 +10,7 @@
 
 ## Updating
 
-1. Start from the latest `main` in `blshani2208-star/alna-website`.
+1. While PR #5 is awaiting its explicit merge approval, the approved document lives on branch `docs/approved-onepager-20261208` in `blshani2208-star/alna-website`. Start document edits from that branch. After PR #5 is merged, start from latest `main`. Website changes always start from current `main`.
 2. Preserve the approved PDF before changing `build.py`.
 3. Install `requirements.txt` in an isolated Python environment and run `python build.py`.
 4. The build writes the PDF, `copy-he.txt`, `preview.png` and `evidence/onepager-qa.json` in this folder. Inspect the rendered page; verify one page, RTL, links and matching website messages.
