@@ -14,3 +14,10 @@
   html[dir="rtl"] #alna-complete-preview #brand-hero .aw-actions { justify-content: flex-start; }
   #alna-complete-preview #brand-hero .aw-description { line-height: 1.8; }
 }
+
+/* Browser finding: old preview gutters clipped the public page at 390px. */
+html #alna-complete-preview > .alna-next-sections,
+html #alna-complete-preview > .ac-case,
+html #alna-complete-preview > .as-service,
+html #alna-complete-preview > .ae-ending { margin-inline: 0; }
+html[lang="en"] #alna-complete-preview .as-heading { text-align: left; }
