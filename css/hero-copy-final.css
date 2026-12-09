@@ -1,6 +1,6 @@
 /* Approved bilingual hero copy only. Existing site sections are unchanged. */
 #alna-complete-preview #brand-hero h1 { font-weight: 500; }
-#alna-complete-preview #brand-hero .aw-description { font-weight: 400; }
+#alna-complete-preview #brand-hero .aw-description { font-weight: 450; }
 #alna-complete-preview #brand-hero .aw-description + .aw-description { margin-top: 16px; }
 @media (min-width: 1000px) {
   #alna-complete-preview #brand-hero .aw-description { grid-row: 2; }
@@ -12,4 +12,16 @@
   html[dir="rtl"] #alna-complete-preview #brand-hero .bh-copy { text-align: right; }
   html[dir="rtl"] #alna-complete-preview #brand-hero .aw-actions { justify-content: flex-start; }
   #alna-complete-preview #brand-hero .aw-description { line-height: 1.8; }
+}
+
+/* Hero visual refinement: retain brand and artwork, bring explanation closer. */
+@media (min-width:1000px) {
+  #alna-complete-preview #brand-hero .bh-copy { max-width:1180px; grid-template-columns:fit-content(42%) minmax(0,1fr); column-gap:clamp(32px,3vw,48px); }
+  #alna-complete-preview #brand-hero .aw-description { font-size:clamp(18px,1.35vw,20px); line-height:1.7; color:#214669; }
+}
+@media (min-width:737px) and (max-width:999px) {
+  #alna-complete-preview #brand-hero .aw-description { font-size:18px; line-height:1.75; }
+}
+@media (max-width:736px) {
+  #alna-complete-preview #brand-hero .aw-description { font-size:16px; line-height:1.75; }
 }
