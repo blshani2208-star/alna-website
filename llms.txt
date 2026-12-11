@@ -1,6 +1,6 @@
 # ALNA Systems
 
-> ALNA combines professional expertise and technology for organisational diagnosis and process improvement in care, rehabilitation and social care organisations. Hebrew and English information are available.
+> ALNA is a system for diagnosing and improving processes in nonprofits and in care, rehabilitation and social care organisations in Israel. It connects existing data, documents and an anonymous staff questionnaire, so a manager can see what is really behind a recurring problem (waiting lists, continuity of care, staff load), choose what to change first from a documented library of courses of action, and check it against a success measure and red lines set in advance. Built by a social worker and therapist. Works with organisational consultants, who review and approve every recommendation. Hebrew and English information are available.
 
 ## Product scope
 
@@ -10,6 +10,7 @@ Scope, measures and responsibilities for follow-up work are agreed explicitly. O
 
 ## Main pages
 - [Overview (he)](https://alnasystems.com/)
+- [For organisational consultants: trial and launch pricing (he)](https://alnasystems.com/consultants.html)
 - [Initial diagnosis and subsequent learning (he)](https://alnasystems.com/process-improvement.html)
 - [Evidence and professional review (he)](https://alnasystems.com/how-alna-thinks.html)
 - [Conversation prompts for fit (he)](https://alnasystems.com/fit-check.html)
