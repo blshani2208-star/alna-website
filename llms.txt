@@ -1,26 +1,36 @@
 # ALNA Systems
 
-> ALNA is a system for diagnosing and improving processes in nonprofits and in care, rehabilitation and social care organisations in Israel. It connects existing data, documents and an anonymous staff questionnaire, so a manager can see what is really behind a recurring problem (waiting lists, continuity of care, staff load), choose what to change first from a documented library of courses of action, and check it against a success measure and red lines set in advance. Built by a social worker and therapist. Works with organisational consultants, who review and approve every recommendation. Hebrew and English information are available.
+> ALNA is a system for diagnosing and improving processes in nonprofits and in care, rehabilitation and welfare organizations in Israel. It connects existing data, documents and an anonymous staff questionnaire, so a manager can see what is really behind a recurring problem (waiting lists, continuity of care, staff workload), choose what to change first from a documented library of courses of action, and check it against a success measure and red lines set in advance. Founded by Shani Shimshian, a social worker and therapist. A supporting consultant (an organizational consultant or social worker who knows nonprofits) reviews and approves every recommendation. Site in Hebrew and English.
 
-## Product scope
+## What ALNA does
+- Starts with one process that keeps getting stuck, such as a waiting list, a handover between services or staff workload.
+- Connects existing data and documents with what staff and management see on the ground. The staff questionnaire is anonymous, and reports contain no quotes.
+- Separates findings, possible explanations and missing information.
+- Chooses recommendations from a library of documented courses of action that connects research with field experience. Each recommendation states what was found at the organization, what is known from research and practice, and what it does not solve.
+- Sets a success measure and red lines in advance, and returns to check them on an agreed date. Alerts when a measure crosses a red line are coming soon.
+- AI helps organize and word explanations, and never invents facts about the organization. People make the decisions.
 
-The initial stage focuses on one defined process: mapping the organisational context, connecting existing documents, operational data and staff questionnaire perspectives, examining possible explanations, and developing reasoned options for action. Outputs undergo professional review. Findings, hypotheses and missing information are distinguished.
+## Who it is for
+- Managers of nonprofits and care, rehabilitation and welfare organizations.
+- Organizational consultants and professionals who support nonprofits (trial opening at the end of December 2026).
 
-Scope, measures and responsibilities for follow-up work are agreed explicitly. Observed changes do not by themselves establish causal impact. Example reports contain fictional data and are not client outcomes.
+## Contact
+- Email: hello@alnasystems.com
+- Intro call: https://calendly.com/alna-insights
 
 ## Main pages
-- [Overview (he)](https://alnasystems.com/)
-- [For organisational consultants: trial and launch pricing (he)](https://alnasystems.com/consultants.html)
-- [Initial diagnosis and subsequent learning (he)](https://alnasystems.com/process-improvement.html)
-- [Evidence and professional review (he)](https://alnasystems.com/how-alna-thinks.html)
-- [Conversation prompts for fit (he)](https://alnasystems.com/fit-check.html)
-- [Founder and approach (he)](https://alnasystems.com/about.html)
-- [Fictional example report (he)](https://alnasystems.com/sample-report.html)
-- [Professional knowledge (he)](https://alnasystems.com/knowledge-hub.html)
-- [Overview (en)](https://alnasystems.com/en/)
-- [Initial diagnosis and subsequent learning (en)](https://alnasystems.com/en/process-improvement.html)
-- [Evidence and professional review (en)](https://alnasystems.com/en/how-alna-thinks.html)
-- [Conversation prompts for fit (en)](https://alnasystems.com/en/fit-check.html)
-- [Founder and approach (en)](https://alnasystems.com/en/about.html)
-- [Fictional example report (en)](https://alnasystems.com/en/sample-report.html)
-- [Professional knowledge (en)](https://alnasystems.com/en/knowledge-hub.html)
+- [Home (he)](https://alnasystems.com/)
+- [Home (en)](https://alnasystems.com/en/)
+- [Our approach and the library of courses of action (he)](https://alnasystems.com/how-alna-thinks.html)
+- [Our approach and the library of courses of action (en)](https://alnasystems.com/en/how-alna-thinks.html)
+- [For consultants: trial and launch pricing (he)](https://alnasystems.com/consultants.html)
+- [For consultants: trial and launch pricing (en)](https://alnasystems.com/en/consultants.html)
+- [The first diagnosis (he)](https://alnasystems.com/process-improvement.html)
+- [The first diagnosis (en)](https://alnasystems.com/en/process-improvement.html)
+- [Is it a fit? (he)](https://alnasystems.com/fit-check.html)
+- [Is it a fit? (en)](https://alnasystems.com/en/fit-check.html)
+- [About: our story (he)](https://alnasystems.com/about.html)
+- [About: our story (en)](https://alnasystems.com/en/about.html)
+- [Knowledge hub (he)](https://alnasystems.com/knowledge-hub.html)
+- [Knowledge hub (en)](https://alnasystems.com/en/knowledge-hub.html)
+- [Sample report, synthetic data, not a real client (he)](https://alnasystems.com/sample-report-r04.html)
