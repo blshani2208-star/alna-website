@@ -448,3 +448,7 @@ footer.site .fbot span{display:flex;flex-wrap:wrap;gap:16px}
 .hero h1{color:var(--blue)}
 .hero h1 span{color:var(--blue)}
 .hero h1 mark{color:inherit;background:linear-gradient(transparent 68%,color-mix(in srgb,var(--gold) 55%,transparent) 68% 92%,transparent 92%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .08em}
+
+#library .libintro{font-size:18px;line-height:1.75;color:#526172;max-width:760px;margin:0 0 28px}
+#library .libmore{margin-top:22px;font-weight:700}
+#library .libmore a{color:#7F600D;text-decoration:none;border-bottom:2px solid #D4A017}
