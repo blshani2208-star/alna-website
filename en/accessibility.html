@@ -63,18 +63,12 @@
 }</script><link rel="stylesheet" href="../css/final-polish.css"><link rel="stylesheet" href="../css/accessibility-motion.css"></head>
 <body class="alna-accessibility">
 <a class="skip-link" href="#main">Skip to main content</a>
-<header class="top-bar">
-  <div class="top-bar-inner">
-    <a class="back-link" href="index.html">
-      <picture>
-        <source srcset="../assets/img/alna-wordmark.svg" type="image/svg+xml">
-        <img src="../assets/img/alna-wordmark.svg" alt="ALNA" style="height:24px;width:auto" width="526" height="160">
-      </source></picture>
-      <span aria-hidden="true">←</span> Back to site
-    </a>
-    <details class="language-menu"><summary aria-label="Choose language">EN <span class="language-menu-chevron" aria-hidden="true">▾</span></summary><div class="language-menu-panel"><span class="language-option is-current" lang="en" aria-current="page">English <span class="language-check" aria-hidden="true">✓</span></span><a class="language-option" href="../accessibility.html" lang="he" hreflang="he">עברית</a></div></details>
-  </div>
-</header>
+<header class="top">
+    <a class="logo" href="/en/"><img class="lg l" src="/assets/img/alna-wordmark.svg" alt="ALNA" width="550" height="184"><img class="lg d" src="/assets/img/alna-wordmark-white.svg" alt="" width="550" height="184"></a>
+    <nav aria-label="Main navigation"><a href="/en/#how">How it works</a><a href="/en/how-alna-thinks.html">Our approach</a><a href="/en/knowledge-hub.html">Knowledge hub</a><a href="/sample-report-r04.html">Sample report</a><a href="/en/about.html">About</a><a href="/en/consultants.html" class="navc">For consultants</a></nav>
+    <button type="button" class="mbtn" aria-expanded="false" aria-label="Menu"><i></i><i></i><i></i></button>
+    <a class="btn btn-gold" href="https://calendly.com/alna-insights">Book an intro call</a>
+  </header>
 
 <main tabindex="-1" id="main" class="legal-wrap" dir="ltr">
   <h1>Accessibility Statement</h1>
@@ -100,14 +94,36 @@
   <p>If you encounter an accessibility problem or difficulty on this site, we would welcome you contacting us, and we will work to address it as soon as possible.</p>
   <div class="entity-box">
     <div>Accessibility coordinator: Shani Shimshian</div>
-    <div>Email: <a class="inline-link" href="mailto:alna.insights@gmail.com">alna.insights@gmail.com</a></div>
+    <div>Email: <a class="inline-link" href="mailto:hello@alnasystems.com">hello@alnasystems.com</a></div>
     <div>Phone: <a class="inline-link" href="tel:+972545206037">+972-54-520-6037</a></div>
   </div>
 </main>
 
-<footer style="border-top:1px solid rgba(15,29,46,.1);padding:24px;text-align:center;font-size:13px;color:#606770">
-  <a class="footer-link" href="index.html">ALNA</a> · <a class="footer-link" href="process-improvement.html">Service Diagnostic</a> · <a class="footer-link" href="how-alna-thinks.html">Our approach</a> · <a class="footer-link" href="knowledge-hub.html">Knowledge Hub</a> · <a class="footer-link" href="fit-check.html">Fit Check</a> · <a class="footer-link" href="../sample-report-r04.html">Illustrative Report (Hebrew)</a> · <a class="footer-link" href="about.html">About</a> · <a class="footer-link" href="privacy-policy.html">Privacy Policy</a>
+<footer class="site">
+  <div class="fgrid">
+    <div>
+      <img class="flogo" src="/assets/img/alna-wordmark-white.svg" alt="ALNA" width="550" height="184">
+      <p>A system for diagnosing and improving processes in nonprofits and in care, rehabilitation and welfare organizations.</p>
+      <div class="soc"><a href="https://www.linkedin.com/company/alna-systems/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.facebook.com/profile.php?id=61592089082033" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+    </div>
+    <div>
+      <p class="fh">Links</p>
+      <div class="fcol"><a href="/en/process-improvement.html">Process diagnosis and improvement</a><a href="/en/how-alna-thinks.html">Our approach</a><a href="/en/knowledge-hub.html">Knowledge hub</a><a href="/sample-report-r04.html">Sample report</a><a href="/en/consultants.html">For consultants</a><a href="/en/about.html">About</a></div>
+    </div>
+    <div>
+      <p class="fh">Contact</p>
+      <div class="fcol"><a href="https://calendly.com/alna-insights" target="_blank" rel="noopener">Book an intro call</a><a href="tel:+972545206037">054-520-6037</a><a href="mailto:hello@alnasystems.com">hello@alnasystems.com</a></div>
+    </div>
+  </div>
+  <div class="fbot"><div><span>© ALNA 2026</span><span><a href="/en/privacy-policy.html">Privacy policy</a><a href="/en/accessibility.html">Accessibility</a><a href="#" id="cookie-prefs-link">Cookie preferences</a><a href="/accessibility.html" lang="he" hreflang="he">עברית</a></span></div></div>
 </footer>
 <script src="../js/booking-event.js" defer></script><script src="../js/accessibility-motion.js" defer></script><link rel="stylesheet" href="../css/brand-refresh.css">
-</body>
+<link rel="stylesheet" href="/css/page-r2.css">
+<script>
+{const hd=document.querySelector('header.top'),mb=hd.querySelector('.mbtn');
+mb.onclick=()=>{const o=hd.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+hd.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{hd.classList.remove('open');mb.setAttribute('aria-expanded','false')}));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&hd.classList.contains('open')){hd.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.focus()}});
+const sc=()=>hd.classList.toggle('scrolled',scrollY>10);addEventListener('scroll',sc,{passive:true});sc();}
+</script></body>
 </html>

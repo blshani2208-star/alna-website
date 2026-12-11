@@ -1,0 +1,83 @@
+/* ALNA inner pages: shared header, footer and type from the new homepage.
+   Official brand kit palette only (blue #214669, gold #D4A017, cream #FAF8F2, white). Loaded last. */@font-face {
+  font-family: 'Heebo';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../assets/fonts/heebo-hebrew-variable.woff2") format('woff2');
+  unicode-range: U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+@font-face {
+  font-family: 'Heebo';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../assets/fonts/heebo-math-variable.woff2") format('woff2');
+  unicode-range: U+0302-0303, U+0305, U+0307-0308, U+0310, U+0312, U+0315, U+031A, U+0326-0327, U+032C, U+032F-0330, U+0332-0333, U+0338, U+033A, U+0346, U+034D, U+0391-03A1, U+03A3-03A9, U+03B1-03C9, U+03D1, U+03D5-03D6, U+03F0-03F1, U+03F4-03F5, U+2016-2017, U+2034-2038, U+203C, U+2040, U+2043, U+2047, U+2050, U+2057, U+205F, U+2070-2071, U+2074-208E, U+2090-209C, U+20D0-20DC, U+20E1, U+20E5-20EF, U+2100-2112, U+2114-2115, U+2117-2121, U+2123-214F, U+2190, U+2192, U+2194-21AE, U+21B0-21E5, U+21F1-21F2, U+21F4-2211, U+2213-2214, U+2216-22FF, U+2308-230B, U+2310, U+2319, U+231C-2321, U+2336-237A, U+237C, U+2395, U+239B-23B7, U+23D0, U+23DC-23E1, U+2474-2475, U+25AF, U+25B3, U+25B7, U+25BD, U+25C1, U+25CA, U+25CC, U+25FB, U+266D-266F, U+27C0-27FF, U+2900-2AFF, U+2B0E-2B11, U+2B30-2B4C, U+2BFE, U+3030, U+FF5B, U+FF5D, U+1D400-1D7FF, U+1EE00-1EEFF;
+}
+@font-face {
+  font-family: 'Heebo';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../assets/fonts/heebo-symbols-variable.woff2") format('woff2');
+  unicode-range: U+0001-000C, U+000E-001F, U+007F-009F, U+20DD-20E0, U+20E2-20E4, U+2150-218F, U+2190, U+2192, U+2194-2199, U+21AF, U+21E6-21F0, U+21F3, U+2218-2219, U+2299, U+22C4-22C6, U+2300-243F, U+2440-244A, U+2460-24FF, U+25A0-27BF, U+2800-28FF, U+2921-2922, U+2981, U+29BF, U+29EB, U+2B00-2BFF, U+4DC0-4DFF, U+FFF9-FFFB, U+1F000-1F9FF, U+1FA00-1FBFF;
+}
+@font-face {
+  font-family: 'Heebo';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../assets/fonts/heebo-latin-ext-variable.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Heebo';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../assets/fonts/heebo-latin-variable.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+:root{--blue:#214669;--gold:#D4A017;--cream:#FAF8F2;--white:#FFFFFF;--muted:#526172;--goldtext:#7F600D;--line:#EAE6DF;--line2:#DCCBB3}
+html{scroll-padding-top:96px}
+body{background:var(--cream);color:var(--blue);font-family:Heebo,Arial,sans-serif}
+main h1,main h2,main h3{font-family:Heebo,Arial,sans-serif;color:var(--blue)}
+main a:not([class]){color:var(--blue);text-decoration-color:var(--gold);text-underline-offset:3px}
+.skip-link{position:absolute;inset-inline-start:12px;top:-60px;background:var(--blue);color:#fff;padding:12px 20px;border-radius:8px;font-weight:600;z-index:200;transition:top .2s}
+.skip-link:focus{top:12px}
+/* header */
+header.top{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);background:color-mix(in srgb,#fff 94%,transparent);backdrop-filter:blur(8px);color:var(--blue);border-bottom:1px solid var(--line);font-family:Heebo,Arial,sans-serif;transition:box-shadow .25s}
+header.top.scrolled{box-shadow:0 8px 24px rgb(33 70 105 / .10)}
+header.top .logo{display:inline-flex;align-items:center;line-height:0}
+header.top .logo .lg{height:46px;width:auto;display:block}
+header.top .logo .lg.d{display:none}
+header.top nav{display:flex;gap:26px;flex-wrap:wrap;align-items:center}
+header.top nav a{color:var(--blue);text-decoration:none;font-weight:500;font-size:16px}
+header.top nav a:hover,header.top nav a[aria-current]{color:var(--goldtext)}
+header.top .navc{color:var(--goldtext);font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:42px;padding:0 18px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:2px solid transparent;font-family:Heebo,Arial,sans-serif;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,.mbtn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn-gold{background:var(--gold);color:var(--blue)}
+.mbtn{display:none;width:46px;height:46px;border-radius:12px;border:1px solid var(--line);background:none;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;padding:0}
+.mbtn i{display:block;width:20px;height:2px;background:var(--blue);border-radius:2px;transition:transform .2s,opacity .2s}
+header.open .mbtn i:nth-child(1){transform:translateY(7px) rotate(45deg)}header.open .mbtn i:nth-child(2){opacity:0}header.open .mbtn i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:900px){.mbtn{display:inline-flex}header.top nav{display:none;position:absolute;top:100%;inset-inline:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:4px max(5vw,16px) 16px;box-shadow:0 14px 28px rgb(33 70 105 / .14)}header.top.open nav{display:flex}header.top nav a{padding:13px 0;border-top:1px solid var(--line);font-size:18px}header.top .btn{margin-inline-start:auto}}
+@media(max-width:640px){header.top .logo .lg{height:38px}header.top .btn{display:none}}
+/* footer */
+footer.site{display:block;background:var(--blue);color:color-mix(in srgb,#fff 80%,var(--blue));font:15px/1.6 Heebo,Arial,sans-serif;padding:0;border:0}
+footer.site p{margin:0}
+footer.site .fgrid{max-width:1240px;margin:0 auto;padding:52px max(5vw,16px) 36px;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+footer.site .flogo{height:40px;width:auto;display:block;margin-bottom:14px}
+footer.site .fh{font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--gold);margin:0 0 14px}
+footer.site .fcol{display:flex;flex-direction:column;gap:10px}
+footer.site a{color:color-mix(in srgb,#fff 90%,var(--blue));text-decoration:none}
+footer.site a:hover{color:#fff;text-decoration:underline}
+footer.site .soc{display:flex;gap:14px;margin-top:14px}
+footer.site .fbot{border-top:1px solid color-mix(in srgb,#fff 15%,var(--blue))}
+footer.site .fbot>div{max-width:1240px;margin:0 auto;padding:18px max(5vw,16px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px}
+footer.site .fbot span{display:flex;flex-wrap:wrap;gap:16px}
+@media(max-width:800px){footer.site .fgrid{grid-template-columns:minmax(0,1fr)}}/* override the old stylesheet, which hides header nav on narrow screens */
+@media(min-width:901px){header.top nav{display:flex!important}}
+@media(max-width:900px){header.top.open nav{display:flex!important}}
