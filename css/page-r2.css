@@ -81,3 +81,28 @@ footer.site .fbot span{display:flex;flex-wrap:wrap;gap:16px}
 @media(max-width:800px){footer.site .fgrid{grid-template-columns:minmax(0,1fr)}}/* override the old stylesheet, which hides header nav on narrow screens */
 @media(min-width:901px){header.top nav{display:flex!important}}
 @media(max-width:900px){header.top.open nav{display:flex!important}}
+
+/* About page */
+main.about{max-width:860px;margin:0 auto;padding:22px 28px 90px}
+.about .ab-crumb{font-size:14px;color:#526172;margin-bottom:28px}
+.about .ab-crumb a{color:#526172;text-decoration:none}
+.about .ab-crumb a:hover{color:#214669;text-decoration:underline}
+.about .ab-eyebrow{font-size:15px;font-weight:700;color:#7F600D;margin:0 0 10px}
+.about h1{font-size:clamp(32px,4.4vw,48px);line-height:1.15;font-weight:800;letter-spacing:-.02em;margin:0 0 20px;color:#214669}
+.about .ab-lead{font-size:19px;line-height:1.75;color:#214669;margin:0}
+.about .ab-hero{padding-bottom:44px;border-bottom:1px solid #EAE6DF}
+.about .ab-block{padding:44px 0 0}
+.about h2{font-size:clamp(24px,2.8vw,30px);line-height:1.25;font-weight:800;margin:0 0 16px;color:#214669}
+.about h3{font-size:18px;line-height:1.35;font-weight:700;margin:0 0 8px;color:#214669}
+.about p{font-size:17px;line-height:1.8;color:#526172;margin:0 0 14px}
+.about .ab-key{font-size:19px;font-weight:700;color:#214669;border-inline-start:4px solid #D4A017;padding-inline-start:16px;margin-top:22px}
+.about .ab-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.about .ab-card{background:#fff;border:1px solid #EAE6DF;border-radius:16px;padding:22px 22px 10px}
+.about .ab-card p{font-size:16px;line-height:1.7}
+.about .ab-founder{display:flex;gap:24px;align-items:center;background:#fff;border:1px solid #EAE6DF;border-radius:18px;padding:22px;margin-bottom:20px}
+.about .ab-founder img{width:150px;height:auto;border-radius:14px;display:block;flex:none}
+.about .ab-founder p{margin:0}
+.about .ab-cta{margin-top:56px;background:#214669;border-radius:22px;padding:42px 32px;text-align:center}
+.about .ab-cta h2{color:#FAF8F2}
+.about .ab-cta p{color:#DCCBB3;margin-bottom:22px}
+@media(max-width:700px){.about .ab-grid{grid-template-columns:1fr}.about .ab-founder{flex-direction:column;text-align:center}.about .ab-founder img{width:170px}main.about{padding:16px 20px 70px}}
