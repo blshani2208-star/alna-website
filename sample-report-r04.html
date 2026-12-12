@@ -1,118 +1,228 @@
 <!doctype html>
-<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ALNA | מהאבחון לפעולה וללמידה: דוח לדוגמה</title>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; font-src 'none'; base-uri 'none'; form-action 'none'">
-<style>
-:root{--ink:#214669;--gold:#D4A017;--paper:#FAF8F2;--line:#ded9ce;--muted:#59626a;--soft:#eeebe4}
-*{box-sizing:border-box}body{margin:0;background:#e8e6e1;color:var(--ink);font-family:Arial,"Segoe UI",sans-serif;font-size:15px;line-height:1.65}.page{width:210mm;min-height:297mm;margin:22px auto;padding:15mm 16mm 17mm;background:var(--paper);position:relative;display:flex;flex-direction:column}.brand{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--gold);padding-bottom:13px;margin-bottom:22px}.logo{font-family:Georgia,serif;font-size:29px;letter-spacing:2px;direction:ltr}.brand small{font-size:11px;color:var(--muted)}.eyebrow{color:#80652e;font-size:12px;font-weight:700;margin:0 0 6px}h1{font-size:35px;line-height:1.24;margin:6px 0 13px;letter-spacing:-.6px}h2{font-size:26px;line-height:1.35;margin:4px 0 16px}h3{font-size:17px;line-height:1.4;margin:0 0 8px}p{margin:0 0 12px}.lead{font-size:18px;line-height:1.65}.muted{color:var(--muted)}.small{font-size:12px}.pill{display:inline-block;border:1px solid var(--gold);border-radius:20px;padding:3px 12px;font-size:11px;font-weight:bold;margin-bottom:14px}.box{padding:18px 20px;background:white;border:1px solid var(--line);border-radius:8px;margin:12px 0}.dark{background:var(--ink);color:white;border:0}.dark .eyebrow{color:#e7c77f}.dark p:last-child{margin-bottom:0}.goldline{border-top:3px solid var(--gold)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.grid .box{margin:0}.stat{font-size:40px;font-weight:700;line-height:1.2;margin-bottom:8px}.stat span{font-size:17px}.rule{border-top:1px solid var(--line);padding-top:13px;margin-top:14px}.steps{display:flex;align-items:stretch;gap:8px;margin:12px 0 18px}.step{flex:1;text-align:center;padding:11px 8px;border:1px solid var(--line);border-radius:6px;background:white;font-size:13px}.step.focus{background:var(--ink);color:white}.arrow{align-self:center;color:var(--gold)}.row{display:grid;grid-template-columns:110px 1fr;border-bottom:1px solid var(--line);padding:12px 0;gap:15px}.row:last-child{border:0}.label{font-weight:bold;color:#80652e}.number{font-family:Georgia,serif;color:var(--gold);font-size:25px;line-height:1}.item{display:grid;grid-template-columns:30px 1fr;gap:10px;padding:13px 0;border-bottom:1px solid var(--line)}.item:last-child{border:0}.item p{margin-bottom:0}.tag{font-size:11px;display:inline-block;background:var(--soft);padding:3px 9px;border-radius:4px}.footer{margin-top:auto;padding-top:20px;display:flex;justify-content:space-between;gap:12px;font-size:10px;color:var(--muted)}.callout{font-size:21px;line-height:1.55;margin:17px 0;border-right:3px solid var(--gold);padding-right:15px}.list{padding-right:20px;margin:8px 0}.list li{margin-bottom:8px}table{width:100%;border-collapse:collapse;font-size:13px;background:white;margin:12px 0}th,td{text-align:right;padding:12px 11px;vertical-align:top;border-bottom:1px solid var(--line)}th{background:var(--ink);color:white;font-weight:normal}td:first-child{font-weight:bold}caption{text-align:right;color:var(--muted);font-size:11px;padding-bottom:8px}.space{margin-top:19px}.flowline{font-size:18px;font-weight:bold;text-align:center;padding:17px;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);margin-top:18px}.note{font-size:11px;line-height:1.55;color:var(--muted)}
-@page{size:A4;margin:0}@media print{html,body{margin:0;background:white;-webkit-print-color-adjust:exact;print-color-adjust:exact}.page{width:210mm;height:297mm;min-height:0;margin:0;break-after:page;overflow:visible}.page:last-child{break-after:auto}.page:last-child .item{padding:9px 0}.page:last-child .box{padding:15px 18px;margin:9px 0}.page:last-child .flowline{margin-top:12px;padding:12px}.page:last-child .lead{margin-bottom:8px}a{color:inherit;text-decoration:none}}
-@media screen and (max-width:760px){body{background:var(--paper)}.page{width:100%;min-height:0;margin:0;padding:25px 22px;border-bottom:1px solid var(--line)}h1{font-size:30px}h2{font-size:25px}.grid{grid-template-columns:1fr}.steps{flex-wrap:wrap}.step{min-width:90px}.row{grid-template-columns:85px 1fr;gap:10px}.footer{margin-top:25px}th,td{padding:9px 6px;font-size:12px}.brand small{max-width:65%}}
-
-.brand{padding-bottom:10px;margin-bottom:19px;min-height:82px;align-items:center}
-.brand-logo{width:92px;height:92px;object-fit:contain;display:block}
-.brand small{font-size:12px;max-width:280px;line-height:1.6}
-body{font-family:"Segoe UI",Arial,sans-serif}
-.summary-page h1{font-size:35px;margin:0 0 5px}.summary-page .lead{font-size:20px;font-weight:600;margin-bottom:7px}
-.summary-page .pill{margin-bottom:8px}.summary-page .box{padding:15px 18px;margin:12px 0}
-.summary-page .grid .box{margin:0}.summary-page .stat{font-size:34px}.summary-page .grid p{margin-bottom:0}
-.summary-page h3{font-size:17px}.summary-page .item{padding:10px 0}.summary-page .item p{font-size:14px}
-.summary-page .number{font-size:22px}.summary-page .meta{font-size:12px;color:var(--muted);margin-bottom:10px}
-.summary-page .next{display:grid;grid-template-columns:95px 1fr;gap:12px;border-top:2px solid var(--gold);padding-top:12px;margin-top:12px;font-size:14px}
-.summary-page .note{font-size:10.5px;margin-top:13px}.summary-page .footer{padding-top:12px}
-.page:not(.summary-page) .brand-logo{width:66px;height:66px}.page:not(.summary-page) .brand{min-height:66px;margin-bottom:17px}
-@media print{.page:last-child .brand{margin-bottom:12px}.page:last-child .item{padding:7px 0}.page:last-child .box{padding:13px 17px}}
-@media screen and (max-width:760px){.summary-page h1{font-size:31px}.summary-page .next{grid-template-columns:1fr}.brand-logo{width:78px;height:78px}}
-
-.rationale-page .lead,.workspace-page .lead,.learning-page .lead{font-size:17px;line-height:1.6;margin-bottom:12px}
-.rationale-page h2,.workspace-page h2,.learning-page h2{font-size:28px;margin-bottom:12px}
-.basis{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:white;border:1px solid var(--line);border-radius:8px;padding:14px 17px;margin:12px 0 8px}.basis p{font-size:13px;margin:5px 0 0}.basis strong{font-size:14px;color:#80652e}
-.guard{font-size:13px;line-height:1.6;border-right:3px solid var(--gold);padding:8px 12px;margin:12px 0}
-.alternatives{font-size:13px}.alternatives th,.alternatives td{padding:11px 9px;line-height:1.55}
-.rationale-page .box{padding:15px 18px}.rationale-page .box p{font-size:14px}
-.workspace{border:1px solid #c9c2b3;border-radius:9px;overflow:hidden;margin-top:14px;background:white}.workspace-head{display:flex;justify-content:space-between;gap:12px;background:var(--ink);color:white;padding:11px 15px;font-size:14px}.workspace-head span{font-size:10px;align-self:center;color:#e9d6aa}.workspace-body{padding:15px 18px}.workspace-body>p.small{margin-bottom:12px}.mini-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0;background:var(--paper);padding:12px;border-radius:6px}.mini-grid span,.mini-grid strong{display:block}.mini-grid span{font-size:11px;color:var(--muted)}.mini-grid strong{font-size:14px;margin-top:3px}.roles{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:1px solid var(--line);padding-top:12px}.roles h3{font-size:15px;margin-bottom:4px}.roles p{font-size:13px;margin:0}.tracking{font-size:12.5px}.tracking th,.tracking td{padding:9px;line-height:1.55}.workspace-page .note{font-size:10.5px}.workspace-page .guard{margin:9px 0}
-.learning-cycle{padding:4px 17px;background:white;border:1px solid var(--line);border-radius:8px}.learning-cycle .item{padding:10px 0}.learning-cycle h3{font-size:16px;margin-bottom:4px}.learning-cycle p{font-size:13.5px;line-height:1.6}.learning-page .grid{gap:12px;margin-top:13px}.learning-page .grid .box{padding:13px 15px}.learning-page .grid h3{font-size:15px}.learning-page .grid p{font-size:13px;margin:0}.learning-page .dark{margin:13px 0;padding:15px 18px}.learning-page .dark p{font-size:14px;line-height:1.6;margin-bottom:7px}.learning-page .dark p:last-child{margin:0}.learning-page .guard{font-size:12px;margin:8px 0}.learning-page .note{font-size:10px}
-@media print{.page:last-child .learning-cycle .item{padding:8px 0}.page:last-child .grid .box{padding:12px 14px}.rationale-page .footer,.workspace-page .footer,.learning-page .footer{padding-top:13px}}
-@media screen and (max-width:760px){.basis,.roles{grid-template-columns:1fr}.workspace-head{flex-direction:column;gap:4px}.workspace-head span{align-self:start}.mini-grid{grid-template-columns:1fr}.alternatives th,.alternatives td,.tracking th,.tracking td{padding:8px 5px;font-size:12px}}
-</style><meta name="description" content="דוח דוגמה סינתטי של ALNA: תקציר אבחון, נימוק ההמלצה, תוכנית פעולה ומעקב ולמידה. הארגון והנתונים בדויים ואינם תוצאות של לקוח אמיתי.">
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ALNA | מהאבחון לפעולה וללמידה: דוח לדוגמה</title>
+<meta name="description" content="דוח דוגמה סינתטי של ALNA: תקציר אבחון, נימוק ההמלצה, תוכנית פעולה, מעקב ולמידה. הארגון והנתונים בדויים ואינם תוצאות של לקוח אמיתי.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://alnasystems.com/sample-report-r04.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
 <meta property="og:site_name" content="ALNA Systems">
 <meta property="og:title" content="ALNA | מהאבחון לפעולה וללמידה: דוח לדוגמה">
-<meta property="og:description" content="דוח דוגמה סינתטי של ALNA: תקציר אבחון, נימוק ההמלצה, תוכנית פעולה ומעקב ולמידה. הארגון והנתונים בדויים ואינם תוצאות של לקוח אמיתי.">
+<meta property="og:description" content="דוח דוגמה סינתטי של ALNA: תקציר אבחון, נימוק ההמלצה, תוכנית פעולה, מעקב ולמידה. הארגון והנתונים בדויים ואינם תוצאות של לקוח אמיתי.">
 <meta property="og:url" content="https://alnasystems.com/sample-report-r04.html">
 <meta property="og:image" content="https://alnasystems.com/assets/img/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ALNA | מהאבחון לפעולה וללמידה: דוח לדוגמה">
-<meta name="twitter:description" content="דוח דוגמה סינתטי של ALNA: תקציר אבחון, נימוק ההמלצה, תוכנית פעולה ומעקב ולמידה. הארגון והנתונים בדויים ואינם תוצאות של לקוח אמיתי.">
+<meta name="twitter:description" content="דוח דוגמה סינתטי של ALNA: תקציר אבחון, נימוק ההמלצה, תוכנית פעולה, מעקב ולמידה. הארגון והנתונים בדויים ואינם תוצאות של לקוח אמיתי.">
 <meta name="twitter:image" content="https://alnasystems.com/assets/img/og-image.jpg">
-<style>
-:root{--ink:#214669;--gold:#D4A017;--paper:#FAF8F2;--line:#DCCBB3;--soft:#F1EDE5;--muted:#526172}
-body{background:#EAE6DF}.brand-logo,.page:not(.summary-page) .brand-logo{width:180px;height:60px;object-fit:contain;mix-blend-mode:normal;filter:none}
-.brand{min-height:92px}.page:not(.summary-page) .brand{min-height:66px}
-.eyebrow,.label,.basis strong{color:#7F600D}.number{color:#7F600D}.dark .eyebrow{color:#D4A017}
-@media screen and (max-width:760px){.brand-logo,.page:not(.summary-page) .brand-logo{width:140px;height:47px}.brand small{font-size:11px}.brand{gap:12px}}
-</style></head><body>
-<section class="page summary-page" aria-labelledby="p1">
-<header class="brand"><img class="brand-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0xMiAtMTIgNTUwIDE4NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBTE5BIj48dGl0bGU+QUxOQTwvdGl0bGU+PGRlc2M+UmVjb25zdHJ1Y3RlZCBmcm9tIG9yaWdpbmFsIGFydHdvcms7IGZsYXQgSGFyYm9yIEJsdWUgYW5kIEFMTkEgR29sZC4gTm8gZW1iZWRkZWQgcmFzdGVyIG9yIGV4dGVybmFsIGZvbnQuPC9kZXNjPjxwYXRoIGQ9Ik03Nyw0IEwxNDAsMTIwIEwxMTksMTIwIEw3MCwzMCBMMTYsMTMyIEw5LDEzMlogTTIxOCwzNiBMMjU2LDExOCBMMjQzLDExOCBMMjE1LDU4IEwyMDAsODggTDIyMSw4OCBMMjIzLDkyIEwxOTgsOTIgTDE4NywxMTggTDE4MSwxMThaIE0yODEsMzcgTDI5NCwzNyBMMjk0LDExMyBMMzMxLDExMyBMMzMxLDExOCBMMjgxLDExOFogTTM1NiwzNyBMNDE3LDk0IEw0MTcsMzcgTDQyMiwzNyBMNDIyLDExOCBMMzYyLDYwIEwzNjIsMTE4IEwzNTYsMTE4WiBNNDgzLDM2IEw1MjEsMTE4IEw1MDcsMTE4IEw0ODAsNTcgTDQ1MiwxMTggTDQ0NiwxMThaIiBmaWxsPSIjMjE0NjY5IiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48cGF0aCBkPSJNNSAxNDMgQzE5IDE0MyAyOSAxNDQgMzQgMTM5IEMzOSAxMzQgNDcgMTEwIDUyIDEwMCBDNTUgOTQgNTkgOTEgNjUgOTEgTDEwMyA5MSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRDRBMDE3IiBzdHJva2Utd2lkdGg9IjMuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBvcGFjaXR5PSIwLjQiLz48cGF0aCBkPSJNNSAxNTMgQzIyIDE1MyAzNCAxNTUgNDEgMTQ4IEM0NyAxNDIgNTMgMTIyIDU4IDExMSBDNjEgMTA0IDY1IDEwNCA3OSAxMDQgTDExMCAxMDQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Q0QTAxNyIgc3Ryb2tlLXdpZHRoPSIzLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgb3BhY2l0eT0iMC40Ii8+PHBhdGggZD0iTTQwIDE1MyBMNTYgMTUzIEM2MyAxNTMgNjYgMTUwIDY5IDE0MiBMNzkgMTE3IEwxMDEgMTE3IEwxMDggMTMwIEwxNDQgMTMwIiBmaWxsPSJub25lIiBzdHJva2U9IiNENEEwMTciIHN0cm9rZS13aWR0aD0iMy44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIG9wYWNpdHk9IjEiLz48cGF0aCBkPSJNMTUgMTMyIEgzMSBNNzkgMTA0IEgxMTEgTTc5IDExNyBIMTAxIEwxMDggMTMwIEgxNDQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Q0QTAxNyIgc3Ryb2tlLXdpZHRoPSIyLjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ijc3IiBjeT0iNzciIHI9IjYuMiIgZmlsbD0iI0Q0QTAxNyIvPjxwYXRoIGQ9Ik0xODEgMTQyIEgzMzMgTTM1OCAxNDIgSDUyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRDRBMDE3IiBzdHJva2Utd2lkdGg9Ii45Ii8+PGNpcmNsZSBjeD0iMzQ1LjUiIGN5PSIxNDIiIHI9IjMuNyIgZmlsbD0iI0Q0QTAxNyIvPjwvc3ZnPg==" alt="ALNA — הלוגו המקורי עם סמל המסלולים"><small>אבחון ארגוני · החלטה מקצועית<br>תוכנית פעולה · מעקב ולמידה</small></header>
-<p class="eyebrow">01 · התמונה המרכזית לארגון</p>
-<h1 id="p1">תקציר האבחון</h1>
-<p class="lead">קשר ומענה במהלך ההמתנה לשירות</p>
-<p class="meta">ארגון טיפול ושיקום מדומה · תהליך: כניסה להמתנה ועד תחילת השירות · מחזור הדגמה: דצמבר 2026</p>
-<span class="pill">תרחיש סינתטי — כל הנתונים וההחלטות בדוגמה בדיוניים</span>
-<div class="box dark"><p class="eyebrow">המסקנה המרכזית בתרחיש</p><h3>קיים מסלול מענה אנושי, אבל הקשר בזמן ההמתנה אינו מתואם באופן עקבי.</h3><p>הכיוון המוצע הוא להסדיר עם האדם מי יוצר קשר, מתי ובאיזה ערוץ, וכיצד פונים למענה — עם אחריות וגיבוי ברורים.</p></div>
-<div class="grid"><div class="box goldline"><p class="eyebrow">הפער המרכזי</p><div class="stat">8 <span>מתוך 10</span></div><h3>ללא תוכנית קשר מוסכמת</h3><p class="small muted">בשש רשומות גם דרך המענה אינה ברורה. הקבוצות עשויות לחפוף.</p></div><div class="box goldline"><p class="eyebrow">מה כבר עובד</p><div class="stat">2 <span>מתוך 10</span></div><h3>עם תוכנית קשר מוסכמת</h3><p class="small muted">יש בסיס מקומי שאפשר ללמוד ממנו, ובתרחיש הוגדר מענה אנושי זמין.</p></div></div>
-<div class="space"><h3>שלושה כיווני פעולה מוצעים</h3>
-<div class="item"><span class="number">1</span><div><h3>להתמקד בתיאום הקשר בזמן ההמתנה</h3><p>הפער המודגם נוגע לאחריות, לעדכון ולדרך המענה. לא הוכח שהגורם הוא חוסר מיומנות או מוטיבציה.</p></div></div>
-<div class="item"><span class="number">2</span><div><h3>לבחון תוכנית קשר בהיקף מצומצם</h3><p>היועצת המדומה בחרה בערוץ ומועד מוסכמים, אחראית וגיבוי — בכפוף לרצון האדם, נגישות והרשאות.</p></div></div>
-<div class="item"><span class="number">3</span><div><h3>לבדוק יישום, הבנה ועומס לפני הרחבה</h3><p>יעד בדיוני: 8 מתוך 10 עם תוכנית מוסכמת עד 8.12; במקביל בודקים הבנת דרך המענה וזמן עבודה לצוות.</p></div></div></div>
-<div class="next"><strong>הצעד הבא</strong><div>רכזת הקשר והיועצת בוחנות מוכנות לתוכנית; נקודת הבדיקה הבדיונית היא <strong>8.12.2026</strong>. לאחר המדידה מחליטים להמשיך, להתאים או לעצור את הניסוי.</div></div>
-<p class="note"><strong>מה עדיין לא ידוע:</strong> אין נתוני מעקב או הוכחת תועלת; טרם נבדקה התאמה לארגון אמיתי. דוגמה סינתטית להמחשת הדוח והמשך העבודה. אינה מציגה אבחון שבוצע במערכת או תוצאות של ארגון אמיתי. הפעולה אינה מוסיפה מקומות או מקצרת תור כשלעצמה.</p>
-<footer class="footer"><span>ALNA · דוח לדוגמה · נתונים סינתטיים · 01.12.2026</span><span>1 / 5</span></footer></section>
-<section class="page rationale-page" aria-labelledby="p2"><header class="brand"><img class="brand-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0xMiAtMTIgNTUwIDE4NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBTE5BIj48dGl0bGU+QUxOQTwvdGl0bGU+PGRlc2M+UmVjb25zdHJ1Y3RlZCBmcm9tIG9yaWdpbmFsIGFydHdvcms7IGZsYXQgSGFyYm9yIEJsdWUgYW5kIEFMTkEgR29sZC4gTm8gZW1iZWRkZWQgcmFzdGVyIG9yIGV4dGVybmFsIGZvbnQuPC9kZXNjPjxwYXRoIGQ9Ik03Nyw0IEwxNDAsMTIwIEwxMTksMTIwIEw3MCwzMCBMMTYsMTMyIEw5LDEzMlogTTIxOCwzNiBMMjU2LDExOCBMMjQzLDExOCBMMjE1LDU4IEwyMDAsODggTDIyMSw4OCBMMjIzLDkyIEwxOTgsOTIgTDE4NywxMTggTDE4MSwxMThaIE0yODEsMzcgTDI5NCwzNyBMMjk0LDExMyBMMzMxLDExMyBMMzMxLDExOCBMMjgxLDExOFogTTM1NiwzNyBMNDE3LDk0IEw0MTcsMzcgTDQyMiwzNyBMNDIyLDExOCBMMzYyLDYwIEwzNjIsMTE4IEwzNTYsMTE4WiBNNDgzLDM2IEw1MjEsMTE4IEw1MDcsMTE4IEw0ODAsNTcgTDQ1MiwxMTggTDQ0NiwxMThaIiBmaWxsPSIjMjE0NjY5IiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48cGF0aCBkPSJNNSAxNDMgQzE5IDE0MyAyOSAxNDQgMzQgMTM5IEMzOSAxMzQgNDcgMTEwIDUyIDEwMCBDNTUgOTQgNTkgOTEgNjUgOTEgTDEwMyA5MSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRDRBMDE3IiBzdHJva2Utd2lkdGg9IjMuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBvcGFjaXR5PSIwLjQiLz48cGF0aCBkPSJNNSAxNTMgQzIyIDE1MyAzNCAxNTUgNDEgMTQ4IEM0NyAxNDIgNTMgMTIyIDU4IDExMSBDNjEgMTA0IDY1IDEwNCA3OSAxMDQgTDExMCAxMDQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Q0QTAxNyIgc3Ryb2tlLXdpZHRoPSIzLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgb3BhY2l0eT0iMC40Ii8+PHBhdGggZD0iTTQwIDE1MyBMNTYgMTUzIEM2MyAxNTMgNjYgMTUwIDY5IDE0MiBMNzkgMTE3IEwxMDEgMTE3IEwxMDggMTMwIEwxNDQgMTMwIiBmaWxsPSJub25lIiBzdHJva2U9IiNENEEwMTciIHN0cm9rZS13aWR0aD0iMy44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIG9wYWNpdHk9IjEiLz48cGF0aCBkPSJNMTUgMTMyIEgzMSBNNzkgMTA0IEgxMTEgTTc5IDExNyBIMTAxIEwxMDggMTMwIEgxNDQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Q0QTAxNyIgc3Ryb2tlLXdpZHRoPSIyLjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ijc3IiBjeT0iNzciIHI9IjYuMiIgZmlsbD0iI0Q0QTAxNyIvPjxwYXRoIGQ9Ik0xODEgMTQyIEgzMzMgTTM1OCAxNDIgSDUyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRDRBMDE3IiBzdHJva2Utd2lkdGg9Ii45Ii8+PGNpcmNsZSBjeD0iMzQ1LjUiIGN5PSIxNDIiIHI9IjMuNyIgZmlsbD0iI0Q0QTAxNyIvPjwvc3ZnPg==" alt="ALNA — הלוגו המקורי עם סמל המסלולים"><small>דוגמה סינתטית · מהמידע לבחירה מקצועית</small></header>
-<p class="eyebrow">02 · למה דווקא ההמלצה הזאת?</p><h2 id="p2">הפעולה נבחרת לפי הפער,<br>לא לפי הפתרון הזמין.</h2>
-<p class="lead">מבחינים בין מה שרואים, ההסבר האפשרי ומה שעוד צריך לברר — ואז משווים כיווני פעולה.</p>
-<div class="basis"><div><strong>הבסיס בדוגמה</strong><p>8 מתוך 10 רשומות ללא תוכנית קשר; בשש דרך המענה אינה ברורה. הוגדר מסלול מענה אנושי זמין.</p></div><div><strong>ההשערה לבדיקה</strong><p>פער בהגדרת אחריות ובתיאום ערוץ ומועד עשוי לתרום לחוסר הבהירות. זה אינו גורם שהוכח.</p></div></div>
-<p class="note">כל אלה פרטי תרחיש שהומצאו. לא נאספו כאן ראיונות או חוויות, ולא הוכחו חרדה, חוסר אמון או תועלת. באבחון אמיתי נדרשים מקורות מקומיים מורשים ובחינת הסברים חלופיים.</p>
-<table class="alternatives"><caption>השוואת כיוונים בתרחיש — לא דירוג אוטומטי</caption><thead><tr><th style="width:24%">כיוון פעולה</th><th style="width:46%">מה נבחן</th><th>המשמעות לבחירה</th></tr></thead><tbody>
-<tr><td>אחריות ורצף קשר</td><td>האם חסרים תיאום קשר ודרך ברורה למענה? האם קיים מענה אנושי שאפשר להישען עליו?</td><td><strong>הכיוון שנבחר בדוגמה</strong>, עם גיבוי, בחירת ערוץ ובדיקת עומס.</td></tr>
-<tr><td>הדרכת צוות</td><td>האם יש ראיה לפער ידע או מיומנות, או שהקושי בתהליך ובתנאי העבודה?</td><td>לא הודגם פער מיומנות שמצדיק הדרכה או אימון מכוון כצעד ראשון.</td></tr>
-<tr><td>תזכורת אוטומטית</td><td>האם יש אחראית, ערוץ מתאים וכתובת אנושית שאליה אפשר לפנות?</td><td>עשויה לתמוך בהמשך; לבדה אינה יוצרת אחריות או מענה.</td></tr>
-</tbody></table>
-<div class="box dark"><p class="eyebrow">התאמת היועצת המודגמת</p><p>נבחרת תוכנית קשר מוסכמת עם האדם: ערוץ ומועד נגישים, אחראית וגיבוי ודרך למענה. בודקים זמן ומשאבים לפני הרחבה, מכבדים סירוב ולא מייחסים את הפער לחוסר מוטיבציה.</p></div>
-<div class="guard"><strong>מה עשוי לשנות את ההחלטה?</strong> אם המענה האנושי אינו זמין — אין בסיס להצעה במתכונת הזו. אם הערוץ אינו מתאים או שהעומס גבוה — מתאימים ובוחנים מחדש. תוספת כוח אדם, שינוי תור או טיפול זמני דורשים בירור נפרד.</div>
-<p class="note">זהו יישום מודגם של חשיבה על תנאי ביצוע, התאמה והוגנות. אין כאן אבחון סיכון, דירוג עובדים או הוכחת יעילות; פער הקשר אינו הוכחה למחסור במיומנות.</p>
-<footer class="footer"><span>ALNA · דוגמה סינתטית · ראיה · השערה · חלופות · החלטה</span><span>2 / 5</span></footer></section>
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/img/favicon-32.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/heebo-hebrew-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/page-r2.css">
+<link rel="stylesheet" href="/css/report-r2.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://alnasystems.com/sample-report-r04.html","name":"דוח לדוגמה: מהאבחון לפעולה וללמידה","description":"דוח דוגמה סינתטי של ALNA: תקציר אבחון, נימוק ההמלצה, תוכנית פעולה, מעקב ולמידה. הארגון והנתונים בדויים.","inLanguage":"he","isPartOf":{"@id":"https://alnasystems.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"דף הבית","item":"https://alnasystems.com/"},{"@type":"ListItem","position":2,"name":"דוח לדוגמה","item":"https://alnasystems.com/sample-report-r04.html"}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">דלג לתוכן הראשי</a>
 
-<section class="page" aria-labelledby="p3"><header class="brand"><img class="brand-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0xMiAtMTIgNTUwIDE4NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBTE5BIj48dGl0bGU+QUxOQTwvdGl0bGU+PGRlc2M+UmVjb25zdHJ1Y3RlZCBmcm9tIG9yaWdpbmFsIGFydHdvcms7IGZsYXQgSGFyYm9yIEJsdWUgYW5kIEFMTkEgR29sZC4gTm8gZW1iZWRkZWQgcmFzdGVyIG9yIGV4dGVybmFsIGZvbnQuPC9kZXNjPjxwYXRoIGQ9Ik03Nyw0IEwxNDAsMTIwIEwxMTksMTIwIEw3MCwzMCBMMTYsMTMyIEw5LDEzMlogTTIxOCwzNiBMMjU2LDExOCBMMjQzLDExOCBMMjE1LDU4IEwyMDAsODggTDIyMSw4OCBMMjIzLDkyIEwxOTgsOTIgTDE4NywxMTggTDE4MSwxMThaIE0yODEsMzcgTDI5NCwzNyBMMjk0LDExMyBMMzMxLDExMyBMMzMxLDExOCBMMjgxLDExOFogTTM1NiwzNyBMNDE3LDk0IEw0MTcsMzcgTDQyMiwzNyBMNDIyLDExOCBMMzYyLDYwIEwzNjIsMTE4IEwzNTYsMTE4WiBNNDgzLDM2IEw1MjEsMTE4IEw1MDcsMTE4IEw0ODAsNTcgTDQ1MiwxMTggTDQ0NiwxMThaIiBmaWxsPSIjMjE0NjY5IiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48cGF0aCBkPSJNNSAxNDMgQzE5IDE0MyAyOSAxNDQgMzQgMTM5IEMzOSAxMzQgNDcgMTEwIDUyIDEwMCBDNTUgOTQgNTkgOTEgNjUgOTEgTDEwMyA5MSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRDRBMDE3IiBzdHJva2Utd2lkdGg9IjMuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBvcGFjaXR5PSIwLjQiLz48cGF0aCBkPSJNNSAxNTMgQzIyIDE1MyAzNCAxNTUgNDEgMTQ4IEM0NyAxNDIgNTMgMTIyIDU4IDExMSBDNjEgMTA0IDY1IDEwNCA3OSAxMDQgTDExMCAxMDQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Q0QTAxNyIgc3Ryb2tlLXdpZHRoPSIzLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgb3BhY2l0eT0iMC40Ii8+PHBhdGggZD0iTTQwIDE1MyBMNTYgMTUzIEM2MyAxNTMgNjYgMTUwIDY5IDE0MiBMNzkgMTE3IEwxMDEgMTE3IEwxMDggMTMwIEwxNDQgMTMwIiBmaWxsPSJub25lIiBzdHJva2U9IiNENEEwMTciIHN0cm9rZS13aWR0aD0iMy44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIG9wYWNpdHk9IjEiLz48cGF0aCBkPSJNMTUgMTMyIEgzMSBNNzkgMTA0IEgxMTEgTTc5IDExNyBIMTAxIEwxMDggMTMwIEgxNDQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Q0QTAxNyIgc3Ryb2tlLXdpZHRoPSIyLjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ijc3IiBjeT0iNzciIHI9IjYuMiIgZmlsbD0iI0Q0QTAxNyIvPjxwYXRoIGQ9Ik0xODEgMTQyIEgzMzMgTTM1OCAxNDIgSDUyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRDRBMDE3IiBzdHJva2Utd2lkdGg9Ii45Ii8+PGNpcmNsZSBjeD0iMzQ1LjUiIGN5PSIxNDIiIHI9IjMuNyIgZmlsbD0iI0Q0QTAxNyIvPjwvc3ZnPg==" alt="ALNA — הלוגו המקורי עם סמל המסלולים"><small>דוגמה סינתטית · תוכנית פעולה</small></header><p class="eyebrow">03 · מה עושים ומי אחראי</p><h2 id="p3">מהמלצה לצעד שאפשר להתחיל בו</h2><p class="lead">המלצה הופכת לתוכנית כשברור מי עושה מה, באילו תנאים ומתי חוזרים לבחון אותה.</p>
-<div class="box dark"><h3>הפעולה שנבחרה בדוגמה</h3><p>להסדיר תוכנית קשר לעשרת מקרי ההמתנה הבדיוניים, שבתרחיש הוגדר רצון להשתתף: ערוץ נגיש, מועד, אחראית, גיבוי ודרך למענה.</p></div>
-<div class="box"><div class="row"><div class="label">אחריות</div><div>רכזת קשר מובילה; רכזת נוספת משמשת גיבוי. היועצת ובעלת התהליך בוחנות התאמה ועומס.</div></div><div class="row"><div class="label">לפני שמתחילים</div><div>בודקים הרשאה לפנייה ולשימוש במידע, רצון והעדפות, נגישות וזמינות מענה אנושי. סירוב או אי־מענה אינם עילה אוטומטית להסרה מהמתנה.</div></div><div class="row"><div class="label">התחלה</div><div>1.12.2026 — מועד בדיוני להתחלת הניסוי המצומצם.</div></div><div class="row"><div class="label">בדיקה ראשונה</div><div>8.12.2026 — בוחנים תיאום קשר, הבנת דרך המענה ועומס צוות.</div></div><div class="row"><div class="label">סיכום המחזור</div><div>29.12.2026 — מסכמים את המידע ומחליטים אם להמשיך, להתאים או לעצור את הניסוי.</div></div></div>
-<div class="grid space"><div class="box goldline"><h3>יעד להמחשה</h3><p><strong>לפחות 8 מתוך 10</strong> עם ערוץ ומועד קשר מוסכמים עד הבדיקה הראשונה, לעומת 2 מתוך 10 בבסיס הבדיוני.</p></div><div class="box goldline"><h3>גבול עומס להמחשה</h3><p><strong>עד 10 דקות צוות בממוצע לקשר</strong>, לעומת בסיס בדיוני של 6 דקות. חריגה מחייבת בחינה לפני הרחבה.</p></div></div>
-<p class="rule note">התאריכים, הבסיס והיעדים לקוחים מהתרחיש הבדיוני. אלה אינם ספים מקצועיים כלליים או תוצאות שנמדדו. לפני שימוש אמיתי היועצת והארגון מתאימים את התוכנית לנתונים וליכולת המקומית.</p>
-<footer class="footer"><span>ALNA · דוגמה סינתטית · פעולה, אחריות, מועד ומדדים</span><span>3 / 5</span></footer></section>
+  <header class="top">
+    <a class="logo" href="/"><img class="lg l" src="/assets/img/alna-wordmark.svg" alt="ALNA" width="550" height="184"><img class="lg d" src="/assets/img/alna-wordmark-white.svg" alt="" width="550" height="184"></a>
+    <nav aria-label="ניווט ראשי"><a href="/#how">איך זה עובד</a><a href="/how-alna-thinks.html">הגישה שלנו</a><a href="/knowledge-hub.html">מרכז ידע</a><a href="/sample-report-r04.html" aria-current="page">דוח לדוגמה</a><a href="/about.html">אודות</a><a href="/consultants.html" class="navc">ליועצות</a></nav>
+    <button type="button" class="mbtn" aria-expanded="false" aria-label="תפריט"><i></i><i></i><i></i></button>
+    <a class="btn btn-gold" href="https://calendly.com/alna-insights">קביעת שיחת היכרות</a>
+  </header>
 
-<section class="page workspace-page" aria-labelledby="p4"><header class="brand"><img class="brand-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0xMiAtMTIgNTUwIDE4NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBTE5BIj48dGl0bGU+QUxOQTwvdGl0bGU+PGRlc2M+UmVjb25zdHJ1Y3RlZCBmcm9tIG9yaWdpbmFsIGFydHdvcms7IGZsYXQgSGFyYm9yIEJsdWUgYW5kIEFMTkEgR29sZC4gTm8gZW1iZWRkZWQgcmFzdGVyIG9yIGV4dGVybmFsIGZvbnQuPC9kZXNjPjxwYXRoIGQ9Ik03Nyw0IEwxNDAsMTIwIEwxMTksMTIwIEw3MCwzMCBMMTYsMTMyIEw5LDEzMlogTTIxOCwzNiBMMjU2LDExOCBMMjQzLDExOCBMMjE1LDU4IEwyMDAsODggTDIyMSw4OCBMMjIzLDkyIEwxOTgsOTIgTDE4NywxMTggTDE4MSwxMThaIE0yODEsMzcgTDI5NCwzNyBMMjk0LDExMyBMMzMxLDExMyBMMzMxLDExOCBMMjgxLDExOFogTTM1NiwzNyBMNDE3LDk0IEw0MTcsMzcgTDQyMiwzNyBMNDIyLDExOCBMMzYyLDYwIEwzNjIsMTE4IEwzNTYsMTE4WiBNNDgzLDM2IEw1MjEsMTE4IEw1MDcsMTE4IEw0ODAsNTcgTDQ1MiwxMTggTDQ0NiwxMThaIiBmaWxsPSIjMjE0NjY5IiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48cGF0aCBkPSJNNSAxNDMgQzE5IDE0MyAyOSAxNDQgMzQgMTM5IEMzOSAxMzQgNDcgMTEwIDUyIDEwMCBDNTUgOTQgNTkgOTEgNjUgOTEgTDEwMyA5MSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRDRBMDE3IiBzdHJva2Utd2lkdGg9IjMuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBvcGFjaXR5PSIwLjQiLz48cGF0aCBkPSJNNSAxNTMgQzIyIDE1MyAzNCAxNTUgNDEgMTQ4IEM0NyAxNDIgNTMgMTIyIDU4IDExMSBDNjEgMTA0IDY1IDEwNCA3OSAxMDQgTDExMCAxMDQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Q0QTAxNyIgc3Ryb2tlLXdpZHRoPSIzLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgb3BhY2l0eT0iMC40Ii8+PHBhdGggZD0iTTQwIDE1MyBMNTYgMTUzIEM2MyAxNTMgNjYgMTUwIDY5IDE0MiBMNzkgMTE3IEwxMDEgMTE3IEwxMDggMTMwIEwxNDQgMTMwIiBmaWxsPSJub25lIiBzdHJva2U9IiNENEEwMTciIHN0cm9rZS13aWR0aD0iMy44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIG9wYWNpdHk9IjEiLz48cGF0aCBkPSJNMTUgMTMyIEgzMSBNNzkgMTA0IEgxMTEgTTc5IDExNyBIMTAxIEwxMDggMTMwIEgxNDQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Q0QTAxNyIgc3Ryb2tlLXdpZHRoPSIyLjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ijc3IiBjeT0iNzciIHI9IjYuMiIgZmlsbD0iI0Q0QTAxNyIvPjxwYXRoIGQ9Ik0xODEgMTQyIEgzMzMgTTM1OCAxNDIgSDUyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRDRBMDE3IiBzdHJva2Utd2lkdGg9Ii45Ii8+PGNpcmNsZSBjeD0iMzQ1LjUiIGN5PSIxNDIiIHI9IjMuNyIgZmlsbD0iI0Q0QTAxNyIvPjwvc3ZnPg==" alt="ALNA — הלוגו המקורי עם סמל המסלולים"><small>דוגמה סינתטית · העבודה המשותפת אחרי הדוח</small></header>
-<p class="eyebrow">04 · מהדוח לתוכנית עבודה חיה</p><h2 id="p4">אותה החלטה.<br>המשך עבודה משותף.</h2>
-<p class="lead">הארגון מעדכן את הביצוע; היועצת בוחנת את המידע ואת ההתאמה. העדכונים והמדידה נשארים קשורים לממצא ולהחלטה המקוריים.</p>
-<div class="workspace"><div class="workspace-head"><strong>רשומת פעולה ומעקב</strong><span>המחשת מבנה בלבד · לא מסך מוצר פעיל</span></div>
-<div class="workspace-body"><p class="eyebrow">הקשר להחלטה</p><h3>הסדרת קשר בזמן ההמתנה</h3><p class="small">מקור בתרחיש: 8 מתוך 10 ללא תוכנית קשר ← החלטת היועצת המדומה: תיאום קשר מוסכם עם אחריות וגיבוי.</p>
-<div class="mini-grid"><div><span>אחראית בארגון</span><strong>רכזת הקשר</strong></div><div><span>נקודת בחינה</span><strong>8.12.2026</strong></div><div><span>עדכון ביצוע</span><strong>טרם הוזן</strong></div></div>
-<div class="roles"><div><h3>הארגון מעדכן</h3><p>מה בוצע, אילו חסמים עלו ומה נמדד. מסמן מידע חסר ומצרף תיעוד מותר לפי ההרשאות.</p></div><div><h3>היועצת בוחנת</h3><p>האם המידע מספיק, מה משמעות התוצאה והאם צריך לחזור לבירור או להתאים את הפעולה.</p></div></div></div></div>
-<table class="tracking"><caption>אותם מדדים מהתוכנית — כולם טרם נמדדו</caption><thead><tr><th style="width:24%">מה נבדוק</th><th>הבסיס והציפייה בתרחיש</th><th style="width:22%">עדכון בפועל</th></tr></thead><tbody>
-<tr><td>תוכניות קשר מוסכמות</td><td>בסיס: 2 מתוך 10. יעד לדוגמה: לפחות 8 מתוך 10 עד 8.12.</td><td>טרם נמדד</td></tr>
-<tr><td>ערוץ נבחר ודרך מענה שהובנה</td><td>מתוך התוכניות שהושלמו; יעד הדגמה: 8 מתוך 8, אם הושלמו שמונה. המכנה מתעדכן לפי הנתון בפועל.</td><td>טרם נמדד</td></tr>
-<tr><td>דקות צוות לקשר</td><td>בסיס בדיוני: 6 דקות; גבול תכנון: ממוצע של עד 10 דקות. חריגה מחייבת בחינה לפני הרחבה.</td><td>טרם נמדד</td></tr></tbody></table>
-<p class="guard"><strong>מה נשאר נגיש להמשך?</strong> הדוח המורשה, התוכנית שנבחרה, הגרסה והנימוק, עדכוני המעקב והחלטת ההמשך. הארגון רואה רק תוכן שהותר ופורסם עבורו; ההערות המקצועיות הפנימיות נשארות נפרדות.</p>
-<p class="note">זו המחשה של אופן העבודה, ולא תיעוד של שימוש בפועל במערכת. זמינות והיקף השירות יוגדרו בהתקשרות. אין כאן נתוני אדם, תוצאות מעקב, כפתורים פעילים או הרשאה לפעולה.</p>
-<footer class="footer"><span>ALNA · דוגמה סינתטית · הדוח והעדכון מחוברים לאותה החלטה</span><span>4 / 5</span></footer></section>
+<main tabindex="-1" id="main" class="rp">
+  <nav aria-label="breadcrumb" class="crumb"><a href="/">דף הבית</a> <span aria-hidden="true">/</span> <span>דוח לדוגמה</span></nav>
 
-<section class="page learning-page" aria-labelledby="p5"><header class="brand"><img class="brand-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0xMiAtMTIgNTUwIDE4NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBTE5BIj48dGl0bGU+QUxOQTwvdGl0bGU+PGRlc2M+UmVjb25zdHJ1Y3RlZCBmcm9tIG9yaWdpbmFsIGFydHdvcms7IGZsYXQgSGFyYm9yIEJsdWUgYW5kIEFMTkEgR29sZC4gTm8gZW1iZWRkZWQgcmFzdGVyIG9yIGV4dGVybmFsIGZvbnQuPC9kZXNjPjxwYXRoIGQ9Ik03Nyw0IEwxNDAsMTIwIEwxMTksMTIwIEw3MCwzMCBMMTYsMTMyIEw5LDEzMlogTTIxOCwzNiBMMjU2LDExOCBMMjQzLDExOCBMMjE1LDU4IEwyMDAsODggTDIyMSw4OCBMMjIzLDkyIEwxOTgsOTIgTDE4NywxMTggTDE4MSwxMThaIE0yODEsMzcgTDI5NCwzNyBMMjk0LDExMyBMMzMxLDExMyBMMzMxLDExOCBMMjgxLDExOFogTTM1NiwzNyBMNDE3LDk0IEw0MTcsMzcgTDQyMiwzNyBMNDIyLDExOCBMMzYyLDYwIEwzNjIsMTE4IEwzNTYsMTE4WiBNNDgzLDM2IEw1MjEsMTE4IEw1MDcsMTE4IEw0ODAsNTcgTDQ1MiwxMTggTDQ0NiwxMThaIiBmaWxsPSIjMjE0NjY5IiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48cGF0aCBkPSJNNSAxNDMgQzE5IDE0MyAyOSAxNDQgMzQgMTM5IEMzOSAxMzQgNDcgMTEwIDUyIDEwMCBDNTUgOTQgNTkgOTEgNjUgOTEgTDEwMyA5MSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRDRBMDE3IiBzdHJva2Utd2lkdGg9IjMuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBvcGFjaXR5PSIwLjQiLz48cGF0aCBkPSJNNSAxNTMgQzIyIDE1MyAzNCAxNTUgNDEgMTQ4IEM0NyAxNDIgNTMgMTIyIDU4IDExMSBDNjEgMTA0IDY1IDEwNCA3OSAxMDQgTDExMCAxMDQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Q0QTAxNyIgc3Ryb2tlLXdpZHRoPSIzLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgb3BhY2l0eT0iMC40Ii8+PHBhdGggZD0iTTQwIDE1MyBMNTYgMTUzIEM2MyAxNTMgNjYgMTUwIDY5IDE0MiBMNzkgMTE3IEwxMDEgMTE3IEwxMDggMTMwIEwxNDQgMTMwIiBmaWxsPSJub25lIiBzdHJva2U9IiNENEEwMTciIHN0cm9rZS13aWR0aD0iMy44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIG9wYWNpdHk9IjEiLz48cGF0aCBkPSJNMTUgMTMyIEgzMSBNNzkgMTA0IEgxMTEgTTc5IDExNyBIMTAxIEwxMDggMTMwIEgxNDQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Q0QTAxNyIgc3Ryb2tlLXdpZHRoPSIyLjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ijc3IiBjeT0iNzciIHI9IjYuMiIgZmlsbD0iI0Q0QTAxNyIvPjxwYXRoIGQ9Ik0xODEgMTQyIEgzMzMgTTM1OCAxNDIgSDUyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRDRBMDE3IiBzdHJva2Utd2lkdGg9Ii45Ii8+PGNpcmNsZSBjeD0iMzQ1LjUiIGN5PSIxNDIiIHI9IjMuNyIgZmlsbD0iI0Q0QTAxNyIvPjwvc3ZnPg==" alt="ALNA — הלוגו המקורי עם סמל המסלולים"><small>דוגמה סינתטית · למידה והחלטת המשך</small></header>
-<p class="eyebrow">05 · כדי שהשינוי הבא לא יתחיל שוב מאפס</p><h2 id="p5">מה ציפינו. מה קרה.<br>מה לומדים ומה משנים.</h2>
-<p class="lead">המטרה היא להשאיר לארגון וליועצת בסיס משותף להחלטה הבאה — עם הנתונים, ההקשר והנימוק.</p>
-<div class="learning-cycle"><div class="item"><span class="number">1</span><div><h3>לפני הפעולה: מתעדים ציפייה</h3><p>יותר תוכניות קשר מוסכמות, דרך מענה שהובנה ועומס צוות שאפשר לקיים. שומרים בסיס מדידה ומועד בחינה.</p></div></div><div class="item"><span class="number">2</span><div><h3>בנקודת המעקב: בודקים מה קרה</h3><p>הארגון מוסיף ביצוע ומדידות. היועצת בוחנת גם חסרים, אי־מענה, נגישות ושינויים אחרים בתקופה.</p></div></div><div class="item"><span class="number">3</span><div><h3>מפרשים יחד: מה זה מלמד?</h3><p>האם התוכנית יושמה? האם דרך הקשר שימושית? האם נוספה עבודה? פעילות אינה תועלת, ושינוי במדד אינו לבדו הוכחה לסיבה.</p></div></div><div class="item"><span class="number">4</span><div><h3>מחליטים ומתעדים: מה עכשיו?</h3><p>ממשיכים, מתאימים או עוצרים את הניסוי, עם נימוק, אחראי ומועד נוסף. הגרסה הקודמת נשמרת; שינוי בתוכנית אינו מוחק את ההחלטה המקורית.</p></div></div></div>
-<div class="grid space"><div class="box goldline"><h3>שלוש נקודות מבט</h3><p><strong>האדם:</strong> בחירה, נגישות והבנת המענה.<br><strong>הצוות:</strong> אחריות, גיבוי ועומס.<br><strong>הארגון:</strong> יכולת לקיים את הפעולה וללמוד ממנה.</p></div><div class="box goldline"><h3>גם מה שלא השתנה חשוב</h3><p>מתעדים מגבלות, הסברים חלופיים ומידע חסר. הגעה לשירות וחוויית האדם הן תוצאות נוספות לבדיקה — אין להן כאן נתונים או תועלת מוכחת.</p></div></div>
-<div class="box dark"><p class="eyebrow">מה ALNA נועדה לחבר עבור הארגון?</p><p><strong>מה גילינו → מה עשוי להסביר → למה הפעולה מתאימה → מה הוחלט → מה נמדד → מה משנים.</strong></p><p>היועצת מלווה את השיקול המקצועי; הארגון שותף לבחירה ולעבודה. הרצף המתועד מאפשר לחזור להחלטה ולהמשיך ממנה.</p></div>
-<p class="guard"><strong>בחינה חוזרת לאורך זמן:</strong> כאשר מבצעים אבחון חוזר, בודקים שהשאלות, האוכלוסייה, התקופה והמדדים מאפשרים השוואה. אם לא — מסמנים את המגבלה, ולא מציגים שיפור אוטומטי.</p>
-<p class="note">כל התרחיש סינתטי; לא הוזנו תוצאות ולא התקבלה החלטת המשך אמיתית. בדיקה או עצירת הרחבה אינן הוראה להפסיק מענה נדרש. ההמחשה אינה מחליפה את הדוח המקצועי המלא, את הרשאות השימוש או את אישור היועצת.</p>
-<footer class="footer"><span>ALNA · דוגמה סינתטית · תיעוד ההחלטה הוא חלק מהלמידה</span><span>5 / 5</span></footer></section>
-</body></html>
+  <section class="rp-hero">
+    <p class="eyebrow">דוח לדוגמה</p>
+    <h1>מהאבחון לפעולה וללמידה.</h1>
+    <p class="lead">ככה נראה דוח של ALNA: מה מצאנו, למה דווקא ההמלצה הזאת, מי עושה מה, ואיך חוזרים לבדוק אם זה עזר.</p>
+    <span class="synthetic">תרחיש סינתטי. הארגון, הנתונים וההחלטות בדויים.</span>
+    <nav class="rp-toc" aria-label="פרקי הדוח">
+      <a href="#p1"><b>01</b> תקציר האבחון</a>
+      <a href="#p2"><b>02</b> למה ההמלצה הזאת</a>
+      <a href="#p3"><b>03</b> תוכנית פעולה</a>
+      <a href="#p4"><b>04</b> מעקב משותף</a>
+      <a href="#p5"><b>05</b> למידה והמשך</a>
+      <button type="button" class="printbtn" onclick="window.print()">הדפסה או שמירה כ-PDF</button>
+    </nav>
+  </section>
+
+  <section class="rp-ch" id="p1" aria-labelledby="h1x">
+    <div class="chno"><span>01</span><p>התמונה המרכזית לארגון</p></div>
+    <h2 id="h1x">תקציר האבחון: קשר ומענה במהלך ההמתנה לשירות</h2>
+    <p class="meta">ארגון טיפול ושיקום מדומה · תהליך: מהכניסה להמתנה ועד תחילת השירות · מחזור הדגמה של חודש</p>
+
+    <div class="key"><p class="eyebrow">המסקנה המרכזית בתרחיש</p><h3>קיים מסלול מענה אנושי, אבל הקשר בזמן ההמתנה לא מתואם באופן עקבי.</h3><p>הכיוון המוצע: להסדיר עם האדם מי יוצר קשר, מתי ובאיזה ערוץ, ואיך פונים למענה, עם אחריות וגיבוי ברורים.</p></div>
+
+    <div class="grid2">
+      <div class="card"><p class="eyebrow">הפער המרכזי</p><div class="stat">8 <span>מתוך 10</span></div><h3>בלי תוכנית קשר מוסכמת</h3><p>בשש רשומות גם דרך המענה לא ברורה. הקבוצות עשויות לחפוף.</p></div>
+      <div class="card"><p class="eyebrow">מה כבר עובד</p><div class="stat">2 <span>מתוך 10</span></div><h3>עם תוכנית קשר מוסכמת</h3><p>יש בסיס מקומי שאפשר ללמוד ממנו, ובתרחיש הוגדר מענה אנושי זמין.</p></div>
+    </div>
+
+    <h3>שלושה כיווני פעולה מוצעים</h3>
+    <ol class="steps">
+      <li><span class="n">1</span><div><h3>להתמקד בתיאום הקשר בזמן ההמתנה</h3><p>הפער נוגע לאחריות, לעדכון ולדרך המענה. לא הוכח שהסיבה היא חוסר מיומנות או מוטיבציה.</p></div></li>
+      <li><span class="n">2</span><div><h3>לבחון תוכנית קשר בהיקף מצומצם</h3><p>היועצת בתרחיש בחרה ערוץ ומועד מוסכמים, אחראית וגיבוי, בכפוף לרצון האדם, לנגישות ולהרשאות.</p></div></li>
+      <li><span class="n">3</span><div><h3>לבדוק יישום, הבנה ועומס לפני הרחבה</h3><p>יעד בדיוני: 8 מתוך 10 עם תוכנית מוסכמת עד הבדיקה הראשונה. במקביל בודקים שדרך המענה ברורה ושהעומס על הצוות סביר.</p></div></li>
+    </ol>
+
+    <div class="next"><b>הצעד הבא</b><div>רכזת הקשר והיועצת בודקות שאפשר להתחיל. הבדיקה הראשונה נקבעה לשבועיים אחרי ההתחלה, ואחריה מחליטים אם להמשיך, להתאים או לעצור.</div></div>
+    <p class="note"><strong>מה עדיין לא ידוע:</strong> אין עדיין נתוני מעקב או הוכחה שהפעולה עוזרת, וההתאמה לארגון אמיתי לא נבדקה. זו דוגמה להמחשה בלבד, ולא אבחון שבוצע או תוצאות של ארגון. הפעולה עצמה לא מוסיפה מקומות ולא מקצרת את התור.</p>
+  </section>
+
+  <section class="rp-ch" id="p2" aria-labelledby="h2x">
+    <div class="chno"><span>02</span><p>למה דווקא ההמלצה הזאת?</p></div>
+    <h2 id="h2x">הפעולה נבחרת לפי הפער, לא לפי הפתרון הזמין.</h2>
+    <p class="lead">מבחינים בין מה שרואים, ההסבר האפשרי ומה שעוד צריך לברר. רק אחר כך משווים כיווני פעולה.</p>
+
+    <div class="grid2">
+      <div class="card"><p class="eyebrow">הבסיס בדוגמה</p><p>8 מתוך 10 רשומות בלי תוכנית קשר. בשש מהן דרך המענה לא ברורה. הוגדר מסלול מענה אנושי זמין.</p></div>
+      <div class="card"><p class="eyebrow">ההשערה לבדיקה</p><p>פער בהגדרת האחריות ובתיאום הערוץ והמועד עשוי לתרום לחוסר הבהירות. זו השערה, לא סיבה שהוכחה.</p></div>
+    </div>
+
+    <table>
+      <caption>השוואת כיוונים בתרחיש. זו לא דירוג אוטומטי.</caption>
+      <thead><tr><th style="width:22%">כיוון פעולה</th><th style="width:44%">מה בודקים</th><th>מה זה אומר לבחירה</th></tr></thead>
+      <tbody>
+        <tr><td>אחריות ורצף קשר</td><td data-h="מה בודקים">האם חסרים תיאום קשר ודרך ברורה למענה? האם יש מענה אנושי שאפשר להישען עליו?</td><td data-h="מה זה אומר לבחירה"><span class="chosen">הכיוון שנבחר</span><br>עם גיבוי, בחירת ערוץ ובדיקת עומס.</td></tr>
+        <tr><td>הדרכת צוות</td><td data-h="מה בודקים">האם יש ראיה לפער בידע או במיומנות, או שהקושי בתהליך ובתנאי העבודה?</td><td data-h="מה זה אומר לבחירה">לא נמצא פער מיומנות שמצדיק הדרכה כצעד ראשון.</td></tr>
+        <tr><td>תזכורת אוטומטית</td><td data-h="מה בודקים">האם יש אחראית, ערוץ מתאים וכתובת אנושית שאפשר לפנות אליה?</td><td data-h="מה זה אומר לבחירה">יכולה לעזור בהמשך, אבל לבדה לא יוצרת אחריות או מענה.</td></tr>
+      </tbody>
+    </table>
+
+    <div class="key"><p class="eyebrow">ההתאמה שבחרה היועצת</p><p>תוכנית קשר מוסכמת עם האדם: ערוץ ומועד נגישים, אחראית וגיבוי, ודרך ברורה למענה. בודקים זמן ומשאבים לפני הרחבה, מכבדים סירוב, ולא מייחסים את הפער לחוסר מוטיבציה.</p></div>
+
+    <p class="guard"><strong>מה עשוי לשנות את ההחלטה?</strong> אם המענה האנושי לא זמין, אין בסיס להצעה במתכונת הזו. אם הערוץ לא מתאים או שהעומס גבוה, מתאימים ובודקים מחדש. תוספת כוח אדם, שינוי בתור או טיפול זמני דורשים בירור נפרד.</p>
+    <p class="note">כל הפרטים בתרחיש הומצאו. לא נאספו כאן ראיונות, ולא הוכחו חרדה, חוסר אמון או תועלת. באבחון אמיתי נדרשים מקורות מקומיים מורשים ובדיקה של הסברים אחרים. אין כאן אבחון סיכון, דירוג עובדים או הוכחת יעילות.</p>
+  </section>
+
+  <section class="rp-ch" id="p3" aria-labelledby="h3x">
+    <div class="chno"><span>03</span><p>מה עושים ומי אחראי</p></div>
+    <h2 id="h3x">מהמלצה לצעד שאפשר להתחיל בו.</h2>
+    <p class="lead">המלצה הופכת לתוכנית כשברור מי עושה מה, באילו תנאים ומתי חוזרים לבדוק אותה.</p>
+
+    <div class="key"><h3>הפעולה שנבחרה בדוגמה</h3><p>להסדיר תוכנית קשר לעשרת מקרי ההמתנה בתרחיש, שבהם הוגדר רצון להשתתף: ערוץ נגיש, מועד, אחראית, גיבוי ודרך למענה.</p></div>
+
+    <div class="rows">
+      <div><b>אחריות</b><span>רכזת קשר מובילה, ורכזת נוספת היא הגיבוי. היועצת ובעלת התהליך בודקות התאמה ועומס.</span></div>
+      <div><b>לפני שמתחילים</b><span>בודקים הרשאה לפנייה ולשימוש במידע, רצון והעדפות, נגישות וזמינות של מענה אנושי. סירוב או חוסר מענה הם לא סיבה להוציא מישהו מההמתנה.</span></div>
+      <div><b>התחלה</b><span>היום הראשון של מחזור הניסוי המצומצם.</span></div>
+      <div><b>בדיקה ראשונה</b><span>שבועיים אחרי ההתחלה. בודקים תיאום קשר, הבנה של דרך המענה ועומס על הצוות.</span></div>
+      <div><b>סיכום המחזור</b><span>בסוף החודש. מסכמים את המידע ומחליטים אם להמשיך, להתאים או לעצור.</span></div>
+    </div>
+
+    <div class="grid2">
+      <div class="card"><p class="eyebrow">מדד הצלחה לדוגמה</p><p><strong>לפחות 8 מתוך 10</strong> עם ערוץ ומועד קשר מוסכמים עד הבדיקה הראשונה, לעומת 2 מתוך 10 בבסיס.</p></div>
+      <div class="card"><p class="eyebrow">קו אדום לדוגמה</p><p><strong>עד 10 דקות צוות בממוצע לכל קשר</strong>, לעומת 6 דקות בבסיס. חריגה מחייבת בדיקה לפני הרחבה.</p></div>
+    </div>
+    <p class="note">הבסיס, היעדים והזמנים לקוחים מהתרחיש הבדיוני. הם לא ספים מקצועיים כלליים ולא תוצאות שנמדדו. בשימוש אמיתי היועצת והארגון מתאימים את התוכנית לנתונים וליכולת המקומית.</p>
+  </section>
+
+  <section class="rp-ch" id="p4" aria-labelledby="h4x">
+    <div class="chno"><span>04</span><p>מהדוח לתוכנית עבודה חיה</p></div>
+    <h2 id="h4x">אותה החלטה. המשך עבודה משותף.</h2>
+    <p class="lead">הארגון מעדכן את הביצוע, והיועצת בודקת את המידע ואת ההתאמה. העדכונים והמדידה נשארים מחוברים לממצא ולהחלטה המקוריים.</p>
+
+    <div class="ws">
+      <div class="ws-head"><span style="color:#FAF8F2;font-weight:700;font-size:16px">רשומת פעולה ומעקב</span><span>המחשה של המבנה, לא מסך פעיל במערכת</span></div>
+      <div class="ws-body">
+        <p class="eyebrow">הקשר להחלטה</p>
+        <h3>הסדרת קשר בזמן ההמתנה</h3>
+        <p>המקור בתרחיש: 8 מתוך 10 בלי תוכנית קשר. ההחלטה: תיאום קשר מוסכם עם אחריות וגיבוי.</p>
+        <div class="mini"><div><span>אחראית בארגון</span><strong>רכזת הקשר</strong></div><div><span>בדיקה ראשונה</span><strong>אחרי שבועיים</strong></div><div><span>עדכון ביצוע</span><strong>עוד לא הוזן</strong></div></div>
+        <div class="grid2" style="margin-bottom:0">
+          <div><h3>הארגון מעדכן</h3><p>מה בוצע, אילו חסמים עלו ומה נמדד. מסמן מידע חסר ומצרף תיעוד לפי ההרשאות.</p></div>
+          <div><h3>היועצת בודקת</h3><p>האם המידע מספיק, מה משמעות התוצאה, והאם צריך לחזור לבירור או להתאים את הפעולה.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <table>
+      <caption>אותם מדדים מהתוכנית. אף אחד מהם עוד לא נמדד.</caption>
+      <thead><tr><th style="width:24%">מה בודקים</th><th>הבסיס והיעד בתרחיש</th><th style="width:20%">עדכון בפועל</th></tr></thead>
+      <tbody>
+        <tr><td>תוכניות קשר מוסכמות</td><td data-h="הבסיס והיעד">בסיס: 2 מתוך 10. יעד: לפחות 8 מתוך 10 עד הבדיקה הראשונה.</td><td data-h="עדכון בפועל">עוד לא נמדד</td></tr>
+        <tr><td>ערוץ שנבחר ודרך מענה ברורה</td><td data-h="הבסיס והיעד">מתוך התוכניות שהושלמו. יעד לדוגמה: בכולן. המספר מתעדכן לפי הנתון בפועל.</td><td data-h="עדכון בפועל">עוד לא נמדד</td></tr>
+        <tr><td>דקות צוות לכל קשר</td><td data-h="הבסיס והיעד">בסיס: 6 דקות. קו אדום: עד 10 דקות בממוצע. חריגה מחייבת בדיקה לפני הרחבה.</td><td data-h="עדכון בפועל">עוד לא נמדד</td></tr>
+      </tbody>
+    </table>
+
+    <p class="guard"><strong>מה נשאר זמין להמשך?</strong> הדוח המאושר, התוכנית שנבחרה והנימוק שלה, עדכוני המעקב והחלטת ההמשך. הארגון רואה רק תוכן שאושר ופורסם עבורו. ההערות המקצועיות הפנימיות נשארות נפרדות.</p>
+    <p class="note">זו המחשה של אופן העבודה, ולא תיעוד של שימוש במערכת. אין כאן נתוני אנשים, תוצאות מעקב או כפתורים פעילים.</p>
+  </section>
+
+  <section class="rp-ch" id="p5" aria-labelledby="h5x">
+    <div class="chno"><span>05</span><p>כדי שהשינוי הבא לא יתחיל מאפס</p></div>
+    <h2 id="h5x">מה ציפינו. מה קרה. מה לומדים ומה משנים.</h2>
+    <p class="lead">המטרה היא להשאיר לארגון וליועצת בסיס משותף להחלטה הבאה, עם הנתונים, ההקשר והנימוק.</p>
+
+    <ol class="steps">
+      <li><span class="n">1</span><div><h3>לפני הפעולה: מתעדים מה מצפים לראות</h3><p>יותר תוכניות קשר מוסכמות, דרך מענה ברורה ועומס שהצוות יכול לעמוד בו. שומרים את נתוני הבסיס ואת מועד הבדיקה.</p></div></li>
+      <li><span class="n">2</span><div><h3>בבדיקה: מה קרה בפועל</h3><p>הארגון מוסיף ביצוע ומדידות. היועצת בודקת גם מה חסר, מי לא נענה, נגישות ושינויים אחרים באותה תקופה.</p></div></li>
+      <li><span class="n">3</span><div><h3>מפרשים יחד: מה זה מלמד</h3><p>האם התוכנית יושמה? האם דרך הקשר עוזרת? האם נוספה עבודה? פעילות היא לא תועלת, ושינוי במדד הוא לא לבדו הוכחה לסיבה.</p></div></li>
+      <li><span class="n">4</span><div><h3>מחליטים ומתעדים: מה עכשיו</h3><p>ממשיכים, מתאימים או עוצרים, עם נימוק, אחראי ומועד נוסף. הגרסה הקודמת נשמרת, ושינוי בתוכנית לא מוחק את ההחלטה המקורית.</p></div></li>
+    </ol>
+
+    <div class="grid2">
+      <div class="card"><p class="eyebrow">שלוש נקודות מבט</p><p><strong>האדם:</strong> בחירה, נגישות והבנת המענה.<br><strong>הצוות:</strong> אחריות, גיבוי ועומס.<br><strong>הארגון:</strong> היכולת לקיים את הפעולה וללמוד ממנה.</p></div>
+      <div class="card"><p class="eyebrow">גם מה שלא השתנה חשוב</p><p>מתעדים מגבלות, הסברים אחרים ומידע חסר. הגעה לשירות וחוויית האדם הן תוצאות נוספות לבדיקה, ואין עליהן כאן נתונים.</p></div>
+    </div>
+
+    <div class="key"><p class="eyebrow">מה ALNA מחברת עבור הארגון</p><p class="chain">מה מצאנו ← מה עשוי להסביר ← למה הפעולה מתאימה ← מה הוחלט ← מה נמדד ← מה משנים</p><p>היועצת מלווה את השיקול המקצועי, והארגון שותף לבחירה ולעבודה. כל השלבים מתועדים, כך שאפשר לחזור להחלטה ולהמשיך ממנה.</p></div>
+
+    <p class="guard"><strong>אבחון חוזר לאורך זמן:</strong> בודקים שהשאלות, האוכלוסייה, התקופה והמדדים מאפשרים השוואה. אם לא, מציינים את המגבלה ולא מציגים שיפור באופן אוטומטי.</p>
+    <p class="note">כל התרחיש סינתטי. לא הוזנו תוצאות ולא התקבלה החלטת המשך אמיתית. עצירה של הרחבה היא לא הוראה להפסיק מענה שנדרש. ההמחשה לא מחליפה את הדוח המקצועי המלא, את ההרשאות או את אישור היועצת.</p>
+  </section>
+
+  <section class="rp-end">
+    <h2>רוצים דוח כזה על תהליך אצלכם?</h2>
+    <p>מתחילים בתהליך אחד שתקוע. בשיחת היכרות קצרה נבין מה כבר ידוע ומה עוד צריך לבדוק.</p>
+    <div class="btns"><a class="btn btn-gold" href="https://calendly.com/alna-insights" target="_blank" rel="noopener">קביעת שיחת היכרות</a><a class="btn-line" href="/how-alna-thinks.html#library">מאיפה מגיעות ההמלצות</a></div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="fgrid">
+    <div>
+      <img class="flogo" src="/assets/img/alna-wordmark-white.svg" alt="ALNA" width="550" height="184">
+      <p>מערכת לאבחון ולשיפור תהליכים בעמותות ובארגוני טיפול, שיקום ורווחה.</p>
+      <div class="soc"><a href="https://www.linkedin.com/company/alna-systems/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.facebook.com/profile.php?id=61592089082033" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+    </div>
+    <div>
+      <p class="fh">קישורים</p>
+      <div class="fcol"><a href="/process-improvement.html">אבחון ושיפור תהליכים</a><a href="/how-alna-thinks.html">הגישה שלנו</a><a href="/knowledge-hub.html">מרכז ידע</a><a href="/sample-report-r04.html">דוח לדוגמה</a><a href="/consultants.html">ליועצות ולאנשי מקצוע</a><a href="/about.html">אודות</a></div>
+    </div>
+    <div>
+      <p class="fh">יצירת קשר</p>
+      <div class="fcol"><a href="https://calendly.com/alna-insights" target="_blank" rel="noopener">קביעת שיחת היכרות</a><a href="tel:+972545206037">054-520-6037</a><a href="mailto:hello@alnasystems.com">hello@alnasystems.com</a></div>
+    </div>
+  </div>
+  <div class="fbot"><div><span>© ALNA 2026</span><span><a href="/privacy-policy.html">מדיניות פרטיות</a><a href="/accessibility.html">הצהרת נגישות</a><a href="#" id="cookie-prefs-link">העדפות עוגיות</a><a href="/en/" lang="en" hreflang="en">English</a></span></div></div>
+</footer>
+
+<div id="cookie-consent-banner" role="region" aria-label="הודעת עוגיות" style="display:none;position:fixed;bottom:0;right:0;left:0;z-index:90;background:#214669;color:#FAF8F2;padding:18px 24px;box-shadow:0 -10px 30px rgba(0,0,0,.25);flex-direction:column;gap:14px;align-items:center;text-align:center">
+  <div style="max-width:760px;font-size:14.5px;line-height:1.6;color:#dfe4e9">
+    האתר משתמש בעוגיות אנליטיות כדי להבין כיצד משתמשים באתר ולשפר אותו. ניתן לאשר או לדחות את השימוש בהן. פרטים נוספים ב<a href="/privacy-policy.html" style="color:#D4A017;text-decoration:underline">מדיניות הפרטיות</a>.
+  </div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center">
+    <button id="cookie-accept" type="button" style="background:#D4A017;color:#214669;font-weight:700;font-size:14.5px;padding:10px 26px;border-radius:7px;border:none;cursor:pointer">מאשר/ת</button>
+    <button id="cookie-decline" type="button" style="background:transparent;color:#FAF8F2;font-weight:600;font-size:14.5px;padding:10px 26px;border-radius:7px;border:1px solid rgba(245,241,234,.35);cursor:pointer">דוחה</button>
+  </div>
+</div>
+
+<script src="/js/consent.js"></script>
+<script src="/js/booking-event.js" defer></script>
+<script>
+{const hd=document.querySelector('header.top'),mb=hd.querySelector('.mbtn');
+mb.onclick=()=>{const o=hd.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+hd.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{hd.classList.remove('open');mb.setAttribute('aria-expanded','false')}));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&hd.classList.contains('open')){hd.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.focus()}});
+const sc=()=>hd.classList.toggle('scrolled',scrollY>10);addEventListener('scroll',sc,{passive:true});sc();}
+</script>
+</body>
+</html>
