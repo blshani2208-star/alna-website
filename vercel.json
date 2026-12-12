@@ -1,45 +1,215 @@
 {
-  "$schema": "https://openapi.vercel.sh/vercel.json",
-  "redirects": [
-    {
-      "source": "/privacy.html",
-      "destination": "/privacy-policy.html",
-      "permanent": true
-    },
-    {
-      "source": "/cookies.html",
-      "destination": "/privacy-policy.html",
-      "permanent": true
-    },
-    {
-      "source": "/sample-report.html",
-      "destination": "/sample-report-r04.html",
-      "permanent": true
-    },
-    {
-      "source": "/en/sample-report.html",
-      "destination": "/sample-report-r04.html",
-      "permanent": true
-    },
-    {
-      "source": "/site",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/site/",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/site/index.html",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/site/:path*",
-      "destination": "/:path*",
-      "permanent": true
-    }
-  ]
+    "$schema":  "https://openapi.vercel.sh/vercel.json",
+    "redirects":  [
+                      {
+                          "source":  "/privacy.html",
+                          "destination":  "/privacy-policy.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/cookies.html",
+                          "destination":  "/privacy-policy.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/sample-report.html",
+                          "destination":  "/sample-report-r04.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/en/sample-report.html",
+                          "destination":  "/sample-report-r04.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/site",
+                          "destination":  "/",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/site/",
+                          "destination":  "/",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/site/index.html",
+                          "destination":  "/",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/site/:path*",
+                          "destination":  "/:path*",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/about",
+                          "destination":  "/about.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/about/",
+                          "destination":  "/about.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/accessibility",
+                          "destination":  "/accessibility.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/accessibility/",
+                          "destination":  "/accessibility.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/consultants",
+                          "destination":  "/consultants.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/consultants/",
+                          "destination":  "/consultants.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/fit-check",
+                          "destination":  "/fit-check.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/fit-check/",
+                          "destination":  "/fit-check.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/how-alna-thinks",
+                          "destination":  "/how-alna-thinks.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/how-alna-thinks/",
+                          "destination":  "/how-alna-thinks.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/knowledge-hub",
+                          "destination":  "/knowledge-hub.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/knowledge-hub/",
+                          "destination":  "/knowledge-hub.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/privacy-policy",
+                          "destination":  "/privacy-policy.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/privacy-policy/",
+                          "destination":  "/privacy-policy.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/process-improvement",
+                          "destination":  "/process-improvement.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/process-improvement/",
+                          "destination":  "/process-improvement.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/sample-report-r04",
+                          "destination":  "/sample-report-r04.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/sample-report-r04/",
+                          "destination":  "/sample-report-r04.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/en/about",
+                          "destination":  "/en/about.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/en/about/",
+                          "destination":  "/en/about.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/en/accessibility",
+                          "destination":  "/en/accessibility.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/en/accessibility/",
+                          "destination":  "/en/accessibility.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/en/consultants",
+                          "destination":  "/en/consultants.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/en/consultants/",
+                          "destination":  "/en/consultants.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/en/fit-check",
+                          "destination":  "/en/fit-check.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/en/fit-check/",
+                          "destination":  "/en/fit-check.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/en/how-alna-thinks",
+                          "destination":  "/en/how-alna-thinks.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/en/how-alna-thinks/",
+                          "destination":  "/en/how-alna-thinks.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/en/knowledge-hub",
+                          "destination":  "/en/knowledge-hub.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/en/knowledge-hub/",
+                          "destination":  "/en/knowledge-hub.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/en/privacy-policy",
+                          "destination":  "/en/privacy-policy.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/en/privacy-policy/",
+                          "destination":  "/en/privacy-policy.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/en/process-improvement",
+                          "destination":  "/en/process-improvement.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/en/process-improvement/",
+                          "destination":  "/en/process-improvement.html",
+                          "permanent":  true
+                      }
+                  ]
 }
