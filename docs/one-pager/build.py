@@ -15,7 +15,9 @@ from reportlab.lib.utils import ImageReader
 import pypdfium2 as pdfium
 from pypdf import PdfReader
 for name in ['Heebo','HeeboMedium']:
- pdfmetrics.registerFont(TTFont(name,str(PREV/'fonts'/f'{name}.ttf')))
+ f=TTFont(name,str(PREV/'fonts'/f'{name}.ttf'))
+ if name=='HeeboMedium': f.face.name=b'Heebo-Medium'
+ pdfmetrics.registerFont(f)
 CREAM='#FAF8F2';BLUE='#214669';GOLD='#D4A017';MUTED='#526172';DG='#7F600D'
 P=O/'ALNA-One-Pager-HE.pdf'
 c=canvas.Canvas(str(P),pagesize=(595.276,841.89));c.setTitle('ALNA | תמונה ארגונית, החלטות ולמידה');c.setAuthor('ALNA Systems');c.setCreator('ALNA Systems');c._doc.Catalog.Lang=PDFString('he-IL')
@@ -40,24 +42,22 @@ def para(s,y,size=11.5,leading=18,width=507,**kw):
 rect(0,0,596,842,CREAM)
 c.drawImage(ImageReader(str(R/'assets/logo-wordmark.png')),421,779,width=130,height=39,mask='auto',preserveAspectRatio=True)
 text('להבין. לשנות. ללמוד.',795,11,right=210,width=166)
-text('לארגוני טיפול, שיקום ורווחה',774,10,color=MUTED,right=210,width=166)
-text('עוד ישיבה. עוד החלטה.',738,27,'HeeboMedium')
-text('ומה באמת משתנה בשטח?',702,27,'HeeboMedium')
-text('הצוותים מתאמצים. הדחוף עדיין מנהל את היום.',670,14,'HeeboMedium')
-text('בתוך העומס מתקבלות החלטות בכל יום. אבל איפה נכון להשקיע את המאמץ?',648,11.5)
-text('ואיך יודעים אם השינויים שכבר ניסיתם עזרו?',630,11.5)
-text('ALNA מחברת נתונים, מסמכים וידע מהשטח לתמונה משותפת ולצעדים מנומקים.',610,11.5)
-text('כל זאת בשילוב מערכת טכנולוגית וליווי מקצועי.',592,11.5)
+text('לעמותות ולארגונים חברתיים',774,10,color=MUTED,right=210,width=166)
+text('מכיבוי שריפות לדרך ברורה.',738,28,'HeeboMedium')
+text('הצוותים מתאמצים. הדחוף עדיין מנהל את היום.',697,14,'HeeboMedium')
+text('בתוך העומס מתקבלות החלטות בכל יום. אבל איפה נכון להשקיע את המאמץ?',675,11.5)
+text('ואיך יודעים אם השינויים שכבר ניסיתם עזרו?',657,11.5)
+para('ALNA משלבת טכנולוגיה וידע מקצועי מעולמות הטיפול והרווחה, ומחברת נתונים וניסיון מהשטח כדי להבין מה משפיע על העבודה בעמותות ובארגונים חברתיים ומה כדאי לשפר.',630,11.5,18)
 rect(44,531,507,51,'#FFFFFF',9)
 for right,label,sub in [(534,'רשימות המתנה','שלא מתקצרות'),(365,'עומס ותיאום','כשהדחוף מנהל את היום'),(196,'רצף הטיפול','כשהמידע והאחריות לא עוברים')]:
  text(label,561,12,'HeeboMedium',right=right,width=152)
  text(sub,542,9.6,color=MUTED,right=right,width=152)
 rect(44,354,507,158,BLUE,12)
 text('בסיום האבחון',490,11,'HeeboMedium',color='#FFFFFF',right=531,width=467)
-para('תמונה ארגונית מבוססת, ממצאים והמלצות מנומקות ותוכנית פעולה עם סדרי עדיפויות, אחריות ומדדים. הארגון בוחר במה להתמקד, בליווי מקצועי.',469,12,19,color='#FFFFFF',right=531,width=467)
-text('האבחון הוא ההתחלה. הידע נשאר להמשך.',419,12,'HeeboMedium',color='#FFFFFF',right=531,width=467)
+para('מיפוי של המצב והתהליך, ממצאים והמלצות מנומקות ותוכנית פעולה עם סדרי עדיפויות, אחריות ומדדים. הארגון בוחר במה להתמקד, בליווי מקצועי.',469,12,19,color='#FFFFFF',right=531,width=467)
+text('זה לא נגמר בדוח.',419,12,'HeeboMedium',color='#FFFFFF',right=531,width=467)
 text('בהמשך, לבחירתכם: מנוי מערכת וליווי מקצועי',397,11,'HeeboMedium',color='#FFFFFF',right=531,width=467)
-para('מתכננים את הצעד שנבחר, עוקבים אחר היישום ובוחנים מה השתנה. בכל מחזור משתמשים במה שכבר נלמד כדי להחליט מה לשמר ומה להתאים.',378,11,17,color='#FFFFFF',right=531,width=467)
+para('מקדמים את הפעולה שנבחרה, בוחנים מה השתנה בעקבות היישום ומשתמשים במה שנלמד כדי להחליט מה לשמר ומה להתאים בהמשך.',378,11,17,color='#FFFFFF',right=531,width=467)
 text('איך מתחילים',338,11,'HeeboMedium',color=DG)
 text('מתחילים בסוגיה אחת שחשוב לכם לקדם.',316,15,'HeeboMedium')
 para('בוחרים יחד את המיקוד ואת המידע שנדרש. הארגון מביא מסמכים קיימים, ידע מהשטח ואשת קשר לתיאום, ובוחן איתנו את הממצאים וצעדי הפעולה.',294,11.5,18)
