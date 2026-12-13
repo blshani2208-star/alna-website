@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>הדמיה ליועצות: מאשרים, רואים מה הלקוח מקבל ומעדכנים | ALNA</title>
+<meta name="description" content="הדמיה לחיצה של העבודה ב-ALNA ליועצות ויועצים ארגוניים: מאשרים ממצאים והמלצות, רואים בדיוק מה הלקוח מקבל, וחוזרים לעדכן בעצמכם. נתונים סינתטיים.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://alnasystems.com/consultant-demo.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:site_name" content="ALNA Systems">
+<meta property="og:title" content="הדמיה ליועצות: מאשרים, רואים מה הלקוח מקבל ומעדכנים | ALNA">
+<meta property="og:description" content="הדמיה לחיצה של העבודה ב-ALNA ליועצות ויועצים ארגוניים. נתונים סינתטיים.">
+<meta property="og:url" content="https://alnasystems.com/consultant-demo.html">
+<meta property="og:image" content="https://alnasystems.com/assets/img/og-image.jpg">
+<meta name="theme-color" content="#214669">
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/img/favicon-32.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="assets/fonts/heebo-hebrew-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/home-r2.css">
+<style>
+/* Consultant demo: four clickable steps, synthetic data, same scenario as the sample report */
+.dm-hero,.dm{padding-inline:max(5vw,16px)}
+.dm-hero{padding-top:120px;padding-bottom:26px}
+.dm-hero h1{font-size:clamp(30px,4.4vw,48px);line-height:1.15;margin:0 0 14px}
+.dm-hero h1 span{color:var(--goldtext)}
+.dm-hero p{max-width:720px;color:var(--muted);font-size:18px;line-height:1.7;margin:0}
+.dm-pill{display:inline-block;background:var(--white);border:1px solid var(--line2);color:var(--goldtext);border-radius:999px;padding:5px 14px;font-size:14px;font-weight:600;margin-bottom:16px}
+.dm{padding-top:10px;padding-bottom:70px}
+.dm-steps{scroll-margin-top:96px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;list-style:none;margin:0 0 18px;padding:0}
+.dm-steps button{width:100%;text-align:start;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font:inherit;color:var(--ink);cursor:pointer;display:flex;gap:10px;align-items:center}
+.dm-steps button b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--cream);border:1px solid var(--line2);font-size:14px;flex:none}
+.dm-steps button span{font-size:15px;font-weight:600;line-height:1.3}
+.dm-steps button[aria-selected="true"]{border-color:var(--blue);box-shadow:0 0 0 2px var(--blue) inset}
+.dm-steps button[aria-selected="true"] b{background:var(--blue);color:var(--white);border-color:var(--blue)}
+.dm-steps button.done b{background:var(--gold);border-color:var(--gold);color:var(--blue)}
+.dm-steps button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.dm-panel{background:var(--white);border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:0 24px 50px rgb(33 70 105 / .10)}
+.dm-panel[hidden]{display:none}
+.dm-panel h2{font-size:26px;margin:0 0 6px}
+.dm-panel .lead{color:var(--muted);margin:0 0 20px;font-size:16.5px;line-height:1.65}
+.dm-tag{display:inline-block;font-size:13px;font-weight:600;border-radius:999px;padding:3px 10px;background:var(--cream);border:1px solid var(--line2);color:var(--ink)}
+.dm-tag.ok{background:var(--gold);border-color:var(--gold);color:var(--blue)}
+.dm-tag.lock{background:var(--white);color:var(--muted)}
+.dm-org{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 14px;align-items:center;border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}
+.dm-org b{font-size:17px}
+.dm-org small{grid-column:1/-1;color:var(--muted);font-size:14px}
+.dm-org.ready{border-color:var(--gold);background:#fffaf0}
+.dm-bar{grid-column:1/-1;height:8px;background:var(--cream);border-radius:9px;overflow:hidden}
+.dm-bar i{display:block;height:100%;width:70%;background:var(--blue)}
+.dm-sec{margin:22px 0 10px;font-size:18px}
+.dm-card{border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:12px;background:var(--white)}
+.dm-card.approved{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+.dm-card.hiddenrec{opacity:.6;background:var(--cream)}
+.dm-card h3{font-size:17px;margin:0 0 8px;line-height:1.4}
+.dm-card p{margin:0 0 8px;line-height:1.65;font-size:15.5px}
+.dm-src{font-size:13.5px;color:var(--muted)}
+.dm-three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0}
+.dm-three div{background:var(--cream);border-radius:12px;padding:10px 12px;font-size:14.5px;line-height:1.55}
+.dm-three b{display:block;font-size:13px;color:var(--goldtext);margin-bottom:3px}
+.dm-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.dm-btn{font:inherit;font-size:14.5px;font-weight:600;border-radius:10px;padding:8px 14px;cursor:pointer;border:1px solid var(--blue);background:var(--white);color:var(--blue)}
+.dm-btn.pri{background:var(--blue);color:var(--white)}
+.dm-btn.gold{background:var(--gold);border-color:var(--gold);color:var(--blue)}
+.dm-btn[disabled]{opacity:.45;cursor:not-allowed}
+.dm-btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.dm-measure{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dm-measure div{border:1px dashed var(--line2);border-radius:12px;padding:10px 12px;font-size:15px;line-height:1.55}
+.dm-measure b{display:block;font-size:13px;color:var(--muted)}
+.dm-foot{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+.dm-foot small{color:var(--muted);font-size:14px}
+.dm-client{background:var(--cream);border-radius:18px;padding:18px}
+.dm-doc{background:var(--white);border-radius:14px;padding:22px;max-width:760px;margin:0 auto;box-shadow:0 10px 30px rgb(33 70 105 / .10)}
+.dm-doc .hd{display:flex;justify-content:space-between;gap:10px;align-items:center;border-bottom:2px solid var(--gold);padding-bottom:10px;margin-bottom:14px}
+.dm-doc .hd b{font-size:18px}
+.dm-doc h3{font-size:16.5px;margin:16px 0 6px}
+.dm-doc p,.dm-doc li{font-size:15px;line-height:1.65}
+.dm-doc ul{margin:0;padding-inline-start:20px}
+.dm-note{background:#fffaf0;border-inline-start:4px solid var(--gold);border-radius:8px;padding:10px 12px;margin:12px 0;font-size:15px;line-height:1.6}
+.dm-stamp{font-size:13px;font-weight:700;color:var(--goldtext)}
+.dm-two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.dm-two h3{font-size:17px;margin:0 0 10px}
+.dm-two ul{margin:0;padding:0;list-style:none}
+.dm-two li{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;font-size:15px;line-height:1.55}
+.dm-two li b{display:block}
+.dm-edit{border:1px solid var(--line2);border-radius:16px;padding:16px;margin-top:16px}
+.dm-edit [contenteditable="true"]{outline:2px dashed var(--gold);outline-offset:4px;border-radius:4px;background:#fffdf6}
+.dm-num{font-weight:700;border-bottom:1px dotted var(--muted);cursor:help}
+.dm-msg{min-height:24px;font-size:14.5px;color:var(--goldtext);font-weight:600;margin-top:8px}
+.dm-cta{text-align:center;padding:30px 0 0}
+.dm-cta h2{font-size:26px;margin:0 0 10px}
+.dm-cta p{color:var(--muted);margin:0 0 16px}
+.dm-cta .ctas{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+@media screen and (max-width:760px){
+  .dm-hero{padding-top:96px}
+  .dm-steps{grid-template-columns:1fr 1fr}
+  .dm-three,.dm-measure,.dm-two{grid-template-columns:1fr}
+  .dm-panel{padding:18px}
+  .dm-doc{padding:16px}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">דלג לתוכן הראשי</a>
+<header class="top">
+    <a class="logo" href="/"><img class="lg l" src="assets/img/alna-wordmark.svg" alt="ALNA" width="550" height="184"><img class="lg d" src="assets/img/alna-wordmark-white.svg" alt="" width="550" height="184"></a>
+    <nav aria-label="ניווט ראשי"><a href="/#how">איך זה עובד</a><a href="/how-alna-thinks.html">הגישה שלנו</a><a href="/knowledge-hub.html">מרכז ידע</a><a href="/sample-report-r04.html">דוח לדוגמה</a><a href="/about.html">אודות</a><a href="/consultants.html" class="navc" aria-current="page">ליועצות</a></nav>
+    <button type="button" class="mbtn" aria-expanded="false" aria-label="תפריט"><i></i><i></i><i></i></button>
+    <a class="btn btn-gold" href="/consultants.html#join">לרשימת ההתנסות</a>
+  </header>
+
+<main id="main">
+<section class="dm-hero">
+  <div class="wrap">
+    <span class="dm-pill">הדמיה לחיצה · נתונים סינתטיים</span>
+    <h1>ככה זה נראה אצלך. <span>מאשרת, רואה מה הלקוח מקבל, ומעדכנת.</span></h1>
+    <p>ארבעה צעדים בתרחיש לדוגמה של קשר עם אנשים שממתינים לשירות. לחצי על הכפתורים כמו שהיית עושה במערכת. שום דבר כאן לא נשמר.</p>
+  </div>
+</section>
+
+<section class="dm">
+  <div class="wrap">
+    <ol class="dm-steps" role="tablist" aria-label="שלבי ההדמיה">
+      <li><button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="true"><b>1</b><span>הלקוחות שלי</span></button></li>
+      <li><button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><b>2</b><span>מאשרת את הדוח</span></button></li>
+      <li><button type="button" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1"><b>3</b><span>מה הלקוח רואה</span></button></li>
+      <li><button type="button" role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1"><b>4</b><span>מה אפשר לעדכן</span></button></li>
+    </ol>
+
+    <!-- STEP 1 -->
+    <div class="dm-panel" role="tabpanel" id="p1" aria-labelledby="t1" tabindex="0">
+      <h2>הלקוחות שלי</h2>
+      <p class="lead">כל ארגון שאת מלווה נמצא כאן, עם המצב שלו. כשהחומרים התחברו, הדוח מחכה לאישור שלך.</p>
+      <div class="dm-org"><b>עמותת דוגמה א</b><span class="dm-tag">מיפוי התהליך</span><small>הועלו: אקסל פניות, נוהל קליטה, תרשים מבנה</small></div>
+      <div class="dm-org"><b>עמותת דוגמה ב</b><span class="dm-tag">שאלון לצוות 14 מתוך 20</span><div class="dm-bar"><i></i></div><small>התשובות אנונימיות ובלי ציטוטים</small></div>
+      <div class="dm-org ready"><b>עמותת דוגמה ג · קשר בזמן ההמתנה לשירות</b><span class="dm-tag ok">דוח מוכן לאישור שלך</span><small>3 ממצאים · 2 המלצות מתוך הספרייה · מדד הצלחה וקו אדום</small></div>
+      <div class="dm-foot"><small>נתונים סינתטיים, להמחשה בלבד.</small><button type="button" class="dm-btn pri" data-go="2">פתחי את הדוח של עמותה ג ←</button></div>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="dm-panel" role="tabpanel" id="p2" aria-labelledby="t2" tabindex="0" hidden>
+      <h2>מאשרת את הדוח</h2>
+      <p class="lead">הממצאים נשענים על הנתונים של הארגון, וליד כל אחד רשום המקור. ההמלצות נבחרו מספריית דרכי הפעולה. את מחליטה מה נכנס, ושום דבר לא מגיע ללקוח לפני שאת מאשרת.</p>
+
+      <h3 class="dm-sec">מה עלה מהנתונים</h3>
+      <div class="dm-card"><h3>ב-8 מתוך 10 תיקים אין תוכנית קשר מוסכמת לתקופת ההמתנה.</h3><p class="dm-src">מקור: אקסל פניות, 10 תיקים פתוחים · <span class="dm-tag lock">נשען על נתונים</span></p></div>
+      <div class="dm-card"><h3>אנשי הצוות מתארים חוסר בהירות לגבי מי אחראי ליצור קשר בזמן ההמתנה.</h3><p class="dm-src">מקור: שאלון צוות אנונימי, ללא ציטוטים · <span class="dm-tag lock">נשען על נתונים</span></p></div>
+      <div class="dm-card"><h3>קיים מסלול מענה אנושי, אבל הוא לא מופעל באופן עקבי.</h3><p class="dm-src">מקור: נוהל קליטה ותיעוד פניות · <span class="dm-tag lock">נשען על נתונים</span></p></div>
+
+      <h3 class="dm-sec">המלצות מתוך הספרייה</h3>
+      <div class="dm-card" data-rec="a">
+        <h3>הסדרת קשר בזמן ההמתנה: אחריות וגיבוי ברורים לכל תיק</h3>
+        <div class="dm-three">
+          <div><b>מה ראינו אצלכם</b>רוב התיקים בלי תוכנית קשר, ואחריות לא ברורה.</div>
+          <div><b>מה ידוע מהמחקר ומהשטח</b>קשר מתואם בזמן ההמתנה מפחית נשירה ופניות חוזרות.</div>
+          <div><b>מה היא לא פותרת</b>היא לא מקצרת את רשימת ההמתנה עצמה.</div>
+        </div>
+        <div class="dm-acts"><button type="button" class="dm-btn" data-approve="a">אישור ההמלצה</button></div>
+      </div>
+      <div class="dm-card" data-rec="b">
+        <h3>הדרכה נוספת לצוות על נוהל הקליטה</h3>
+        <div class="dm-three">
+          <div><b>מה ראינו אצלכם</b>הנוהל קיים והצוות מכיר אותו.</div>
+          <div><b>מה ידוע מהמחקר ומהשטח</b>כשהפער הוא באחריות, הדרכה לבדה לא משנה התנהגות.</div>
+          <div><b>מה היא לא פותרת</b>את השאלה מי אחראי לקשר.</div>
+        </div>
+        <div class="dm-acts"><button type="button" class="dm-btn" data-approve="b">אישור ההמלצה</button><button type="button" class="dm-btn" data-hide="b">לא להעביר ללקוח</button></div>
+      </div>
+
+      <h3 class="dm-sec">איך נדע שזה עובד</h3>
+      <div class="dm-measure">
+        <div><b>מדד הצלחה</b>בתוך חודש, לכל תיק פתוח יש תוכנית קשר מוסכמת ואחראי.</div>
+        <div><b>קו אדום</b>אדם שממתין יותר משבועיים בלי שום קשר.</div>
+      </div>
+
+      <div class="dm-foot"><small id="appr-state">החליטי על כל אחת מההמלצות כדי לאשר.</small><button type="button" class="dm-btn gold" id="send" disabled>אישור ושליחה ללקוח ←</button></div>
+    </div>
+
+    <!-- STEP 3 -->
+    <div class="dm-panel" role="tabpanel" id="p3" aria-labelledby="t3" tabindex="0" hidden>
+      <h2>מה הלקוח רואה</h2>
+      <p class="lead">הלקוח מקבל קישור לדוח נקי וברור, רק עם מה שאישרת. בלי ההערות הפנימיות שלך, ובלי תשובות של עובדים.</p>
+      <div class="dm-client">
+        <div class="dm-doc" aria-label="תצוגת הדוח כפי שהלקוח רואה אותו">
+          <div class="hd"><b>עמותת דוגמה ג · קשר בזמן ההמתנה לשירות</b><span class="dm-stamp">אושר על ידי היועצת המלווה</span></div>
+          <div class="dm-note" id="c-note"><b>מהיועצת:</b> <span id="c-note-text">הפער המרכזי הוא באחריות, לא בידע. מציעה להתחיל מצוות אחד לחודש ולבדוק לפני הרחבה.</span></div>
+          <h3>מה מצאנו</h3>
+          <ul><li>ב-8 מתוך 10 תיקים אין תוכנית קשר מוסכמת לתקופת ההמתנה.</li><li>לא ברור מי אחראי ליצור קשר בזמן ההמתנה.</li><li>קיים מסלול מענה אנושי, אבל הוא לא מופעל באופן עקבי.</li></ul>
+          <h3>מה כדאי לעשות קודם</h3>
+          <ul id="c-recs"></ul>
+          <h3>איך נדע שזה עובד</h3>
+          <p>מדד הצלחה: בתוך חודש, לכל תיק פתוח יש תוכנית קשר מוסכמת ואחראי. קו אדום: אדם שממתין יותר משבועיים בלי שום קשר.</p>
+        </div>
+      </div>
+      <div class="dm-foot"><small>רוצה לראות דוח מלא כזה? <a href="/sample-report-r04.html">פתחי את הדוח לדוגמה</a>.</small><button type="button" class="dm-btn pri" data-go="4">חזרה לעדכן ←</button></div>
+    </div>
+
+    <!-- STEP 4 -->
+    <div class="dm-panel" role="tabpanel" id="p4" aria-labelledby="t4" tabindex="0" hidden>
+      <h2>מה את יכולה לעדכן בעצמך</h2>
+      <p class="lead">את הניסוח, הסדר והדגשים את קובעת. את העובדות על הארגון לא משנים ידנית: הן נשענות על הנתונים, ומתקנים אותן בנתונים עצמם.</p>
+      <div class="dm-two">
+        <div>
+          <h3>את מעדכנת</h3>
+          <ul>
+            <li><b>הניסוח וההסברים</b>להתאים את השפה ללקוח ולהוסיף הקשר.</li>
+            <li><b>הערה אישית ללקוח</b>מה חשוב לך שהוא יבין קודם.</li>
+            <li><b>סדר ההמלצות</b>מה מתחילים קודם ומה אחר כך.</li>
+            <li><b>מה עובר ללקוח</b>להשאיר המלצה בחוץ, עם נימוק.</li>
+            <li><b>מדד הצלחה, קו אדום ומועד בדיקה</b>בתיאום עם הלקוח.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>נשען על נתונים</h3>
+          <ul>
+            <li><b>מספרים וממצאים</b>מגיעים מהנתונים. אם משהו לא מדויק, מתקנים את הנתונים והממצא מתעדכן.</li>
+            <li><b>תשובות הצוות</b>אנונימיות ובלי ציטוטים, גם בשבילך.</li>
+            <li><b>מקור ההמלצות</b>ספריית דרכי הפעולה המתועדות. ה-AI עוזר בניסוח, ולא ממציא עובדות.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="dm-edit">
+        <h3 style="margin:0 0 8px;font-size:17px">נסי בעצמך</h3>
+        <p style="margin:0 0 6px;font-size:15px">ההערה שלך ללקוח:</p>
+        <p id="e-note" style="font-size:15.5px;line-height:1.65;margin:0 0 10px">הפער המרכזי הוא באחריות, לא בידע. מציעה להתחיל מצוות אחד לחודש ולבדוק לפני הרחבה.</p>
+        <p style="margin:0 0 10px;font-size:15.5px">ממצא: ב-<span class="dm-num" id="e-num" tabindex="0" role="button">8 מתוך 10</span> תיקים אין תוכנית קשר מוסכמת.</p>
+        <div class="dm-acts"><button type="button" class="dm-btn" id="e-edit">עריכת ההערה</button><button type="button" class="dm-btn gold" id="e-save" hidden>שמירה ואישור מחדש</button></div>
+        <div class="dm-msg" id="e-msg" role="status" aria-live="polite"></div>
+      </div>
+      <div class="dm-foot"><small>כל שינוי מגיע ללקוח רק אחרי שאת מאשרת שוב.</small><button type="button" class="dm-btn pri" data-go="3">לראות מה הלקוח רואה עכשיו ←</button></div>
+    </div>
+
+    <div class="dm-cta">
+      <h2>רוצה לנסות את זה עם לקוח אמיתי?</h2>
+      <p>ההתנסות ליועצות נפתחת בקרוב. הצטרפי לרשימה ונחזור אלייך.</p>
+      <div class="ctas"><a class="btn btn-gold" href="/consultants.html#join">הצטרפי לרשימת ההתנסות ←</a><a class="btn btn-ghost" href="/consultants.html">חזרה לעמוד היועצות</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="fgrid">
+    <div>
+      <img class="flogo" src="assets/img/alna-wordmark-white.svg" alt="ALNA" width="550" height="184">
+      <p>מערכת לאבחון ולשיפור תהליכים בעמותות ובארגוני טיפול, שיקום ורווחה.</p>
+      <div class="soc"><a href="https://www.linkedin.com/company/alna-systems/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.facebook.com/profile.php?id=61592089082033" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+    </div>
+    <div>
+      <p class="fh">קישורים</p>
+      <div class="fcol"><a href="process-improvement.html">אבחון ושיפור תהליכים</a><a href="how-alna-thinks.html">הגישה שלנו</a><a href="knowledge-hub.html">מרכז ידע</a><a href="sample-report-r04.html">דוח לדוגמה</a><a href="consultants.html">ליועצות ולאנשי מקצוע</a><a href="about.html">אודות</a></div>
+    </div>
+    <div>
+      <p class="fh">יצירת קשר</p>
+      <div class="fcol"><a href="https://calendly.com/alna-insights" target="_blank" rel="noopener">קביעת שיחת היכרות</a><a href="tel:+972545206037">054-520-6037</a><a href="mailto:hello@alnasystems.com">hello@alnasystems.com</a></div>
+    </div>
+  </div>
+  <div class="fbot"><div><span>© ALNA 2026</span><span><a href="privacy-policy.html">מדיניות פרטיות</a><a href="accessibility.html">הצהרת נגישות</a><a href="#" id="cookie-prefs-link">העדפות עוגיות</a></span></div></div>
+</footer>
+
+<script>
+{
+const tabs=[...document.querySelectorAll('.dm-steps [role=tab]')],panels=[...document.querySelectorAll('.dm-panel')];
+const done=new Set();
+function show(n,focus){tabs.forEach((t,i)=>{const on=i===n-1;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;panels[i].hidden=!on});if(focus)tabs[n-1].focus();if(focus!==false)document.querySelector('.dm-steps').scrollIntoView({behavior:'smooth',block:'start'})}
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>show(i+1,false));t.addEventListener('keydown',e=>{let k=null;if(e.key==='ArrowLeft')k=i+1;if(e.key==='ArrowRight')k=i-1;if(e.key==='Home')k=0;if(e.key==='End')k=tabs.length-1;if(k!==null){e.preventDefault();k=(k+tabs.length)%tabs.length;show(k+1,true)}})});
+function mark(n){done.add(n);tabs[n-1].classList.add('done')}
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>{const cur=tabs.findIndex(t=>t.getAttribute('aria-selected')==='true')+1;mark(cur);show(+b.dataset.go)}));
+// step 2: decisions
+const recs={a:{title:'הסדרת קשר בזמן ההמתנה: אחריות וגיבוי ברורים לכל תיק',state:null},b:{title:'הדרכה נוספת לצוות על נוהל הקליטה',state:null}};
+const send=document.getElementById('send'),st=document.getElementById('appr-state');
+function refresh(){const left=Object.values(recs).filter(r=>!r.state).length;send.disabled=left>0;st.textContent=left?'נשארו '+left+' המלצות להחליט עליהן.':'הכול מוכן. אפשר לאשר ולשלוח ללקוח.';renderClient()}
+document.querySelectorAll('[data-approve]').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.approve,card=document.querySelector('[data-rec="'+k+'"]');recs[k].state='ok';card.classList.add('approved');card.classList.remove('hiddenrec');b.textContent='אושרה ✓';refresh()}));
+document.querySelectorAll('[data-hide]').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.hide,card=document.querySelector('[data-rec="'+k+'"]');recs[k].state='hidden';card.classList.add('hiddenrec');card.classList.remove('approved');card.querySelector('[data-approve]').textContent='אישור ההמלצה';b.textContent='לא תועבר ללקוח · נימוק: הפער הוא באחריות, לא בידע';refresh()}));
+send.addEventListener('click',()=>{mark(2);show(3)});
+function renderClient(){const ul=document.getElementById('c-recs');ul.innerHTML='';const ok=Object.values(recs).filter(r=>r.state==='ok');if(!ok.length){const li=document.createElement('li');li.textContent='ההמלצות יופיעו כאן אחרי שתאשרי אותן בשלב 2.';ul.appendChild(li)}ok.forEach(r=>{const li=document.createElement('li');li.textContent=r.title;ul.appendChild(li)})}
+renderClient();
+// step 4: edit
+const en=document.getElementById('e-note'),eb=document.getElementById('e-edit'),es=document.getElementById('e-save'),em=document.getElementById('e-msg'),num=document.getElementById('e-num');
+eb.addEventListener('click',()=>{en.contentEditable='true';en.focus();eb.hidden=true;es.hidden=false;em.textContent='אפשר לכתוב. כשתסיימי, שמרי ואשרי מחדש.'});
+es.addEventListener('click',()=>{en.contentEditable='false';eb.hidden=false;es.hidden=true;document.getElementById('c-note-text').textContent=en.textContent.trim();em.textContent='נשמר ואושר מחדש. הלקוח יראה את הגרסה המעודכנת.'});
+const lock=()=>{em.textContent='את המספר הזה לא עורכים ידנית. הוא מגיע מהאקסל של הארגון, ואם הוא לא מדויק מתקנים את הנתונים והממצא מתעדכן.'};
+num.addEventListener('click',lock);num.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();lock()}});
+}
+</script>
+<script>
+{const hd=document.querySelector('header.top'),mb=hd.querySelector('.mbtn');
+mb.onclick=()=>{const o=hd.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+hd.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{hd.classList.remove('open');mb.setAttribute('aria-expanded','false')}));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&hd.classList.contains('open')){hd.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.focus()}});
+const sc=()=>hd.classList.toggle('scrolled',scrollY>10);addEventListener('scroll',sc,{passive:true});sc();}
+</script>
+<!-- ============ COOKIE CONSENT ============ -->
+<div id="cookie-consent-banner" role="region" aria-label="הודעת עוגיות" style="display:none;position:fixed;bottom:0;right:0;left:0;z-index:90;background:#214669;color:#FAF8F2;padding:18px 24px;box-shadow:0 -10px 30px rgba(0,0,0,.25);flex-direction:column;gap:14px;align-items:center;text-align:center">
+  <div style="max-width:760px;font-size:14.5px;line-height:1.6;color:#dfe4e9">
+    האתר משתמש בעוגיות אנליטיות כדי להבין כיצד משתמשים באתר ולשפר אותו. ניתן לאשר או לדחות את השימוש בהן. פרטים נוספים ב<a href="privacy-policy.html" style="color:#D4A017;text-decoration:underline">מדיניות הפרטיות</a>.
+  </div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center">
+    <button id="cookie-accept" type="button" style="background:#D4A017;color:#214669;font-weight:700;font-size:14.5px;padding:10px 26px;border-radius:7px;border:none;cursor:pointer">מאשר/ת</button>
+    <button id="cookie-decline" type="button" style="background:transparent;color:#FAF8F2;font-weight:600;font-size:14.5px;padding:10px 26px;border-radius:7px;border:1px solid rgba(245,241,234,.35);cursor:pointer">דוחה</button>
+  </div>
+</div>
+<script src="js/consent.js"></script>
+</body>
+</html>
