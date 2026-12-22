@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALNA | Try choosing recommendations for a sample nonprofit</title>
+<meta name="description" content="Review findings from referral files and a staff questionnaire, and choose what to show in the client report. All data is fictional.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://alnasystems.com/en/consultant-demo.html">
+<link rel="alternate" hreflang="he" href="https://alnasystems.com/consultant-demo.html"><link rel="alternate" hreflang="en" href="https://alnasystems.com/en/consultant-demo.html"><link rel="alternate" hreflang="x-default" href="https://alnasystems.com/consultant-demo.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="ALNA Systems">
+<meta property="og:title" content="ALNA | Try choosing recommendations for a sample nonprofit">
+<meta property="og:description" content="Review findings from referral files and a staff questionnaire, and choose what to show in the client report. All data is fictional.">
+<meta property="og:url" content="https://alnasystems.com/en/consultant-demo.html">
+<meta property="og:image" content="https://alnasystems.com/assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ALNA | Try choosing recommendations for a sample nonprofit">
+<meta name="twitter:description" content="Review findings from referral files and a staff questionnaire, and choose what to show in the client report. All data is fictional.">
+<meta name="twitter:image" content="https://alnasystems.com/assets/img/og-image.jpg">
+<meta name="theme-color" content="#182D57">
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/img/favicon-32.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/heebo-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/home-r2.css">
+<link rel="stylesheet" href="/css/palette-r2.css">
+<style>
+/* Consultant demo R05 22.12 · gender inclusive copy ·: one professional choice. Four tabs, synthetic data, nothing is sent or saved.
+   Direct entry with #p2 opens the choice. The client view follows the decision. */
+.dm-hero,.dm{padding-inline:max(5vw,16px)}
+.dm-hero{padding-top:56px;padding-bottom:22px;background:linear-gradient(180deg,#fff 0%,var(--cream) 100%)}
+.dm-hero h1{font-size:clamp(30px,4.2vw,46px);line-height:1.15;margin:0 0 14px;color:var(--blue)}
+.dm-hero p{max-width:760px;font-size:18px;line-height:1.7;margin:0}
+.dm-pill{display:inline-block;background:#fff;border:1px solid var(--line2);color:var(--goldtext);border-radius:999px;padding:5px 14px;font-size:14px;font-weight:700;margin-bottom:16px}
+.dm{padding-top:18px;padding-bottom:70px}
+.dm-steps{scroll-margin-top:96px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;list-style:none;margin:0 0 18px;padding:0}
+.dm-steps button{width:100%;text-align:start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;font:inherit;color:var(--blue);cursor:pointer;display:flex;gap:10px;align-items:center}
+.dm-steps button b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--row);border:1px solid var(--line2);font-size:14px;flex:none}
+.dm-steps button span{font-size:15px;font-weight:700;line-height:1.3}
+.dm-steps button[aria-selected="true"]{border-color:var(--blue);box-shadow:0 0 0 2px var(--blue) inset}
+.dm-steps button[aria-selected="true"] b{background:var(--blue);color:#fff;border-color:var(--blue)}
+.dm-steps button.done b{background:var(--gold);border-color:var(--gold);color:var(--goldink)}
+.dm-steps button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.dm-panel{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:0 24px 50px rgb(24 45 87 / .08)}
+.dm-panel[hidden]{display:none}
+.dm-panel h2{font-size:26px;margin:0 0 6px;color:var(--blue)}
+.dm-panel .lead{margin:0 0 20px;font-size:16.5px;line-height:1.65;color:var(--body)}
+.dm-dilemma{background:var(--row);border-inline-start:4px solid var(--accent);border-radius:10px;padding:14px 16px;margin:0 0 18px;font-size:16.5px;line-height:1.6;color:var(--blue);font-weight:700}
+.dm-tag{display:inline-block;font-size:13px;font-weight:700;border-radius:999px;padding:3px 10px;background:var(--row);border:1px solid var(--line2);color:var(--blue)}
+.dm-tag.ok{background:var(--gold);border-color:var(--gold);color:var(--goldink)}
+.dm-org{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 14px;align-items:center;border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}
+.dm-org b{font-size:17px;color:var(--blue)}
+.dm-org small{grid-column:1/-1;color:var(--muted);font-size:14px}
+.dm-org.ready{border-color:var(--accent);background:#fffaf0}
+.dm-bar{grid-column:1/-1;height:8px;background:var(--row);border-radius:9px;overflow:hidden}
+.dm-bar i{display:block;height:100%;width:70%;background:var(--indigo)}
+.dm-sec{margin:22px 0 10px;font-size:18px;color:var(--blue)}
+.dm-card{border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:12px;background:#fff}
+.dm-card h3{font-size:17px;margin:0 0 8px;line-height:1.4;color:var(--blue)}
+.dm-card p{margin:0 0 8px;line-height:1.65;font-size:15.5px}
+.dm-src{font-size:13.5px;color:var(--muted)}
+.dm-recs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.dm-rec{border:1px solid var(--line);border-radius:18px;padding:18px;background:#fff;display:flex;flex-direction:column}
+.dm-rec[data-state="add"]{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
+.dm-rec[data-state="out"]{background:var(--row)}
+.dm-rec[data-state="ask"]{border-style:dashed;border-color:var(--indigo)}
+.dm-rec h3{font-size:18px;margin:0 0 10px;color:var(--blue);line-height:1.35}
+.dm-rec dl{margin:0;display:grid;gap:8px}
+.dm-rec dt{font-size:13px;font-weight:700;color:var(--goldtext)}
+.dm-rec dd{margin:0;font-size:15px;line-height:1.55}
+.dm-choice{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:14px}
+.dm-btn{font:inherit;font-size:14.5px;font-weight:700;border-radius:10px;padding:8px 14px;cursor:pointer;border:1px solid var(--blue);background:#fff;color:var(--blue);min-height:40px}
+.dm-btn.pri{background:var(--blue);color:#fff}
+.dm-btn.gold{background:var(--gold);border-color:var(--gold);color:var(--goldink)}
+.dm-btn[aria-pressed="true"]{background:var(--blue);color:#fff}
+.dm-btn[disabled]{opacity:.45;cursor:not-allowed}
+.dm-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.dm-fb{margin-top:18px;border:1px solid var(--line2);background:var(--row);border-radius:16px;padding:16px 18px}
+.dm-fb[hidden]{display:none}
+.dm-fb>div+div,.dm-next div>div+div{margin-top:12px}
+.dm-fb h3{font-size:16px;margin:0 0 6px;color:var(--blue)}
+.dm-fb p{margin:0 0 10px;font-size:15.5px;line-height:1.6}
+.dm-fb p:last-child{margin-bottom:0}
+.dm-foot{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+.dm-foot small{color:var(--muted);font-size:14px}
+.dm-client{background:var(--row);border-radius:18px;padding:18px}
+.dm-doc{background:#fff;border-radius:14px;padding:22px;max-width:760px;margin:0 auto;box-shadow:0 10px 30px rgb(24 45 87 / .08)}
+.dm-doc .hd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center;border-bottom:2px solid var(--accent);padding-bottom:10px;margin-bottom:14px}
+.dm-doc .hd b{font-size:18px;color:var(--blue)}
+.dm-doc h3{font-size:16.5px;margin:16px 0 6px;color:var(--blue)}
+.dm-doc p,.dm-doc li{font-size:15px;line-height:1.65}
+.dm-doc ul{margin:0;padding-inline-start:20px}
+.dm-note{background:#fffaf0;border-inline-start:4px solid var(--accent);border-radius:8px;padding:10px 12px;margin:12px 0;font-size:15px;line-height:1.6}
+.dm-stamp{font-size:13px;font-weight:700;color:var(--goldtext)}
+.dm-empty{text-align:center;padding:30px 10px}
+.dm-empty p{margin:0 0 14px;font-size:16px}
+.dm-next{margin-top:18px;border:1px dashed var(--line2);border-radius:16px;padding:16px 18px;max-width:760px;margin-inline:auto}
+.dm-next .dm-tag{margin-bottom:8px}
+.dm-next h3{font-size:16.5px;margin:10px 0 4px;color:var(--blue)}
+.dm-next p{margin:0;font-size:15px;line-height:1.6}
+.dm-fixed{font-size:14px;color:var(--muted)}
+.dm-two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.dm-two h3{font-size:17px;margin:0 0 10px;color:var(--blue)}
+.dm-two ul{margin:0;padding:0;list-style:none}
+.dm-two li{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;font-size:15px;line-height:1.55}
+.dm-two li b{display:block;color:var(--blue)}
+.dm-edit{border:1px solid var(--line2);border-radius:16px;padding:16px;margin-top:16px}
+.dm-edit [contenteditable="true"]{outline:2px dashed var(--accent);outline-offset:4px;border-radius:4px;background:#fffdf6}
+.dm-num{font-weight:700;border-bottom:1px dotted var(--muted);cursor:help}
+.dm-msg{min-height:24px;font-size:14.5px;color:var(--goldtext);font-weight:700;margin-top:8px}
+.dm-join{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:center;text-align:center;background:var(--cream);border-radius:16px;padding:18px}
+.dm-join p{margin:0;font-weight:700;color:var(--blue)}
+@media screen and (max-width:760px){
+  .dm-hero{padding-top:36px}
+  .dm-steps{grid-template-columns:1fr 1fr}
+  .dm-recs,.dm-two{grid-template-columns:1fr}
+  .dm-panel{padding:18px}
+  .dm-doc{padding:16px}
+}
+</style></head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="top">
+    <a class="logo" href="/en/"><img class="lg l" src="/assets/img/alna-wordmark.svg" alt="ALNA" width="550" height="184"><img class="lg d" src="/assets/img/alna-wordmark-white.svg" alt="" width="550" height="184"></a>
+    <nav aria-label="Main navigation"><a href="/en/#how">How it works</a><a href="/en/how-alna-thinks.html">Our approach</a><a href="/en/knowledge-hub.html">Knowledge hub</a><a href="/en/sample-report.html">Sample report</a><a href="/en/about.html">About</a><a href="/en/consultants.html" aria-current="page" class="navc">For consultants</a></nav>
+    <button type="button" class="mbtn" aria-expanded="false" aria-label="Menu"><i></i><i></i><i></i></button>
+    <a class="btn btn-gold" href="/en/consultants.html#price">What does it cost?</a>
+  </header>
+
+<main id="main">
+<section class="dm-hero">
+  <div class="wrap">
+    <span class="dm-pill">Sample nonprofit · fictional data</span>
+    <h1>What should the nonprofit do first?</h1>
+    <p>The nonprofit wants to stay in touch with people who are waiting for a service. Review the findings, choose what to recommend and see what will appear in the client report. The data is fictional. Nothing is sent or saved.</p>
+  </div>
+</section>
+
+<section class="dm">
+  <div class="wrap">
+    <ol class="dm-steps" role="tablist" aria-label="Demo steps">
+      <li><button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="true"><b>1</b><span>My clients</span></button></li>
+      <li><button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><b>2</b><span>Choose recommendations</span></button></li>
+      <li><button type="button" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1"><b>3</b><span>Client view</span></button></li>
+      <li><button type="button" role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1"><b>4</b><span>Edit the note</span></button></li>
+    </ol>
+
+    <!-- STEP 1 -->
+    <div class="dm-panel" role="tabpanel" id="p1" aria-labelledby="t1" tabindex="0">
+      <h2>My clients</h2>
+      <p class="lead">Every organization you support is here, with the stage it has reached.</p>
+      <div class="dm-org"><b>Sample nonprofit A</b><span class="dm-tag">Mapping the process</span><small>Uploaded: referrals spreadsheet, intake procedure, organization chart</small></div>
+      <div class="dm-org"><b>Sample nonprofit B</b><span class="dm-tag">Staff questionnaire 14 of 20</span><div class="dm-bar"><i></i></div><small>Answers are anonymous, with no quotes</small></div>
+      <div class="dm-org ready"><b>Sample nonprofit C · contact while waiting for a service</b><span class="dm-tag ok">Findings ready to choose from</span><small>3 findings from three sources · 2 courses of action to review</small></div>
+      <div class="dm-foot"><small>Fictional data, for illustration only.</small><button type="button" class="dm-btn pri" data-go="2">To the findings of nonprofit C →</button></div>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="dm-panel" role="tabpanel" id="p2" aria-labelledby="t2" tabindex="0" hidden>
+      <h2>What do the three sources show?</h2>
+      <p class="dm-dilemma">There is a set procedure, and still people wait without anyone getting back to them. What should you suggest first?</p>
+
+      <h3 class="dm-sec">The findings</h3>
+      <div class="dm-card"><h3>In 8 of 10 files there is no agreed contact plan for the waiting period.</h3><p class="dm-src">Source: referrals spreadsheet, 10 open files · <span class="dm-tag">Work data</span></p></div>
+      <div class="dm-card"><h3>The questionnaire showed uncertainty about who is responsible for staying in touch.</h3><p class="dm-src">Source: anonymous staff questionnaire, no quotes · <span class="dm-tag">Staff questionnaire</span></p></div>
+      <div class="dm-card"><h3>The procedure includes a personal response track. The referral records do not always show whether it was used.</h3><p class="dm-src">Source: intake procedure and referral records · <span class="dm-tag">Documents</span></p></div>
+
+      <h3 class="dm-sec">Two courses of action to review</h3>
+      <div class="dm-recs">
+        <div class="dm-rec" data-rec="a" data-state="">
+          <h3>Set an owner and a backup for every referral</h3>
+          <dl>
+            <dt>Which findings it relates to</dt><dd>Most files have no contact plan, and responsibility is unclear.</dd>
+            <dt>What research and practice show</dt><dd>Coordinated contact during the wait reduces repeat calls and dropout.</dd>
+            <dt>What it does not solve</dt><dd>It does not shorten the wait for the service itself.</dd>
+          </dl>
+          <div class="dm-choice" role="group" aria-label="Decision on owner and backup">
+            <button type="button" class="dm-btn" data-k="a" data-v="add" aria-pressed="false">Add to report</button>
+            <button type="button" class="dm-btn" data-k="a" data-v="out" aria-pressed="false">Leave out</button>
+            <button type="button" class="dm-btn" data-k="a" data-v="ask" aria-pressed="false">Needs checking</button>
+          </div>
+        </div>
+        <div class="dm-rec" data-rec="b" data-state="">
+          <h3>Hold a refresher training on the intake procedure</h3>
+          <dl>
+            <dt>Which findings it relates to</dt><dd>The response track in the procedure is not always recorded as used.</dd>
+            <dt>What research and practice show</dt><dd>Training helps when there is a gap in knowing or understanding the procedure.</dd>
+            <dt>What it does not solve</dt><dd>If the difficulty is in how responsibility is divided or in time, training alone will not change it.</dd>
+          </dl>
+          <div class="dm-choice" role="group" aria-label="Decision on refresher training">
+            <button type="button" class="dm-btn" data-k="b" data-v="add" aria-pressed="false">Add to report</button>
+            <button type="button" class="dm-btn" data-k="b" data-v="out" aria-pressed="false">Leave out</button>
+            <button type="button" class="dm-btn" data-k="b" data-v="ask" aria-pressed="false">Needs checking</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="dm-fb" id="fb" role="status" aria-live="polite" hidden></div>
+
+      <div class="dm-foot"><small id="appr-state">Choose what to do with each course of action.</small><button type="button" class="dm-btn gold" id="send" data-ev="client_view" disabled>What will the client see? →</button></div>
+    </div>
+
+    <!-- STEP 3 -->
+    <div class="dm-panel" role="tabpanel" id="p3" aria-labelledby="t3" tabindex="0" hidden>
+      <h2>This is how the client summary will look</h2>
+      <p class="lead">The client sees only what was chosen and approved. No internal notes and no staff answers.</p>
+      <div id="c-empty" class="dm-empty">
+        <p>You have not yet chosen what to do with the two courses of action.</p>
+        <button type="button" class="dm-btn pri" data-go="2">To choosing recommendations →</button>
+      </div>
+      <div id="c-full" hidden>
+        <div class="dm-client">
+          <div class="dm-doc" aria-label="Preview of the client summary">
+            <div class="hd"><b>Sample nonprofit C · contact while waiting for a service</b><span class="dm-stamp">Preview for approval</span></div>
+            <div class="dm-note"><b>In short:</b> <span id="c-note-text"></span></div>
+            <h3>What we found</h3>
+            <ul><li>In 8 of 10 files there is no agreed contact plan for the waiting period.</li><li>The questionnaire showed uncertainty about who is responsible for staying in touch.</li><li>The procedure includes a personal response track, and the records do not always show whether it was used.</li></ul>
+            <h3 id="c-recs-h">What to do first</h3>
+            <ul id="c-recs"></ul>
+            <div id="c-ask" hidden><h3>A question to explore further</h3><p>Who received each referral, what happened next and where was it recorded? We will go over two referrals from the past week with the team.</p></div>
+            <div id="c-measure" hidden><h3>How we will know it helped</h3><p id="c-measure-text"></p></div>
+          </div>
+          <div class="dm-next" id="c-next" hidden>
+            <span class="dm-tag">Illustration of a follow-up meeting</span>
+            <div id="c-next-body"></div>
+          </div>
+        </div>
+        <p class="dm-fixed" style="margin-top:12px">Want to see a full report? <a href="/en/sample-report.html">See a full sample report</a>. It is a fixed example and does not change with the choice here.</p>
+      </div>
+      <div class="dm-foot"><small>Nothing is sent to the client.</small><button type="button" class="dm-btn pri" data-go="4">To editing the client note →</button></div>
+      <div class="dm-join"><p>Want to work this way with a real client?</p><a class="btn btn-gold" href="/en/consultants.html#join">Request access to the system →</a></div>
+    </div>
+
+    <!-- STEP 4 -->
+    <div class="dm-panel" role="tabpanel" id="p4" aria-labelledby="t4" tabindex="0" hidden>
+      <h2>What would you add from your own experience?</h2>
+      <p class="lead">You decide the wording, the order and the emphasis. Numbers and findings are not changed by hand: they rest on the data, and are corrected in the data itself.</p>
+      <div class="dm-two">
+        <div>
+          <h3>You update</h3>
+          <ul>
+            <li><b>A personal note to the client</b>What matters most for management to understand first.</li>
+            <li><b>Wording and explanations</b>Adapt the language to the client and add context.</li>
+            <li><b>What goes into the report</b>Which courses of action are shown and which stay out.</li>
+            <li><b>Success measure and review date</b>Agreed with the client.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Based on data</h3>
+          <ul>
+            <li><b>Numbers and findings</b>Come from the organization's materials. If something is inaccurate, you correct the source.</li>
+            <li><b>Staff answers</b>Anonymous and without quotes, for you too.</li>
+            <li><b>Courses of action</b>From a professional library, with the sources and limits of each.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="dm-edit">
+        <h3 style="margin:0 0 8px;font-size:17px;color:var(--blue)">Try it yourself</h3>
+        <p style="margin:0 0 6px;font-size:15px">The note to the client:</p>
+        <p id="e-note" style="font-size:15.5px;line-height:1.65;margin:0 0 10px"></p>
+        <p style="margin:0 0 10px;font-size:15.5px">Finding: in <span class="dm-num" id="e-num" tabindex="0" role="button">8 of 10</span> files there is no agreed contact plan.</p>
+        <div class="dm-choice" style="padding-top:0"><button type="button" class="dm-btn" id="e-edit">Edit the note</button><button type="button" class="dm-btn gold" id="e-save" hidden>Update the preview</button></div>
+        <div class="dm-msg" id="e-msg" role="status" aria-live="polite"></div>
+      </div>
+      <div class="dm-foot"><a href="/en/consultants.html" class="dm-fixed">Back to the consultants page</a><button type="button" class="dm-btn pri" data-go="3">To the updated summary →</button></div>
+      <div class="dm-join"><p>Want to work this way with a real client?</p><a class="btn btn-gold" href="/en/consultants.html#join">Request access to the system →</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="fgrid">
+    <div>
+      <img class="flogo" src="/assets/img/alna-wordmark-white.svg" alt="ALNA" width="550" height="184">
+      <p>A system for diagnosing and improving processes in nonprofits and in care, rehabilitation and welfare organizations.</p>
+      <div class="soc"><a href="https://www.linkedin.com/company/alna-systems/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.facebook.com/profile.php?id=61592089082033" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+    </div>
+    <div>
+      <p class="fh">Links</p>
+      <div class="fcol"><a href="/en/process-improvement.html">Process diagnosis and improvement</a><a href="/en/how-alna-thinks.html">Our approach</a><a href="/en/knowledge-hub.html">Knowledge hub</a><a href="/en/sample-report.html">Sample report</a><a href="/en/consultants.html">For consultants and professionals</a><a href="/en/about.html">About</a></div>
+    </div>
+    <div>
+      <p class="fh">Contact</p>
+      <div class="fcol"><a href="https://calendly.com/alna-insights" target="_blank" rel="noopener">Book an intro call</a><a href="tel:+972545206037">054-520-6037</a><a href="mailto:hello@alnasystems.com">hello@alnasystems.com</a></div>
+    </div>
+  </div>
+  <div class="fbot"><div><span>© ALNA 2026</span><span><a href="/en/privacy-policy.html">Privacy policy</a><a href="/en/accessibility.html">Accessibility</a><a href="#" id="cookie-prefs-link">Cookie preferences</a><a href="/consultant-demo.html" lang="he" hreflang="he">עברית</a></span></div></div>
+</footer>
+
+<script>
+{
+const tabs=[...document.querySelectorAll('.dm-steps [role=tab]')],panels=[...document.querySelectorAll('.dm-panel')];
+function show(n,focus){tabs.forEach((t,i)=>{const on=i===n-1;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;panels[i].hidden=!on});
+ if(n===3)renderClient();if(n===4)syncEdit();
+ if(location.hash!=='#p'+n)history.replaceState(null,'','#p'+n);
+ if(focus)tabs[n-1].focus();if(focus!==false)document.querySelector('.dm-steps').scrollIntoView({behavior:'smooth',block:'start'})}
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>show(i+1,false));t.addEventListener('keydown',e=>{let k=null;if(e.key==='ArrowRight')k=i+1;if(e.key==='ArrowLeft')k=i-1;if(e.key==='Home')k=0;if(e.key==='End')k=tabs.length-1;if(k!==null){e.preventDefault();k=(k+tabs.length)%tabs.length;show(k+1,true)}})});
+const mark=n=>tabs[n-1].classList.add('done');
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>{const cur=tabs.findIndex(t=>t.getAttribute('aria-selected')==='true')+1;mark(cur);show(+b.dataset.go)}));
+
+/* step 2: one decision per recommendation */
+const st={a:'',b:''};
+const title={a:'Set an owner and a backup for every referral',b:'Hold a refresher training on the intake procedure'};
+const send=document.getElementById('send'),info=document.getElementById('appr-state'),fb=document.getElementById('fb');
+function para(h,txt){const w=document.createElement('div');const t=document.createElement('h3');t.textContent=h;const p=document.createElement('p');p.textContent=txt;w.append(t,p);return w}
+function feedback(){fb.replaceChildren();const A=st.a==='add',B=st.b==='add';
+ if(A&&B)fb.append(para('If both are chosen','What should you check after changing how responsibility is divided, to decide whether training is also needed?'));
+ else if(A)fb.append(para('Responsibility for contact','Setting an owner and a backup addresses the gap the team described directly. It is worth also checking whether they have time to make the calls.'));
+ else if(B)fb.append(para('Refresher training','The team describes knowing the procedure. Which part of it is still unclear? It is worth finding out before allocating time to training.'));
+ if(st.a==='ask'||st.b==='ask')fb.append(para('If something still needs checking','You can ask the team to go over two referrals from the past week. Who received each referral, what happened next and where was it recorded?'));
+ fb.hidden=!fb.childElementCount}
+function refresh(){const left=['a','b'].filter(k=>!st[k]).length;send.disabled=left>0;
+ info.textContent=left?(left===2?'Choose what to do with each course of action.':'One more course of action left to decide on.'):'You can now see what the client will see.';
+ feedback();if(!noteEdited)setNote()}
+document.querySelectorAll('.dm-choice [data-k]').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.k;st[k]=b.dataset.v;
+ document.querySelector('.dm-rec[data-rec="'+k+'"]').dataset.state=st[k];
+ document.querySelectorAll('[data-k="'+k+'"]').forEach(x=>x.setAttribute('aria-pressed',x===b));refresh()}));
+send.addEventListener('click',()=>{mark(2);show(3)});
+
+/* the note follows the decision until it is edited by hand */
+let noteEdited=false,note='';
+function defaultNote(){const A=st.a==='add',B=st.b==='add';
+ if(A&&B)return 'Start by dividing responsibility in one team, and check after a month whether training is still needed.';
+ if(A)return 'Start by setting an owner and a backup for every referral in one team, and check in a month before expanding.';
+ if(B)return 'Find out with the team which part of the procedure is unclear, and build the refresher training around it.';
+ return 'Before choosing a step, we will go over two referrals from the past week together with the team.'}
+function setNote(){note=defaultNote()}
+
+/* step 3: client view built only from the decision, as plain text */
+function renderClient(){const decided=st.a&&st.b;document.getElementById('c-empty').hidden=!!decided;document.getElementById('c-full').hidden=!decided;if(!decided)return;
+ document.getElementById('c-note-text').textContent=note;
+ const ul=document.getElementById('c-recs');ul.replaceChildren();const ok=['a','b'].filter(k=>st[k]==='add');
+ ok.forEach(k=>{const li=document.createElement('li');li.textContent=title[k];ul.appendChild(li)});
+ document.getElementById('c-recs-h').hidden=!ok.length;ul.hidden=!ok.length;
+ document.getElementById('c-ask').hidden=!(!ok.length||st.a==='ask'||st.b==='ask');
+ const A=st.a==='add',B=st.b==='add',m=document.getElementById('c-measure'),mt=document.getElementById('c-measure-text');
+ m.hidden=!(A||B);mt.textContent=A?'In a month we will check how many files have a contact plan, and how many people waited more than two weeks without anyone getting back to them.':'After the training we will check whether the team gives consistent answers to a sample case, and whether more people got a response within the agreed time.';
+ const nx=document.getElementById('c-next'),nb=document.getElementById('c-next-body');nb.replaceChildren();
+ if(A){nb.append(para('What will we check in a month?','We will start with one team. The team manager will make sure every referral has an owner, a backup and a date for the next contact. In a month we will check how many files have a contact plan and how many people waited more than two weeks without anyone getting back to them.'),para('And if every file has a plan and people still are not contacted?','We will look at what happens between assigning a worker and making the call. Before expanding the procedure to another team, it is worth understanding what actually prevented the contact.'))}
+ else if(B){nb.append(para('What will we check after the training?','Before the training we will ask the team who should get back to the person in a sample case. Afterwards we will check whether the answers are consistent and whether more people got a response within the agreed time.'))}
+ nx.hidden=!nb.childElementCount}
+
+/* step 4: edit the note, never reset once edited */
+const en=document.getElementById('e-note'),eb=document.getElementById('e-edit'),es=document.getElementById('e-save'),em=document.getElementById('e-msg'),num=document.getElementById('e-num');
+function syncEdit(){if(en.contentEditable!=='true')en.textContent=note}
+eb.addEventListener('click',()=>{en.contentEditable='true';en.focus();eb.hidden=true;es.hidden=false;em.textContent='You can type now. When done, click update.'});
+es.addEventListener('click',()=>{en.contentEditable='false';eb.hidden=false;es.hidden=true;const v=en.textContent.trim();if(v){note=v;noteEdited=true}en.textContent=note;em.textContent='The note was updated in the preview. Nothing was sent.'});
+const lock=()=>{em.textContent='This number is not edited by hand. It comes from the organization\'s materials, and if it is inaccurate you correct the source.'};
+num.addEventListener('click',lock);num.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();lock()}});
+
+setNote();
+const fromHash=()=>{const m=/^#p([1-4])$/.exec(location.hash);return m?+m[1]:0};
+const h=fromHash();if(h>1){show(h,false);const top=()=>scrollTo({top:0,behavior:'instant'});top();addEventListener('load',()=>setTimeout(top,0),{once:true})}
+addEventListener('hashchange',()=>{const n=fromHash();if(n)show(n,false)});
+}
+</script>
+<script>
+{const hd=document.querySelector('header.top'),mb=hd.querySelector('.mbtn');
+mb.onclick=()=>{const o=hd.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+hd.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{hd.classList.remove('open');mb.setAttribute('aria-expanded','false')}));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&hd.classList.contains('open')){hd.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.focus()}});
+const sc=()=>hd.classList.toggle('scrolled',scrollY>10);addEventListener('scroll',sc,{passive:true});sc();}
+</script>
+<!-- ============ COOKIE CONSENT ============ -->
+<div id="cookie-consent-banner" role="region" aria-label="Cookie notice" style="display:none;position:fixed;bottom:0;right:0;left:0;z-index:90;background:#182D57;color:#FCF6EA;padding:18px 24px;box-shadow:0 -10px 30px rgba(0,0,0,.25);flex-direction:column;gap:14px;align-items:center;text-align:center">
+  <div style="max-width:760px;font-size:14.5px;line-height:1.6;color:#dfe4e9">
+    This site uses analytics cookies to understand how it is used and to improve it. You can accept or decline them. More details in the <a href="/en/privacy-policy.html" style="color:#D4A653;text-decoration:underline">privacy policy</a>.
+  </div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center">
+    <button id="cookie-accept" type="button" style="background:#E6B858;color:#182D57;font-weight:700;font-size:14.5px;padding:10px 26px;border-radius:7px;border:none;cursor:pointer">Accept</button>
+    <button id="cookie-decline" type="button" style="background:transparent;color:#FCF6EA;font-weight:600;font-size:14.5px;padding:10px 26px;border-radius:7px;border:1px solid rgba(245,241,234,.35);cursor:pointer">Decline</button>
+  </div>
+</div>
+
+<script src="/js/consent.js"></script>
+<script src="/js/booking-event.js" defer></script>
+</body>
+</html>
