@@ -3,38 +3,72 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ALNA | Process diagnosis and improvement for nonprofits and care, rehabilitation and welfare organizations</title>
-<meta name="description" content="ALNA is a system for diagnosing and improving processes in nonprofits and in care, rehabilitation and welfare organizations. It connects data, documents and the team’s view, and shows what to change first and how you will know it worked.">
+<title>ALNA | Process diagnosis and improvement for nonprofits and care organizations</title>
+<meta name="description" content="Review one process with professional support, choose what to try first and define how you will know what changed for the people you serve. See an example.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://alnasystems.com/en/">
 <link rel="alternate" hreflang="he" href="https://alnasystems.com/"><link rel="alternate" hreflang="en" href="https://alnasystems.com/en/"><link rel="alternate" hreflang="x-default" href="https://alnasystems.com/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="ALNA Systems">
-<meta property="og:title" content="ALNA | Process diagnosis and improvement for nonprofits and care, rehabilitation and welfare organizations">
-<meta property="og:description" content="ALNA is a system for diagnosing and improving processes in nonprofits and in care, rehabilitation and welfare organizations. It connects data, documents and the team’s view, and shows what to change first and how you will know it worked.">
+<meta property="og:title" content="ALNA | Process diagnosis and improvement for nonprofits and care organizations">
+<meta property="og:description" content="Review one process with professional support, choose what to try first and define how you will know what changed for the people you serve. See an example.">
 <meta property="og:url" content="https://alnasystems.com/en/">
 <meta property="og:image" content="https://alnasystems.com/assets/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ALNA | Process diagnosis and improvement for nonprofits and care, rehabilitation and welfare organizations">
-<meta name="twitter:description" content="ALNA is a system for diagnosing and improving processes in nonprofits and in care, rehabilitation and welfare organizations. It connects data, documents and the team’s view, and shows what to change first and how you will know it worked.">
+<meta name="twitter:title" content="ALNA | Process diagnosis and improvement for nonprofits and care organizations">
+<meta name="twitter:description" content="Review one process with professional support, choose what to try first and define how you will know what changed for the people you serve. See an example.">
 <meta name="twitter:image" content="https://alnasystems.com/assets/img/og-image.jpg">
-<meta name="theme-color" content="#214669">
+<meta name="theme-color" content="#182D57">
 <link rel="icon" href="/assets/img/favicon.ico" sizes="any">
 <link rel="icon" href="/assets/img/favicon-32.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/heebo-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/home-r2.css">
+<link rel="stylesheet" href="/css/palette-r2.css">
+<style>
+/* R08 22.12 · home: two paths, positioning once, diagnosis does not end in a report, no price */
+.paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:1180px;margin:30px auto 0;padding:0 24px}
+.paths a{display:flex;flex-direction:column;gap:2px;background:#fff;border:1px solid var(--line);border-inline-start:4px solid var(--accent);border-radius:16px;padding:14px 18px;text-decoration:none}
+.paths small{font-size:15px;color:var(--muted)}.paths b{font-size:18px;color:var(--blue)}
+#pains h2{max-width:26ch}
+.jnote{margin-top:28px;border-top:1px solid rgba(255,255,255,.18);padding-top:20px;max-width:72ch}
+.jnote b{color:#fff;font-size:18px}.jnote p{color:var(--soft);margin-top:6px}.jnote a{color:var(--gold);font-weight:700}
+.after3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}
+.after3>div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
+.after3 span{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--goldink);font-weight:800}
+.after3 h3{margin-top:10px;font-size:19px;line-height:1.35}.after3 p{margin-top:6px}
+.ifnot{margin-top:18px;background:var(--blue);color:#fff;border-radius:16px;padding:16px 20px;font-size:17.5px}.ifnot b{color:var(--gold)}
+.gain-h{margin-top:36px;font-size:24px;font-weight:800;color:var(--blue)}
+.gain4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:14px}
+.gain4>div{background:#fff;border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:16px;padding:18px}
+.gain4 b{display:block;font-size:17px;color:var(--blue)}.gain4 p{margin-top:6px;font-size:15.5px}
+.start2{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;margin-top:22px;align-items:start}
+.start2 p+p{margin-top:12px}
+.cost{background:var(--row);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:18px;padding:20px}.cost p{margin-top:6px}
+.founder1{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:baseline;justify-content:space-between}.founder1 p{max-width:70ch;font-size:18px;color:var(--blue)}.founder1 a{font-weight:700;color:var(--goldtext)}
+.final .copyrow{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:center;color:var(--soft)}
+.final .copyrow code{color:#fff;font-size:16px}.final .copyrow button{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:8px;padding:4px 12px;cursor:pointer;font:inherit}
+.final .alt2{margin-top:14px}.final .alt2 a{color:var(--gold);font-weight:700}
+@media(max-width:900px){.after3,.start2{grid-template-columns:minmax(0,1fr)}.gain4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.paths,.gain4{grid-template-columns:minmax(0,1fr)}}
+html[dir=ltr] .pi{transform:scaleX(-1)}color:#fff;border:1px solid rgba(255,255,255,.45)}
+</style>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[
 {"@type":"Organization","@id":"https://alnasystems.com/#organization","name":"ALNA Systems","alternateName":"ALNA","url":"https://alnasystems.com/","logo":"https://alnasystems.com/assets/img/alna-wordmark.svg","email":"hello@alnasystems.com","telephone":"+972-54-520-6037","description":"ALNA is a system for diagnosing and improving processes in nonprofits and in care, rehabilitation and welfare organizations. It connects data, documents and the knowledge of staff and managers, to decide what to change first, who is responsible and how you know it helped.","founder":{"@id":"https://alnasystems.com/#founder"},"sameAs":["https://www.linkedin.com/company/alna-systems/","https://www.facebook.com/profile.php?id=61592089082033"],"knowsLanguage":["he","en"],"areaServed":"IL","knowsAbout":["organizational diagnosis","process improvement","nonprofits","welfare organizations","rehabilitation organizations","care organizations","waiting lists","continuity of care","staff workload"]},
 {"@type":"Person","@id":"https://alnasystems.com/#founder","name":"Shani Shimshian","jobTitle":"Founder of ALNA, social worker and therapist","worksFor":{"@id":"https://alnasystems.com/#organization"},"image":"https://alnasystems.com/assets/img/shani-shimshian-founder.jpg","url":"https://alnasystems.com/about.html"},
 {"@type":"WebSite","@id":"https://alnasystems.com/#website","url":"https://alnasystems.com/","name":"ALNA","inLanguage":["he","en"],"publisher":{"@id":"https://alnasystems.com/#organization"}},
-{"@type":"Service","@id":"https://alnasystems.com/#diagnostic-service","name":"Process diagnosis and improvement for nonprofits and care, rehabilitation and welfare organizations","serviceType":["Organizational diagnosis","Process improvement"],"provider":{"@id":"https://alnasystems.com/#organization"},"areaServed":"IL","audience":{"@type":"Audience","audienceType":"Leadership of nonprofits and care, rehabilitation and welfare organizations"},"description":"Start with one process, such as a waiting list, continuity of care or staff workload. Connect data, documents and an anonymous staff questionnaire, choose a course of action from a documented library, and check it against a success measure and red lines set in advance."},
-{"@type":"FAQPage","@id":"https://alnasystems.com/#faq","inLanguage":"en","mainEntity":[{"@type":"Question","name":"What does ALNA actually do?","acceptedAnswer":{"@type":"Answer","text":"In practice you get one picture of a stuck process: what is happening, why, what to change first and how you will know it worked. The findings and recommendations are presented to you in a meeting, and you decide what to implement and who owns it."}},{"@type":"Question","name":"Do we need to roll out a new system in the organization?","acceptedAnswer":{"@type":"Answer","text":"Not to get started. The focused diagnosis is done with professional support using ALNA. What comes next depends on your needs."}},{"@type":"Question","name":"How much time and involvement does it take from us?","acceptedAnswer":{"@type":"Answer","text":"A short questionnaire for participants, existing documents, one contact person, a focus call and a findings meeting. Up to 10 business days from receiving the agreed information."}},{"@type":"Question","name":"Who makes the professional decisions?","acceptedAnswer":{"@type":"Answer","text":"Your professionals and your organization. ALNA connects and organizes the information and records the decisions. Judgment stays with people."}},{"@type":"Question","name":"What happens after the diagnosis?","acceptedAnswer":{"@type":"Answer","text":"You define steps, owners and measures. You can continue with support, record what was done and check what changed."}},{"@type":"Question","name":"How much does it cost?","acceptedAnswer":{"@type":"Answer","text":"The price depends on the process, the scope of work and the support. In the intro call we present the options and the cost before anything starts."}},{"@type":"Question","name":"Who supports the process?","acceptedAnswer":{"@type":"Answer","text":"A supporting consultant: an organizational consultant or social worker who knows nonprofits from the inside. She works with the system, reviews the findings with you and approves every recommendation before it reaches you."}},{"@type":"Question","name":"How is ALNA different from a regular diagnostic report?","acceptedAnswer":{"@type":"Answer","text":"A regular report ends when it is handed over. With ALNA every recommendation comes with what we saw in your organization, what research says and what it does not solve, alongside a success measure and a red line set in advance. Then you come back to check: what worked, what did not, and where to go next. That also gives you a ready basis for donor reporting and grant applications."}},{"@type":"Question","name":"How are staff answers protected?","acceptedAnswer":{"@type":"Answer","text":"The staff questionnaire is anonymous, and the report contains no quotes. That way people can say what is really happening."}}]}
+{"@type":"Service","@id":"https://alnasystems.com/#diagnostic-service","name":"Process diagnosis and improvement for nonprofits and care, rehabilitation and welfare organizations","serviceType":["Organizational diagnosis","Process improvement"],"provider":{"@id":"https://alnasystems.com/#organization"},"areaServed":"IL","audience":{"@type":"Audience","audienceType":"Leadership of nonprofits and care, rehabilitation and welfare organizations"},"description":"Start with one process, such as a waiting list, continuity of care or staff workload. Connect data, documents and an anonymous staff questionnaire, choose a course of action from a documented library, and check it against a success measure defined in advance."},
+{"@type":"FAQPage","@id":"https://alnasystems.com/en/#faq","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Do we need to implement a new system to start?","acceptedAnswer":{"@type":"Answer","text":"No. You can start with the information you already have. A professional supports the review using ALNA."}},
+{"@type":"Question","name":"What if we have already tried to solve the problem?","acceptedAnswer":{"@type":"Answer","text":"We look together at what you chose to do, what was carried out and what changed. Even an attempt that did not bring the hoped for result can help choose what to check this time."}},
+{"@type":"Question","name":"Who decides what to implement?","acceptedAnswer":{"@type":"Answer","text":"You do. Together with the person supporting you, you choose what to focus on and who will lead the action in the organization."}},
+{"@type":"Question","name":"What happens after the findings are presented?","acceptedAnswer":{"@type":"Answer","text":"You set what will be checked and when. If you would like further support, we agree in advance on what it includes and what it costs."}},
+{"@type":"Question","name":"How much does it cost?","acceptedAnswer":{"@type":"Answer","text":"The price depends on the process and the scope of support. Once we understand what you want to check, you receive a proposal before the work begins."}},
+{"@type":"Question","name":"What information should we send at first?","acceptedAnswer":{"@type":"Answer","text":"A short description of the process is enough. Please do not send documents, names or identifying details of service recipients in your first message. Before any materials are collected, we agree on what information is needed and who will have access to it. More details in the privacy policy."}}]}
 ]}</script>
 </head>
 <body>
@@ -43,7 +77,7 @@
     <a class="logo" href="/en/"><img class="lg l" src="/assets/img/alna-wordmark.svg" alt="ALNA" width="550" height="184"><img class="lg d" src="/assets/img/alna-wordmark-white.svg" alt="" width="550" height="184"></a>
     <nav aria-label="Main navigation"><a href="/en/#how">How it works</a><a href="/en/how-alna-thinks.html">Our approach</a><a href="/en/knowledge-hub.html">Knowledge hub</a><a href="/sample-report-r04.html">Sample report</a><a href="/en/about.html">About</a><a href="/en/consultants.html" class="navc">For consultants</a></nav>
     <button type="button" class="mbtn" aria-expanded="false" aria-label="Menu"><i></i><i></i><i></i></button>
-    <a class="btn btn-gold" href="https://calendly.com/alna-insights">Book an intro call</a>
+    <a class="btn btn-gold" href="/en/#start">How to start?</a>
   </header>
 
 <main id="main" tabindex="-1">
@@ -52,171 +86,144 @@
   <div class="herogrid">
     <div>
       <p class="eyebrow">For nonprofits and care, rehabilitation and welfare organizations</p>
-      <h1>You know what isn’t working. <span><mark>But what really needs to change?</mark></span></h1>
-      <p class="sub">The waiting list grows, the team is stretched thin, and people fall through the cracks. You tried another hire, another meeting, another procedure, and the problem keeps coming back.</p>
-      <p class="key">Same problem. Different causes. Different solutions.</p>
-      <p class="sub2">ALNA connects the data you already have with what your team and management see on the ground, to find the cause before you invest in a solution. Start with one challenge, and don’t stop at a report.</p>
+      <h1>You know what isn't working. <span><mark>But what really needs to change?</mark></span></h1>
+      <p class="sub">Referrals keep piling up. Some suggest hiring another worker, others want a reminder system. How do you know what is worth the investment?</p>
+      <p class="sub2">You pick one process and review it with professional support: the work data, and what the team and managers see on the ground. With ALNA you can decide what to try first, who will lead the change and how you will check what changed for the people you serve.</p>
       <div class="ctas">
-        <a class="btn btn-gold" href="https://calendly.com/alna-insights">Let’s look at one process →</a>
-        <a class="btn btn-ghost" href="#how">How it works</a>
+        <a class="btn btn-gold" href="#how">See an example decision →</a>
+        <a class="btn btn-ghost" href="#start">What does a diagnosis include?</a>
       </div>
-      <p class="trust"><i aria-hidden="true">S</i>ALNA was built by a social worker and therapist, out of work in the field.</p>
     </div>
-    <div class="fig" id="fig" role="img" aria-label="Scattered data and things the team says come together into one picture: what is happening, why, what to change first and how you know it worked">
+    <div class="fig" id="fig" role="img" aria-label="Scattered data and staff remarks come together into one picture: what is known, what to try first and how to check what changed">
       <button class="pause" id="pause" type="button" aria-pressed="false">Pause motion</button>
       <div id="items"></div>
       <div class="insight">
         <b>One picture. One decision.</b>
-        <p>What is really happening, why, what to change first, and how you will know it worked.</p>
+        <p>What is known, what to try first, and how you will check what changed.</p>
       </div>
-      <span class="figcap">Illustration · synthetic data</span>
+      <span class="figcap">Illustration · fictional data</span>
     </div>
+  </div>
+  <div class="paths" aria-label="Choose your path">
+    <a href="#how"><small>Do you run a nonprofit or an organization?</small><b>See how it works for you →</b></a>
+    <a href="/en/consultants.html"><small>Do you support organizations as a consultant?</small><b>Go to the consultants page →</b></a>
   </div>
 </section>
 
 <section class="band" id="pains">
   <div class="wrap">
-    <h2>The problem is familiar. It just keeps coming back.</h2>
+    <h2>The easier it is to produce a solution, the more it matters to decide what is worth investing in at all.</h2>
+    <p class="lead">Say donation income isn't growing. Some suggest hiring a resource development coordinator, others want a donor management system or a digital campaign. Before choosing, it is worth understanding what is holding fundraising back.</p>
     <div class="pains">
-      <div class="pain"><h3>Waiting lists</h3><p>Responses are delayed, and it is hard to see where the process gets stuck.</p><q>We hired another worker, and the list did not get shorter.</q></div>
-      <div class="pain"><h3>Continuity of care</h3><p>Information and responsibility do not pass clearly between services.</p><q>We talked about it in a team meeting, and it is still not clear who is supposed to call him.</q></div>
-      <div class="pain"><h3>Workload and coordination</h3><p>The team is busy with the urgent, and the problems return.</p><q>The team says it cannot keep up. I need to understand what exactly can change.</q></div>
+      <div class="pain"><h3>No one owns the relationship with donors</h3><p>We check who updates each donor, when, and what happens when that person leaves. Here the first step is clear ownership, not a new system.</p></div>
+      <div class="pain"><h3>It is hard to show donors what changed</h3><p>We check which outcome data is already collected and what is missing. Here the first step is deciding what to measure, before investing in a campaign.</p></div>
+      <div class="pain"><h3>Every grant application starts from scratch</h3><p>We check how much time goes into gathering information for each application. Here a tool or a shared repository can really save time.</p></div>
     </div>
-    <p class="tired">Your team is not against change. <span>It is tired of solutions that missed.</span></p>
-  </div>
-</section>
-
-<section class="band alt" id="why">
-  <div class="wrap">
-    <h2>The team is overloaded. But why?</h2>
-    <p class="lead">The same sentence can hide four completely different causes, and each one has a different solution. If you hire another worker when the problem is unclear responsibility, you pay another salary and the load stays.</p>
-    <div class="tree" id="tree">
-      <div class="root">Team overload<small>Same symptom</small></div>
-      <div class="branches" id="branches"></div>
-    </div>
-    <div class="why">
-      <div><h3>The data is scattered.</h3><p>Some in spreadsheets, some in systems, some in donor reports. No one sees the whole picture.</p></div>
-      <div><h3>Counting activity, not outcomes.</h3><p>It is easy to count how many sessions took place. It is harder to know whether anyone is better off.</p></div>
-      <div class="key"><h3>The numbers show what happened. The team knows why.</h3><p>When the two are not connected, any analysis, even with AI, just reaches the wrong answer faster.</p></div>
-    </div>
-    <div class="sectcta"><a class="btn btn-gold" href="https://calendly.com/alna-insights">Let’s find the cause in your organization →</a><p>It starts with a short intro call.</p></div>
-  </div>
-</section>
-
-
-
-
-
-<section class="band">
-  <div class="wrap def">
-    <h2>What is ALNA</h2>
-    <p><b>ALNA is a system for diagnosing and improving processes in nonprofits and in care, rehabilitation and welfare organizations.</b> It connects data, documents and the knowledge of staff and managers with professional analysis from the care and welfare field, to identify what really affects the work and decide what to change first, who is responsible and how you will know it helped.</p>
   </div>
 </section>
 
 <section class="band loop" id="how">
   <div class="wrap">
-    <h2>From understanding, to decision, to learning. The whole system, one path.</h2>
-    <p class="lead">This is how ALNA supports the organization all the way, not only in the diagnosis. Play the demo, or click a step, and watch the system work on a sample organization from start to finish.</p>
-    <div class="jtabs" role="tablist" aria-label="Steps of the work" id="jtabs"></div>
+    <h2>What happens between intake and the first meeting?</h2>
+    <p class="lead">In a sample nonprofit, an average of 23 days passes from the decision to refer someone to the treatment team until their first meeting there. Move between the steps to see what the nonprofit chose to try and how the result can be checked.</p>
+    <div class="jtabs" role="tablist" aria-label="Work steps" id="jtabs"></div>
     <div class="jpanel" id="jpanel" role="tabpanel">
-      <div class="jsys"><span class="jlab">What the system does</span><h3 id="jt"></h3><p id="js"></p><button type="button" class="play" id="jplay" aria-pressed="false"><span class="pi" aria-hidden="true"></span><span id="jplayt">Play the demo</span></button><div class="jprog" aria-hidden="true"><i id="jprog"></i></div></div>
+      <div class="jsys"><span class="jlab">Illustrative scenario · fictional data</span><h3 id="jt"></h3><p id="js"></p><button type="button" class="play" id="jplay" aria-pressed="false"><span class="pi" aria-hidden="true"></span><span id="jplayt">Play the walkthrough</span></button><div class="jprog" aria-hidden="true"><i id="jprog"></i></div></div>
       <div class="app" aria-live="polite">
-        <div class="abar"><span class="dots3" aria-hidden="true"><i></i><i></i><i></i></span><img class="alogo l" src="/assets/img/alna-wordmark.svg" alt="ALNA" width="550" height="184"><img class="alogo d" src="/assets/img/alna-wordmark-white.svg" alt="" width="550" height="184"><span class="crumb">Sample nonprofit · contact while waiting</span><span class="syn">Synthetic data</span></div>
+        <div class="abar"><span class="dots3" aria-hidden="true"><i></i><i></i><i></i></span><img class="alogo l" src="/assets/img/alna-wordmark.svg" alt="ALNA" width="550" height="184"><img class="alogo d" src="/assets/img/alna-wordmark-white.svg" alt="" width="550" height="184"><span class="crumb">Sample nonprofit · from intake to treatment</span><span class="syn">Fictional data</span></div>
         <div class="ascr" id="je"></div>
       </div>
     </div>
-    <div class="jnav"><button type="button" id="jprev" class="btn btn-ghost">← Previous</button><span id="jcount"></span><button type="button" id="jnext" class="btn btn-gold">Next →</button></div>
-    <div class="back" aria-hidden="true"><span>What you learn feeds the next decision</span></div>
-    <p class="end">Diagnosis is the entry point. The goal is an organization that knows what works for it.</p>
-    <div class="sectcta"><a class="btn btn-gold" href="#start">How to start →</a></div>
+    <div class="jnav"><button type="button" id="jprev" class="btn btn-ghost">← Previous step</button><span id="jcount"></span><button type="button" id="jnext" class="btn btn-gold">Next step →</button></div>
+    <div class="jnote">
+      <b>The time to the first meeting may get shorter, and some people may still not show up.</b>
+      <p>Then it is worth checking what happens in the first meeting itself and how people are invited to it. Each answer leads to a different step.</p>
+      <p><a href="/sample-report-r04.html">See a full sample report, on a different case (in Hebrew) →</a></p>
+    </div>
   </div>
 </section>
 
-<section class="band" id="library">
+<section class="band" id="after">
   <div class="wrap">
-    <h2>Where do the recommendations come from?</h2>
-    <p class="libintro">Not from gut feeling, and not from text an AI made up. Every recommendation is chosen from a library of documented courses of action that connects research with field experience in care, rehabilitation and welfare organizations. In every recommendation you will see three things:</p>
+    <h2>The diagnosis doesn't end with a report.</h2>
+    <div class="after3">
+      <div><span>1</span><h3>Understand what is really holding things up</h3><p>Data, documents and the views of staff and management are brought together.</p></div>
+      <div><span>2</span><h3>Choose steps and define how you will know they work</h3><p>Every action has an owner, a date and a measure.</p></div>
+      <div><span>3</span><h3>Check what changed</h3><p>On the agreed date the same measure is taken again, to see whether the change is working.</p></div>
+    </div>
+    <p class="ifnot"><b>And if it didn't work?</b> You find out why. Was the action not carried out, or was it carried out and the difficulty remained? You continue from there.</p>
+    <h3 class="gain-h">Change you can see working</h3>
+    <div class="gain4">
+      <div><b>How will we know it helped?</b><p>Measures are defined in advance, before you start, and written into the report.</p></div>
+      <div><b>The recommendations were never carried out</b><p>Every action gets an owner and a date, so it doesn't disappear under the workload.</p></div>
+      <div><b>We need to show a funder what changed</b><p>You have measures defined in advance and a baseline, without rebuilding the story before every committee.</p></div>
+      <div><b>What we learned fades over time</b><p>Findings and decisions stay with the organization, even when staff change.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="library">
+  <div class="wrap">
+    <h2>What is a recommendation based on?</h2>
     <div class="pains">
-      <div class="pain"><h3>What we found at your organization</h3><p>The data and staff answers that point to the cause of the problem.</p></div>
-      <div class="pain"><h3>What is known from research and practice</h3><p>Why this course of action works, and under what conditions.</p></div>
-      <div class="pain"><h3>What it does not solve</h3><p>So it is clear from the start what else is needed, and no one is disappointed halfway.</p></div>
+      <div class="pain"><h3>What we saw in your organization</h3><p>Which data and staff descriptions support this direction, and what we have not checked yet.</p></div>
+      <div class="pain"><h3>What research and practice show</h3><p>Which courses of action were documented in similar situations, and under what conditions they may suit you too.</p></div>
+      <div class="pain"><h3>What will remain open</h3><p>Which result you can expect to see after the action, and which difficulties need a separate check.</p></div>
     </div>
-    <p class="libmore"><a href="/en/how-alna-thinks.html#library">More about the library →</a></p>
+    <p class="libmore"><a href="/en/how-alna-thinks.html#library">How are courses of action chosen? →</a></p>
   </div>
 </section>
-<section class="band alt" id="diff">
+
+<section class="band" id="start">
   <div class="wrap">
-    <h2>A gut decision, or a decision with ALNA.</h2>
-    <div class="cmp scroll">
-      <table>
-        <thead><tr><th></th><th>Gut feeling</th><th>With ALNA</th></tr></thead>
-        <tbody>
-          <tr><th>What gets counted</th><td>How many workshops took place</td><td>Whether anyone is better off</td></tr>
-          <tr><th>Budget and staff</th><td>You expand what sounds good</td><td>You know what justifies expansion, and where staff are worn down for nothing</td></tr>
-          <tr><th>Dropout and getting stuck</th><td>You find out at the end of the year</td><td>You see it halfway through</td></tr>
-          <tr><th>Donors and funding calls</th><td>You improvise a story before the committee</td><td>Measures set in advance, and a ready basis for a grant application</td></tr>
-          <tr><th>AI</th><td>On messy data, so you get convincing mistakes faster</td><td>Only on organized data, and it never invents facts about the organization</td></tr>
-          <tr><th>After the report</th><td>The report ends up in a drawer</td><td>You come back to check the success measure and the red lines</td></tr>
-          <tr><th>When something deteriorates</th><td>You hear about it when it is already a crisis</td><td>An alert when a measure crosses a red line you set <span class="soon">Soon</span></td></tr>
-        </tbody>
-      </table>
+    <h2>Start with one decision that is on the table</h2>
+    <div class="start2">
+      <div>
+        <p>Together we choose one process in one unit. We review the documents and data you already have and hear how the team describes the work in practice.</p>
+        <p>At the findings meeting you will see which explanations the information supports and what still needs checking. Together we choose a first action, an owner, a measure and a date to check.</p>
+      </div>
+      <div class="cost">
+        <h3>What does it cost?</h3>
+        <p>The price depends on the scope of the review and the professional work. Before you start, you receive a written proposal that details what is included and what it will cost. If you would like support with implementation, we agree on it separately.</p>
+      </div>
     </div>
-    <p class="tired small">A finger on the pulse, not just a diagnosis. That is how you know where to go next.</p>
+    <div class="sectcta"><a class="btn btn-gold" href="#contact">Tell us about the process →</a></div>
   </div>
 </section>
 
-
-
-<section class="band alt" id="start">
-  <div class="wrap">
-    <h2>You do not need to start with the whole organization. Start with one process.</h2>
-    <div class="facts">
-      <div class="fact"><h3>How long</h3><div class="n">Up to 10</div><p>business days from receiving the agreed information</p></div>
-      <div class="fact"><h3>What we need from you</h3><ul><li>A short questionnaire for participants we choose together</li><li>Existing documents</li><li>A contact person, a focus call and a findings meeting</li></ul></div>
-      <div class="fact"><h3>What you get</h3><ul><li>A snapshot and findings</li><li>Priorities set with the consultant</li><li>An action plan with owners and measures</li></ul></div>
-    </div>
-    <div class="sectcta"><a class="btn btn-gold" href="https://calendly.com/alna-insights">Book an intro call and choose a process →</a><p>In the call we choose one process together and agree on what we need from you. The price is shown before anything starts.</p></div>
+<section class="band alt">
+  <div class="wrap founder1">
+    <p>Shani Shimshian, a social worker and therapist, founded ALNA to connect the decisions made by management with what happens to the team and to the people who receive services.</p>
+    <a href="/en/about.html">About Shani and ALNA →</a>
   </div>
 </section>
 
-<section class="band">
-  <div class="wrap founder">
-    <div>
-      <blockquote>Data people do not know the field. Field people do not get to the data. ALNA was born to connect the two.</blockquote>
-      <p class="who">Shani Shimshian, social worker and therapist, founder of ALNA. <a href="/en/about.html">The full story</a></p>
-    </div>
-    <div class="notfor">
-      <h3>This is for you if:</h3>
-      <ul class="checks">
-        <li>You have already tried a solution or two, and the problem came back.</li>
-        <li>You have data, but it does not help you decide.</li>
-        <li>Your team is tired of another pilot that did not fit.</li>
-        <li>You need to explain to your board or donors why you chose this direction.</li>
-        <li>You want to know halfway through, not at the end of the year.</li>
-      </ul>
-      <p class="sting">And if all you need is a report to close a committee, we are probably not the right fit.</p>
-    </div>
-  </div>
-</section>
-
-<section class="band alt" id="faq">
+<section class="band" id="faq">
   <div class="wrap">
     <h2>Frequently asked questions</h2>
-    <div class="faq" id="faqs"><details id="q0"><summary>What does ALNA actually do?</summary><p>In practice you get one picture of a stuck process: what is happening, why, what to change first and how you will know it worked. The findings and recommendations are presented to you in a meeting, and you decide what to implement and who owns it.</p></details><details id="q1"><summary>Do we need to roll out a new system in the organization?</summary><p>Not to get started. The focused diagnosis is done with professional support using ALNA. What comes next depends on your needs.</p></details><details id="q2"><summary>How much time and involvement does it take from us?</summary><p>A short questionnaire for participants, existing documents, one contact person, a focus call and a findings meeting. Up to 10 business days from receiving the agreed information.</p></details><details id="q3"><summary>Who makes the professional decisions?</summary><p>Your professionals and your organization. ALNA connects and organizes the information and records the decisions. Judgment stays with people.</p></details><details id="q4"><summary>What happens after the diagnosis?</summary><p>You define steps, owners and measures. You can continue with support, record what was done and check what changed.</p></details><details id="q5"><summary>How much does it cost?</summary><p>The price depends on the process, the scope of work and the support. In the intro call we present the options and the cost before anything starts.</p></details><details id="q6"><summary>Who supports the process?</summary><p>A supporting consultant: an organizational consultant or social worker who knows nonprofits from the inside. She works with the system, reviews the findings with you and approves every recommendation before it reaches you.</p></details><details id="q7"><summary>How is ALNA different from a regular diagnostic report?</summary><p>A regular report ends when it is handed over. With ALNA every recommendation comes with what we saw in your organization, what research says and what it does not solve, alongside a success measure and a red line set in advance. Then you come back to check: what worked, what did not, and where to go next. That also gives you a ready basis for donor reporting and grant applications.</p></details><details id="q8"><summary>How are staff answers protected?</summary><p>The staff questionnaire is anonymous, and the report contains no quotes. That way people can say what is really happening.</p></details></div>
-    <div class="sectcta"><p>Didn’t find an answer?</p><a class="btn btn-ink" href="https://calendly.com/alna-insights">Ask us in an intro call →</a></div>
+    <div class="faq" id="faqs">
+      <details id="q0"><summary>Do we need to implement a new system to start?</summary><p>No. You can start with the information you already have. A professional supports the review using ALNA.</p></details>
+      <details id="q1"><summary>What if we have already tried to solve the problem?</summary><p>We look together at what you chose to do, what was carried out and what changed. Even an attempt that did not bring the hoped for result can help choose what to check this time.</p></details>
+      <details id="q2"><summary>Who decides what to implement?</summary><p>You do. Together with the person supporting you, you choose what to focus on and who will lead the action in the organization.</p></details>
+      <details id="q3"><summary>What happens after the findings are presented?</summary><p>You set what will be checked and when. If you would like further support, we agree in advance on what it includes and what it costs.</p></details>
+      <details id="q4"><summary>How much does it cost?</summary><p>The price depends on the process and the scope of support. Once we understand what you want to check, you receive a proposal before the work begins.</p></details>
+      <details id="q5"><summary>What information should we send at first?</summary><p>A short description of the process is enough. Please do not send documents, names or identifying details of service recipients in your first message. Before any materials are collected, we agree on what information is needed and who will have access to it. More details in the <a href="/en/privacy-policy.html">privacy policy</a>.</p></details>
+    </div>
   </div>
 </section>
 
-<section class="band final">
+<section class="band final" id="contact">
   <div class="wrap">
-    <h2>Is there a process in your organization you would like to improve?</h2>
-    <p>In a short intro call we will look together at what to focus on, and whether ALNA is right for you.</p>
-    <a class="btn btn-gold" href="https://calendly.com/alna-insights">Book an intro call →</a>
+    <h2>Which decision is on the table for you right now?</h2>
+    <p>Tell us in a few words what keeps repeating and what you have already tried. We will reply by email with a suggested first step.</p>
+    <a class="btn btn-gold" id="mailbtn" data-ev="mail_open" href="mailto:hello@alnasystems.com?subject=Reviewing%20a%20process%20in%20our%20organization&amp;body=What%20we%20would%20like%20to%20improve%3A%0AWhat%20we%20have%20already%20tried%3A%0A">Email ALNA →</a>
+    <div class="copyrow"><span>Or write directly:</span><code id="addr">hello@alnasystems.com</code><button type="button" id="copyaddr">Copy</button><span id="copied" role="status" aria-live="polite"></span></div>
+    <p class="alt2"><a href="https://calendly.com/alna-insights">Prefer to book a call? →</a></p>
   </div>
 </section>
-<a class="btn btn-gold float" id="float" href="https://calendly.com/alna-insights">Let’s look at one process →</a>
+<a class="btn btn-gold float" id="float" href="#contact">Write to us →</a>
 </main>
+
 <footer class="site">
   <div class="fgrid">
     <div>
@@ -263,95 +270,76 @@ pause.onclick=()=>{paused=!paused;pause.setAttribute('aria-pressed',paused);paus
 reduce.addEventListener('change',start);
 start();
 
-const br=[['Not enough hands','Hiring or reallocation'],['Knowledge gap','Training and a written procedure'],['Different priorities','Management agreement on what comes first'],['Unclear responsibility','Define who does what and when']];
-const bwrap=document.getElementById('branches');
-bwrap.innerHTML=br.map(([c,f],i)=>`<button class="br" type="button" id="br${i}" style="--d:0"><span class="cause"><b>${c}</b></span><span class="arr" aria-hidden="true">←</span><span class="fix">${f}</span></button>`).join('');
-bwrap.addEventListener('click',e=>{const b=e.target.closest('.br');if(!b)return;bwrap.querySelectorAll('.br').forEach(x=>x.classList.toggle('on',x===b))});
-const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){bwrap.querySelectorAll('.br').forEach((b,i)=>setTimeout(()=>b.style.setProperty('--d',1),reduce.matches?0:i*160));io.disconnect()}})},{threshold:.3});
-io.observe(bwrap);
 
-const faq=[
- ['What does ALNA actually do?','In practice you get one picture of a stuck process: what is happening, why, what to change first and how you will know it worked. The findings and recommendations are presented to you in a meeting, and you decide what to implement and who owns it.'],
- ['Do we need to roll out a new system in the organization?','Not to get started. The focused diagnosis is done with professional support using ALNA. What comes next depends on your needs.'],
- ['How much time and involvement does it take from us?','A short questionnaire for participants, existing documents, one contact person, a focus call and a findings meeting. Up to 10 business days from receiving the agreed information.'],
- ['Who makes the professional decisions?','Your professionals and your organization. ALNA connects and organizes the information and records the decisions. Judgment stays with people.'],
- ['What happens after the diagnosis?','You define steps, owners and measures. You can continue with support, record what was done and check what changed.'],
- ['How much does it cost?','The price depends on the process, the scope of work and the support. In the intro call we present the options and the cost before anything starts.'],
- ['Who supports the process?','A supporting consultant: an organizational consultant or social worker who knows nonprofits from the inside. She works with the system, reviews the findings with you and approves every recommendation before it reaches you.'],
- ['How is ALNA different from a regular diagnostic report?','A regular report ends when it is handed over. With ALNA every recommendation comes with what we saw in your organization, what research says and what it does not solve, alongside a success measure and a red line set in advance. Then you come back to check: what worked, what did not, and where to go next. That also gives you a ready basis for donor reporting and grant applications.'],
- ['How are staff answers protected?','The staff questionnaire is anonymous, and the report contains no quotes. That way people can say what is really happening.']
-];
+
 const J=[
- ['Understand','What is really happening?','Connect data, documents and a short staff questionnaire. The questionnaire is anonymous, with no quotes. ALNA marks what is known, what only seems so, and what is still missing.',
+ ['Understand','What is known and what is still missing?','The time splits into two parts: until the summary reaches the treatment team, and until someone calls to set a meeting. It still needs checking how much of the time is waiting for a free slot.',
  `<div class="ah">Connected sources</div>
   <div class="srcs">
-   <div class="src an" style="--d:.1s"><span class="ic">XLS</span><b>Referrals spreadsheet 2026</b><small>412 rows</small><div class="pb"><i style="--w:100%"></i></div></div>
-   <div class="src an" style="--d:.5s"><span class="ic">PDF</span><b>Intake procedure</b><small>6 pages</small><div class="pb"><i style="--w:100%"></i></div></div>
-   <div class="src an" style="--d:.9s"><span class="ic q">Survey</span><b>Staff questionnaire</b><small>14 of 20 answered · anonymous</small><div class="pb"><i style="--w:70%"></i></div></div>
+   <div class="src an" style="--d:.1s"><span class="ic">XLS</span><b>Referral log</b><small>40 referrals this quarter</small><div class="pb"><i style="--w:100%"></i></div></div>
+   <div class="src an" style="--d:.5s"><span class="ic">PDF</span><b>Referral procedure</b><small>3 pages</small><div class="pb"><i style="--w:100%"></i></div></div>
+   <div class="src an" style="--d:.9s"><span class="ic q">Survey</span><b>Staff questionnaire</b><small>16 of 22 answered · anonymous</small><div class="pb"><i style="--w:73%"></i></div></div>
   </div>
   <div class="find an" style="--d:1.7s"><span class="fl">Finding</span>
-   <div class="fx"><div class="big8"><b>8</b><span>/10</span></div><div><p>records with no contact plan for people waiting for the service</p><div class="jdots">${'<i></i>'.repeat(8)}<i class="ok"></i><i class="ok"></i></div></div></div>
-   <div class="ev3"><span class="k">Known · from the spreadsheet</span><span class="s">Seems so · from the questionnaire: no one knows who is supposed to get back to them</span><span class="m">Missing · waiting time by referral type</span></div>
+   <div class="fx"><div class="big8"><b>23</b><span> days</span></div><div><p>on average, from the decision to refer someone to the treatment team until their first meeting there</p></div></div>
+   <div class="ev3"><span class="k">Known · from the referral log: the summary arrives after 9 days on average</span><span class="s">Raised in the questionnaire · it is unclear who calls to set the meeting</span><span class="m">Missing · how much of the time is waiting for a free slot</span></div>
   </div>`],
- ['Decide','No more gut-feeling recommendations.','ALNA suggests courses of action from a documented library. For each one: what we saw in your organization, what is known from research and practice, and what it does not solve. The supporting consultant and you choose.',
- `<div class="ah">Matches from the action library</div>
-  <div class="opt top an" style="--d:.1s"><b>Regular contact with people waiting</b><span class="mt">Fits the finding</span><div class="mb"><i style="--w:90%"></i></div></div>
-  <div class="opt an" style="--d:.35s"><b>Information handover at transition points</b><span class="mt">Partial fit</span><div class="mb"><i style="--w:52%"></i></div></div>
-  <div class="opt no an" style="--d:.6s"><b>Hiring another worker</b><span class="mt">Not supported by the data reviewed</span><div class="mb"><i style="--w:14%"></i></div></div>
+ ['Decide','What is worth trying first?','The teams and management choose to try a short summary on the day of the decision and a handover call between the two teams, starting with one team.',
+ `<div class="ah">Courses of action from the library</div>
+  <div class="opt top an" style="--d:.1s"><b>A handover call between the intake team and the treatment team</b><span class="mt">Worth testing</span></div>
+  <div class="opt an" style="--d:.35s"><b>A short summary template sent on the day of the decision</b><span class="mt">Worth testing</span></div>
+  <div class="opt no an" style="--d:.6s"><b>An extra position in the treatment team</b><span class="mt">Information missing</span></div>
   <div class="det an" style="--d:1.1s">
-   <p><b>What is known:</b> Services in the UK set up regular contact with people on the waiting list: who calls, when, and where to turn if things get worse.</p>
-   <p class="jsm">Strength of evidence: reports from practice, not a controlled trial. That is why we measure it in your organization.</p>
-   <p class="jsm">What it does not solve: it does not shorten the queue.</p>
-   <span class="stamp">✓ Approved by the supporting consultant</span>
+   <p><b>What is known:</b> a handover in which the intake team introduces the person directly to the treatment team is described by many services as a way to reduce dropout between stages.</p>
+   <p class="jsm">Strength of evidence: mostly field reports and observational studies. That is why it is measured in your organization.</p>
+   <p class="jsm">What it does not solve: if the treatment team has no free slots, the wait will remain.</p>
+   <span class="stamp">✓ Chosen together with the person supporting the organization</span>
   </div>`],
- ['Implement','A small step, with an owner.','An action plan: what to do, who owns it and by when. Start small, so a tired team is not loaded with more.',
- `<div class="ah">Action plan · 4 tasks, no more</div>
+ ['Act','Who does what?','The intake coordinator sends a summary on the day of the decision. The treatment team manager holds a short handover call, and the first meeting is set during that call.',
+ `<div class="ah">Action plan · one team</div>
   <div class="tasks">
-   <div class="tk an done" style="--d:.1s"><span class="ck"></span><b>Set a contact channel and date for each person waiting</b><span class="ow">Intake coordinator</span><span class="wk">Week 1</span></div>
-   <div class="tk an done" style="--d:.45s"><span class="ck"></span><b>Name an owner and a backup</b><span class="ow">Service manager</span><span class="wk">Week 1</span></div>
-   <div class="tk an prog" style="--d:.8s"><span class="ck"></span><b>A number that a person answers</b><span class="ow">Social worker</span><span class="wk">Week 2</span></div>
-   <div class="tk an" style="--d:1.15s"><span class="ck"></span><b>Contact reminder every 14 days</b><span class="ow">Intake coordinator</span><span class="wk">Week 2</span></div>
+   <div class="tk an done" style="--d:.1s"><span class="ck"></span><b>Send a handover summary on the day of the decision</b><span class="ow">Intake coordinator</span><span class="wk">Week 1</span></div>
+   <div class="tk an prog" style="--d:.45s"><span class="ck"></span><b>A 10 minute handover call between the teams</b><span class="ow">Treatment team manager</span><span class="wk">Week 2</span></div>
+   <div class="tk an" style="--d:.8s"><span class="ck"></span><b>Set the first meeting during the handover call</b><span class="ow">Treatment team</span><span class="wk">Week 2</span></div>
   </div>
-  <div class="tsum an" style="--d:1.6s"><div class="pb big"><i style="--w:50%"></i></div><span>2 of 4 done</span></div>`],
- ['Check','A finger on the pulse.','A success measure and red lines you set in advance. You come back to check them on the date you chose. Soon, also an alert when a measure crosses a red line.',
+  <div class="tsum an" style="--d:1.3s"><div class="pb big"><i style="--w:33%"></i></div><span>1 of 3 done</span></div>`],
+ ['Check','What changed for people moving between teams?','After a quarter, you check how many days pass until the first meeting, and how many people never arrived at it.',
  `<div class="dash">
-   <div class="chart an" style="--d:.1s"><div class="ah">People waiting who were contacted as agreed</div>
-    <div class="plot">${[20,31,44,52,61,68,74,79].map((v,i)=>`<div class="col" style="--h:${v}%;--d2:${.2+i*.12}s"><i></i><em>${v}%</em></div>`).join('')}<div class="tgt"><span>Target 70%</span></div></div>
-    <div class="xl">${[1,2,3,4,5,6,7,8].map(w=>`<span>W${w}</span>`).join('')}</div>
+   <div class="chart an" style="--d:.1s"><div class="ah">Average days until the first meeting · agreed target 14</div>
+    <div class="plot">${[23,19,15,12].map((v,i)=>`<div class="col" style="--h:${v*4}%;--d2:${.2+i*.15}s"><i></i><em>${v}</em></div>`).join('')}<div class="tgt" style="bottom:56%"></div></div>
+    <div class="xl">${['Month 1','Month 2','Month 3','Check'].map(w=>`<span>${w}</span>`).join('')}</div>
    </div>
    <div class="side">
-    <div class="gauge an" style="--d:.6s"><div class="ah">Red line · staff workload</div><div class="gm"><i style="--w:27%"></i><span class="rl"></span></div><p>Workload rose only <b>4%</b>. The red line: 10%. Within range.</p></div>
-    <div class="alert an" style="--d:1.1s"><b>Alert when a red line is crossed</b><span class="soon">Soon</span></div>
+    <div class="gauge an" style="--d:.6s"><div class="ah">Did not arrive at the first meeting</div><p>Last quarter: <b>9</b>. This quarter: <b>4</b>.</p></div>
    </div>
   </div>`],
- ['Learn','The next decision does not start from zero.','What worked, what did not and why, is saved. The next decision is built on it, and so is your reporting to donors and funders.',
- `<div class="ah">Decision log · cycle 1 closed</div>
+ ['Learn','What will we decide at the next meeting?','If the summary arrives on time and the meeting is still delayed, we look at slot availability. If the time got shorter, we consider expanding to more teams.',
+ `<div class="ah">Follow-up meeting summary</div>
   <div class="res">
-   <div class="rt w an" style="--d:.1s"><small>Worked</small><b>79%</b><span>People waiting contacted as agreed. At the start: 20%</span></div>
-   <div class="rt n an" style="--d:.4s"><small>Did not change</small><b>Queue length</b><span>As stated in advance</span></div>
-   <div class="rt l an" style="--d:.7s"><small>Saved</small><b>What was learned</b><span>Feeds the next decision</span></div>
+   <div class="rt w an" style="--d:.1s"><small>Improved</small><b>12 days</b><span>until the first meeting. At the start: 23</span></div>
+   <div class="rt n an" style="--d:.4s"><small>Unchanged</small><b>Free slots</b><span>as stated in advance</span></div>
+   <div class="rt l an" style="--d:.7s"><small>Kept</small><b>What was learned</b><span>feeds the next decision</span></div>
   </div>
-  <div class="nxt an" style="--d:1.2s"><div><small>The next decision</small><b>Check intake capacity, with 8 weeks of data in hand</b></div><button type="button" class="cyc" data-go="0">↻ Open the next cycle</button></div>
-  <div class="rep an" style="--d:1.6s"><span class="doc" aria-hidden="true"><i></i><i></i><i></i></span><b>Progress report for donors and management</b><span class="rdy">Ready</span></div>`]
+  <div class="nxt an" style="--d:1.2s"><div><small>Next decision</small><b>Expand to two more teams, and check slot availability in the treatment team</b></div><button type="button" class="cyc" data-go="0">↻ Back to the first step</button></div>`]
 ];
 let ji=0;
 const jt=document.getElementById('jtabs');
 jt.innerHTML=J.map((s,i)=>`<button type="button" role="tab" id="jtab${i}" aria-controls="jpanel"><b>${i+1}</b>${s[0]}<span class="tf" aria-hidden="true"></span></button>`).join('');
 const je=document.getElementById('je'),jp=document.getElementById('jplay'),jpt=document.getElementById('jplayt'),jpr=document.getElementById('jprog'),jpanel=document.getElementById('jpanel');
-const jshow=i=>{ji=(i+J.length)%J.length;const s=J[ji];document.getElementById('jt').textContent=s[1];document.getElementById('js').innerHTML=s[2];je.classList.remove('go');je.innerHTML=s[3];document.getElementById('jcount').textContent=`Step ${ji+1} of ${J.length}`;document.querySelector('.syn').textContent=ji>2?'Synthetic data · follow-up in development':'Synthetic data';jt.querySelectorAll('button').forEach((b,k)=>{b.setAttribute('aria-selected',k===ji);b.classList.toggle('done',k<ji)});requestAnimationFrame(()=>requestAnimationFrame(()=>je.classList.add('go')))};
+const jshow=i=>{ji=(i+J.length)%J.length;const s=J[ji];document.getElementById('jt').textContent=s[1];document.getElementById('js').innerHTML=s[2];je.classList.remove('go');je.innerHTML=s[3];document.getElementById('jcount').textContent=`Step ${ji+1} of ${J.length}`;document.querySelector('.syn').textContent=ji>2?'Fictional data · illustration of the follow-up meeting':'Fictional data';jt.querySelectorAll('button').forEach((b,k)=>{b.setAttribute('aria-selected',k===ji);b.classList.toggle('done',k<ji)});requestAnimationFrame(()=>requestAnimationFrame(()=>je.classList.add('go')))};
 const STEP=6500;let auto=null;
 const bars=()=>[jpr,...jt.querySelectorAll('.tf')];
 const resetBars=()=>bars().forEach(b=>{b.style.transition='none';b.style.width='0'});
 const runBar=()=>{resetBars();const t=jt.children[ji].querySelector('.tf');requestAnimationFrame(()=>requestAnimationFrame(()=>[jpr,t].forEach(b=>{b.style.transition=`width ${STEP}ms linear`;b.style.width='100%'})))};
-const stop=()=>{clearInterval(auto);auto=null;jpanel.classList.remove('playing');jp.setAttribute('aria-pressed','false');jpt.textContent=ji===J.length-1?'Watch the demo again':'Play the demo';resetBars()};
-const startAuto=(user)=>{if(ji===J.length-1)ji=0;jshow(ji);jpanel.classList.add('playing');jp.setAttribute('aria-pressed','true');jpt.textContent='Stop the demo';runBar();
+const stop=()=>{clearInterval(auto);auto=null;jpanel.classList.remove('playing');jp.setAttribute('aria-pressed','false');jpt.textContent=ji===J.length-1?'Watch again':'Play the walkthrough';resetBars()};
+const startAuto=(user)=>{if(ji===J.length-1)ji=0;jshow(ji);jpanel.classList.add('playing');jp.setAttribute('aria-pressed','true');jpt.textContent='Pause';runBar();
  const r=jpanel.getBoundingClientRect();if(user&&(r.top<0||r.bottom>innerHeight))document.getElementById('jtabs').scrollIntoView({behavior:'smooth',block:'start'});
  auto=setInterval(()=>{if(ji===J.length-1){stop();return}jshow(ji+1);runBar()},STEP)};
 jp.onclick=()=>{auto?stop():startAuto(true)};
-jt.addEventListener('click',e=>{const b=e.target.closest('button');if(b){const n=[...jt.children].indexOf(b);stop();jshow(n);jpt.textContent='Play the demo'}});
-document.getElementById('jprev').onclick=()=>{stop();jshow(ji-1);jpt.textContent='Play the demo'};document.getElementById('jnext').onclick=()=>{stop();jshow(ji+1);jpt.textContent='Play the demo'};
-je.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){stop();jshow(+b.dataset.go);jpt.textContent='Play the demo';jt.scrollIntoView({behavior:'smooth',block:'start'})}});
-jt.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){stop();jshow(ji+1);jt.children[ji].focus()}if(e.key==='ArrowRight'){stop();jshow(ji-1);jt.children[ji].focus()}});
+jt.addEventListener('click',e=>{const b=e.target.closest('button');if(b){const n=[...jt.children].indexOf(b);stop();jshow(n);jpt.textContent='Play the walkthrough'}});
+document.getElementById('jprev').onclick=()=>{stop();jshow(ji-1);jpt.textContent='Play the walkthrough'};document.getElementById('jnext').onclick=()=>{stop();jshow(ji+1);jpt.textContent='Play the walkthrough'};
+je.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){stop();jshow(+b.dataset.go);jpt.textContent='Play the walkthrough';jt.scrollIntoView({behavior:'smooth',block:'start'})}});
+jt.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){stop();jshow(ji+1);jt.children[ji].focus()}if(e.key==='ArrowLeft'){stop();jshow(ji-1);jt.children[ji].focus()}});
 jshow(0);
 /* the demo starts by itself the first time the section is seen, unless the visitor prefers reduced motion */
 if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){io.disconnect();if(!auto&&ji===0)startAuto()}},{threshold:.55});io.observe(jpanel)}
@@ -360,7 +348,7 @@ if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduc
 const fl=document.getElementById('float'),hero=document.querySelector('.hero'),fin=document.querySelector('.final');
 const vis=new Map();
 const fo=new IntersectionObserver(es=>{es.forEach(en=>vis.set(en.target,en.isIntersecting));fl.classList.toggle('show',!vis.get(hero)&&!vis.get(fin)&&![...document.querySelectorAll('.sectcta')].some(s=>vis.get(s)))},{threshold:0});
-fo.observe(hero);fo.observe(fin);document.querySelectorAll('.sectcta').forEach(s=>{fo.observe(s)});
+fo.observe(hero);fo.observe(fin);const cb=document.getElementById('copyaddr'),cs=document.getElementById('copied');cb.onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText('hello@alnasystems.com').then(()=>{cs.textContent='Address copied'},()=>{cs.textContent='You can select and copy the address'})};document.querySelectorAll('.sectcta').forEach(s=>{fo.observe(s)});
 }
 </script>
 <script>
@@ -370,13 +358,13 @@ hd.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{hd.class
 addEventListener('keydown',e=>{if(e.key==='Escape'&&hd.classList.contains('open')){hd.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.focus()}});
 const sc=()=>hd.classList.toggle('scrolled',scrollY>10);addEventListener('scroll',sc,{passive:true});sc();}
 </script><!-- ============ COOKIE CONSENT ============ -->
-<div id="cookie-consent-banner" role="region" aria-label="Cookie notice" style="display:none;position:fixed;bottom:0;right:0;left:0;z-index:90;background:#214669;color:#FAF8F2;padding:18px 24px;box-shadow:0 -10px 30px rgba(0,0,0,.25);flex-direction:column;gap:14px;align-items:center;text-align:center">
+<div id="cookie-consent-banner" role="region" aria-label="Cookie notice" style="display:none;position:fixed;bottom:0;right:0;left:0;z-index:90;background:#182D57;color:#FCF6EA;padding:18px 24px;box-shadow:0 -10px 30px rgba(0,0,0,.25);flex-direction:column;gap:14px;align-items:center;text-align:center">
   <div style="max-width:760px;font-size:14.5px;line-height:1.6;color:#dfe4e9">
-    This site uses analytics cookies to understand how it is used and to improve it. You can accept or decline them. More details in the <a href="/en/privacy-policy.html" style="color:#D4A017;text-decoration:underline">privacy policy</a>.
+    This site uses analytics cookies to understand how it is used and to improve it. You can accept or decline them. More details in the <a href="/en/privacy-policy.html" style="color:#D4A653;text-decoration:underline">privacy policy</a>.
   </div>
   <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center">
-    <button id="cookie-accept" type="button" style="background:#D4A017;color:#214669;font-weight:700;font-size:14.5px;padding:10px 26px;border-radius:7px;border:none;cursor:pointer">Accept</button>
-    <button id="cookie-decline" type="button" style="background:transparent;color:#FAF8F2;font-weight:600;font-size:14.5px;padding:10px 26px;border-radius:7px;border:1px solid rgba(245,241,234,.35);cursor:pointer">Decline</button>
+    <button id="cookie-accept" type="button" style="background:#E6B858;color:#182D57;font-weight:700;font-size:14.5px;padding:10px 26px;border-radius:7px;border:none;cursor:pointer">Accept</button>
+    <button id="cookie-decline" type="button" style="background:transparent;color:#FCF6EA;font-weight:600;font-size:14.5px;padding:10px 26px;border-radius:7px;border:1px solid rgba(245,241,234,.35);cursor:pointer">Decline</button>
   </div>
 </div>
 

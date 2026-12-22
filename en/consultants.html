@@ -3,80 +3,154 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Organizational diagnosis tool for consultants | ALNA for nonprofits</title>
-<meta name="description" content="An organizational diagnosis system for consultants who support nonprofits and care, rehabilitation and welfare organizations: questionnaires, data and notes become findings and recommendations with sources. You approve, your client gets a report. Join the trial.">
+<title>ALNA for organizational consultants | From findings to a first step</title>
+<meta name="description" content="Connect interviews, questionnaires and work data, review recommendations with sources and choose what to show your client and how to measure change. First two diagnoses without system fees. Demo without sign up.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://alnasystems.com/en/consultants.html">
 <link rel="alternate" hreflang="he" href="https://alnasystems.com/consultants.html"><link rel="alternate" hreflang="en" href="https://alnasystems.com/en/consultants.html"><link rel="alternate" hreflang="x-default" href="https://alnasystems.com/consultants.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="ALNA Systems">
-<meta property="og:title" content="Organizational diagnosis tool for consultants | ALNA for nonprofits">
-<meta property="og:description" content="An organizational diagnosis system for consultants who support nonprofits and care, rehabilitation and welfare organizations: questionnaires, data and notes become findings and recommendations with sources. You approve, your client gets a report. Join the trial.">
+<meta property="og:title" content="ALNA for organizational consultants | From findings to a first step">
+<meta property="og:description" content="Connect interviews, questionnaires and work data, review recommendations with sources and choose what to show your client and how to measure change. First two diagnoses without system fees. Demo without sign up.">
 <meta property="og:url" content="https://alnasystems.com/en/consultants.html">
 <meta property="og:image" content="https://alnasystems.com/assets/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Organizational diagnosis tool for consultants | ALNA for nonprofits">
-<meta name="twitter:description" content="An organizational diagnosis system for consultants who support nonprofits and care, rehabilitation and welfare organizations: questionnaires, data and notes become findings and recommendations with sources. You approve, your client gets a report. Join the trial.">
+<meta name="twitter:title" content="ALNA for organizational consultants | From findings to a first step">
+<meta name="twitter:description" content="Connect interviews, questionnaires and work data, review recommendations with sources and choose what to show your client and how to measure change. First two diagnoses without system fees. Demo without sign up.">
 <meta name="twitter:image" content="https://alnasystems.com/assets/img/og-image.jpg">
-<meta name="theme-color" content="#214669">
+<meta name="theme-color" content="#182D57">
 <link rel="icon" href="/assets/img/favicon.ico" sizes="any">
 <link rel="icon" href="/assets/img/favicon-32.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/heebo-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/home-r2.css">
+<link rel="stylesheet" href="/css/palette-r2.css">
 <style>
-/* VOICE  occasion, peer to peer: a consultant talking to consultants
-   IDEA   the consultant’s own desk: a client board where scattered material becomes a report waiting for her approval
-   PICTURE a client board mock with three sample organizations and one report ready for approval
-   COLOUR shared palette A: ink, gold for "ready / approve", copper for the consultant’s voice
-   TYPE   Heebo titles and text
-   LAYOUT laptop: text start, board end; phone: title, board, buttons */
-.board{background:var(--card);color:var(--ink);border-radius:24px;padding:20px;box-shadow:0 24px 50px rgb(33 70 105 / .16);border:1px solid var(--line)}
-.board .bt{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
-.board .bt b{font-family:Heebo,Arial,sans-serif;font-size:21px}
-.board .bt span{font-size:13px;color:var(--muted)}
-.org{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center;padding:14px;border:1px solid var(--line);border-radius:16px;margin-top:10px;background:var(--paper)}
-.org b{font-weight:700}
-.org small{grid-column:1/-1;color:var(--muted);font-size:13px}
-.tag{font-size:13px;font-weight:700;border-radius:999px;padding:3px 12px;white-space:nowrap;background:color-mix(in srgb,var(--data) 30%,transparent);color:var(--ink)}
-.tag.t2{background:color-mix(in srgb,var(--team) 25%,transparent)}
-.tag.ok{background:var(--gold);color:var(--goldink)}
-.bar{grid-column:1/-1;height:8px;border-radius:99px;background:var(--line);overflow:hidden}
-.bar i{display:block;height:100%;width:var(--w);background:var(--team);border-radius:99px;transition:width 1.4s}
-.org.ready{border-color:var(--gold);box-shadow:0 0 0 4px color-mix(in srgb,var(--gold) 25%,transparent)}
-.inbox{display:flex;flex-wrap:wrap;gap:6px;grid-column:1/-1}
-.inbox em{font-style:normal;font-size:13px;border:1px solid var(--line);border-radius:8px;padding:2px 8px;color:var(--muted)}
-.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:32px}
-.quotes q{display:block;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;font-family:Heebo,Arial,sans-serif;font-size:20px;line-height:1.4;color:var(--teamink);quotes:none}
-.gets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 40px;margin-top:32px}
-.gets h3{font-size:22px}
-.gets p{color:var(--muted);margin-top:6px}
-.price{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;margin-top:32px}
-.trial{background:var(--deep);color:#fff;border-radius:24px;padding:28px}
-.trial h3{color:var(--gold);font-size:26px}
-.trial ol{margin:14px 0 0;padding-inline-start:22px}
-.trial li{margin-bottom:10px}
-.trial li b{color:#fff}
-.trial .note{color:var(--soft);margin-top:12px}
-.after{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px}
-.after .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
-.after .row b{font-family:Heebo,Arial,sans-serif;font-size:34px;white-space:nowrap}
-.after p{color:var(--muted);margin-top:14px}
-.join{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
-.join ul{margin:12px 0 0;padding-inline-start:20px;color:var(--muted)}
-@media(max-width:900px){.price,.join{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:700px){.gets{grid-template-columns:minmax(0,1fr)}}
+/* R07 22.12 · continuity: why it did not work, consultant gains · tools choice section back · gender inclusive copy, consultant builds the process, 2 free diagnoses highlighted, no in-development sections
+   IDEA    one professional choice: the card asks what she would recommend first, the demo lets her choose
+   COLOUR  palette R2 (css/palette-r2.css): ink, indigo, warm gold, cream, no avatar
+   LAYOUT  laptop: text start, case card end; phone: text, buttons, card */
+.helper{margin-top:14px;font-size:15px;color:var(--muted)}
+.hero .herogrid>a.casecard{position:relative}
+.hero{background:linear-gradient(180deg,#fff 0%,var(--cream) 100%)}
+.casecard{display:block;background:var(--card);color:var(--ink);border-radius:24px;padding:24px;box-shadow:0 0 0 14px var(--halo),0 30px 60px rgb(24 45 87 / .18);border:1px solid var(--line);text-decoration:none;transition:transform .2s,box-shadow .2s}
+.casecard:hover{transform:translateY(-3px);box-shadow:0 0 0 14px var(--halo),0 34px 64px rgb(24 45 87 / .24)}
+.casecard:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.casecard .lbl{display:inline-block;font-size:13px;font-weight:700;color:var(--goldtext);background:color-mix(in srgb,var(--gold) 18%,#fff);border-radius:999px;padding:3px 12px}
+.casecard h2{font-size:clamp(21px,2vw,26px);line-height:1.3;margin-top:14px;color:var(--ink)}
+.casecard .src{margin-top:16px;display:grid;gap:10px}
+.casecard .src div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:baseline;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--row);font-size:15.5px;line-height:1.5}
+.casecard .src b{font-size:13px;color:var(--muted);font-weight:700;white-space:nowrap}
+.casecard .ask{margin-top:16px;padding-inline-start:14px;border-inline-start:4px solid var(--accent);font-weight:700;font-size:17px;line-height:1.45}
+.casecard .go{display:block;margin-top:14px;font-weight:700;color:var(--goldtext);font-size:15px}
+.gets3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:32px}
+.gets3 div{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:20px;padding:24px}
+.gets3 h3{font-size:21px;line-height:1.3}
+.gets3 p{color:var(--muted);margin-top:8px}
+.example{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;align-items:start}
+.example .q{grid-row:span 2;width:44px;height:44px;border-radius:50%;background:var(--row);color:var(--blue);border:1px solid var(--line2);display:grid;place-items:center;font-weight:900;font-size:22px}
+.example h3{font-size:20px;line-height:1.35}
+.example p{color:var(--muted)}
+#steps .steps{grid-template-columns:repeat(4,minmax(0,1fr))}
+#steps .steps h3{font-size:20px;line-height:1.3}
+#steps .steps h3 span{display:block;font-size:14px;font-weight:700;opacity:.75;margin-bottom:4px}
+.steplink{margin-top:24px}
+.steplink a{color:var(--gold);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.dev{margin-top:32px;border:1px dashed color-mix(in srgb,#fff 40%,transparent);border-radius:20px;padding:22px 24px;max-width:860px}
+.dev .tg{display:inline-block;font-size:13px;font-weight:700;background:color-mix(in srgb,#fff 12%,transparent);color:#fff;border-radius:999px;padding:3px 12px}
+.dev h3{color:#fff;font-size:21px;margin-top:10px}
+.dev p{color:var(--soft);margin-top:6px}
+.offer{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;margin-top:32px;align-items:stretch}
+.pilot{background:var(--deep);color:#fff;border-radius:24px;padding:30px}
+.pilot h3{color:var(--gold);font-size:26px;line-height:1.25}
+.pilot p{color:var(--soft);margin-top:12px}
+.pilot p.fee{color:#fff;font-weight:700}
+.next{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px;display:flex;flex-direction:column;gap:14px}
+.next h3{font-size:21px}
+.next p{color:var(--muted)}
+.next .btn{align-self:flex-start;margin-top:auto}
+.join2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.join2 .sig{margin-top:18px;font-weight:700;color:var(--ink);padding-inline-start:14px;border-inline-start:3px solid var(--accent)}
+.mailbox{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+.mailbox p{color:var(--muted);font-size:15px}
+.copyrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+.copyrow code{font-family:inherit;font-weight:700;color:var(--ink);direction:ltr;unicode-bidi:isolate}
+.copyrow button{font:inherit;font-size:14px;font-weight:700;background:none;border:1px solid var(--line2);color:var(--ink);border-radius:8px;padding:4px 12px;cursor:pointer;min-height:36px}
+.offer2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:20px;align-items:start}
+.offer2>div{border-radius:24px;padding:30px}
+.offer2 .pilot{background:var(--deep);color:#fff}
+.offer2 .pilot h3{color:var(--gold);font-size:24px;line-height:1.25}
+.offer2 .pilot p{color:var(--soft);margin-top:12px}
+.offer2 .paid{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent)}
+.offer2 .paid h3{font-size:24px}
+.offer2 .amt{margin-top:14px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px}
+.offer2 .amt b{font-size:clamp(34px,4vw,44px);font-weight:900;color:var(--blue);line-height:1}
+.offer2 .amt span{font-weight:700;color:var(--blue)}
+.offer2 .amt small{font-size:14px;color:var(--muted)}
+.offer2 .paid p{margin-top:12px}
+.offercta{margin-top:24px;display:flex;justify-content:center}
+.cont{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:28px;align-items:stretch}
+.cont>div{border-radius:22px;padding:26px}
+.cont-dec{background:#fff;border:1px solid var(--line);border-top:4px solid var(--accent)}
+.cont-next{background:var(--deep);color:#fff}
+.cont-l{font-size:13px;font-weight:700;letter-spacing:.02em;color:var(--goldtext)}
+.cont-next .cont-l{color:var(--gold)}
+.cont-h{font-size:22px;font-weight:800;line-height:1.3;margin-top:4px;color:var(--blue)}
+.cont-next .cont-h{color:#fff}
+.cont dl{margin:16px 0 0;display:grid;gap:10px}
+.cont dl>div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:12px;padding:10px 12px;background:var(--row);border-radius:12px}
+.cont dt{font-weight:700;color:var(--blue);font-size:15px}
+.cont dd{margin:0;font-size:15.5px}
+.cont-next ul{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.cont-next li{background:color-mix(in srgb,#fff 8%,transparent);border-radius:12px;padding:10px 12px;color:var(--soft)}
+.cont-next li b{color:#fff}
+.cont-next p:last-child{margin-top:16px;color:var(--soft)}
+@media(max-width:900px){.cont{grid-template-columns:minmax(0,1fr)}}
+.gain-h{margin-top:36px;font-size:24px;font-weight:800;color:var(--blue)}
+.gain4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:14px}
+.gain4>div{background:#fff;border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:16px;padding:18px}
+.gain4 b{display:block;font-size:17px;color:var(--blue)}
+.gain4 p{margin-top:6px;font-size:15.5px}
+@media(max-width:900px){.gain4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.gain4{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.cont dl>div{grid-template-columns:minmax(0,1fr);gap:2px}}
+.tools-k{margin-top:28px;font-weight:700;font-size:19px;color:var(--blue)}
+.tools3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:14px}
+.tools3>div{background:var(--row);border:1px solid var(--line);border-inline-start:4px solid var(--accent);border-radius:16px;padding:18px 20px}
+.tools3 b{display:block;font-size:18px;color:var(--blue);line-height:1.35}
+.tools3 p{margin-top:8px;font-size:16px}
+.tools-end{margin-top:20px;font-weight:700;color:var(--blue);max-width:70ch}
+@media(max-width:900px){.tools3{grid-template-columns:minmax(0,1fr)}}
+.free{margin-top:28px;background:var(--gold);color:var(--goldink);border-radius:24px;padding:26px 30px;display:grid;gap:8px}
+.free .free-k{font-size:clamp(26px,3vw,36px);font-weight:900;line-height:1.15;color:var(--goldink)}
+.free p{font-size:17px;max-width:70ch}
+.offer2 .incl-h{margin-top:18px;font-weight:700;color:var(--blue)}
+.offer2 .incl{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.offer2 .incl li{position:relative;padding-inline-start:26px;line-height:1.5}
+.offer2 .incl li::before{content:"";position:absolute;inset-inline-start:2px;top:.45em;width:12px;height:7px;border-left:2.5px solid var(--accent);border-bottom:2.5px solid var(--accent);transform:rotate(-45deg)}
+@media(max-width:900px){.offer2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:980px){.gets3{grid-template-columns:minmax(0,1fr)}#steps .steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.offer,.join2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){#steps .steps{grid-template-columns:minmax(0,1fr)}.example{grid-template-columns:minmax(0,1fr)}.example .q{grid-row:auto}.casecard{padding:20px}.casecard .src div{grid-template-columns:minmax(0,1fr)}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[
 {"@type":"Organization","@id":"https://alnasystems.com/#organization","name":"ALNA Systems","alternateName":"ALNA","url":"https://alnasystems.com/","logo":"https://alnasystems.com/assets/img/alna-wordmark.svg","email":"hello@alnasystems.com","telephone":"+972-54-520-6037","description":"ALNA is a system for diagnosing and improving processes in nonprofits and in care, rehabilitation and welfare organizations. It connects data, documents and the knowledge of staff and managers, to decide what to change first, who is responsible and how you know it helped.","founder":{"@id":"https://alnasystems.com/#founder"},"sameAs":["https://www.linkedin.com/company/alna-systems/","https://www.facebook.com/profile.php?id=61592089082033"],"knowsLanguage":["he","en"],"areaServed":"IL","knowsAbout":["organizational diagnosis","process improvement","nonprofits","welfare organizations","rehabilitation organizations","care organizations","waiting lists","continuity of care","staff workload"]},
 {"@type":"Person","@id":"https://alnasystems.com/#founder","name":"Shani Shimshian","jobTitle":"Founder of ALNA, social worker and therapist","worksFor":{"@id":"https://alnasystems.com/#organization"},"image":"https://alnasystems.com/assets/img/shani-shimshian-founder.jpg","url":"https://alnasystems.com/about.html"},
 {"@type":"WebSite","@id":"https://alnasystems.com/#website","url":"https://alnasystems.com/","name":"ALNA","inLanguage":["he","en"],"publisher":{"@id":"https://alnasystems.com/#organization"}},
-{"@type":"Service","@id":"https://alnasystems.com/en/consultants.html#service","name":"ALNA for organizational consultants who support nonprofits","serviceType":"Organizational diagnosis platform for consultants","provider":{"@id":"https://alnasystems.com/#organization"},"areaServed":"IL","audience":{"@type":"Audience","audienceType":"Organizational consultants and professionals who support nonprofits and care, rehabilitation and welfare organizations"},"offers":[{"@type":"Offer","name":"Diagnosis per organization","price":"690","priceCurrency":"ILS"},{"@type":"Offer","name":"Follow-up per organization, per month","price":"199","priceCurrency":"ILS"}]},
-{"@type":"FAQPage","@id":"https://alnasystems.com/en/consultants.html#faq","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Do I need technical skills?","acceptedAnswer":{"@type":"Answer","text":"No. You work in a simple interface (in Hebrew for now): upload materials, send a questionnaire to the team, and get findings and recommendations to edit."}},{"@type":"Question","name":"Whose client is it?","acceptedAnswer":{"@type":"Answer","text":"Yours. You bring the organization, lead the work and bill it. ALNA only charges you the system fee."}},{"@type":"Question","name":"Does the AI write the recommendations for me?","acceptedAnswer":{"@type":"Answer","text":"No. Recommendations are chosen from a library of documented courses of action. The AI helps word explanations and options, and never invents facts about the organization. Nothing reaches the client before you approve it."}},{"@type":"Question","name":"How is this different from asking ChatGPT?","acceptedAnswer":{"@type":"Answer","text":"ChatGPT answers whatever you paste in, and can fill in details that do not exist. In ALNA the staff questionnaire is anonymous and built in advance, findings rest on the organization’s own data, and recommendations come from a library of documented courses of action, including what they do not solve. Nothing reaches your client until you approve it."}},{"@type":"Question","name":"How are staff answers protected?","acceptedAnswer":{"@type":"Answer","text":"The questionnaire is anonymous, and the report contains no quotes. That way people say what is really happening."}},{"@type":"Question","name":"What does the client see?","acceptedAnswer":{"@type":"Answer","text":"A report by link and an organization dashboard. The client has no full access to the system."}},{"@type":"Question","name":"What if I don’t know the welfare sector from the inside?","acceptedAnswer":{"@type":"Answer","text":"ALNA was built from inside the care and welfare sector, and the library is written in its language. It suits consultants who work with nonprofits and social organizations especially well."}}]}
+{"@type":"Service","@id":"https://alnasystems.com/en/consultants.html#service","name":"ALNA for organizational consultants who support nonprofits","serviceType":"Organizational diagnosis platform for consultants","provider":{"@id":"https://alnasystems.com/#organization"},"areaServed":"IL","audience":{"@type":"Audience","audienceType":"Organizational consultants and professionals who support nonprofits and care, rehabilitation and welfare organizations"},"description":"Consultants lead the diagnosis with their client. ALNA connects the materials, shows findings with sources and recommendations from a professional library, and keeps the agreed step, owner, measure and date in the report."},
+{"@type":"FAQPage","@id":"https://alnasystems.com/en/consultants.html#faq","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Can I get a feel for it before I have a suitable project?","acceptedAnswer":{"@type":"Answer","text":"Yes. In the demo you can review findings, choose recommendations and see what the client will receive, without entering any information."}},
+{"@type":"Question","name":"What are the terms for the two diagnoses without system fees?","acceptedAnswer":{"@type":"Answer","text":"The first two diagnoses are with two different clients, and are opened within 90 days of activating the first client. There is no automatic charge afterwards. You continue with payment only if you decide to."}},
+{"@type":"Question","name":"What does one diagnosis include?","acceptedAnswer":{"@type":"Answer","text":"One process in one unit, with a question agreed with the client. You can update the materials and edit the report until it is approved, within the agreed scope. If you want to add a unit or a process, we check in advance whether another diagnosis is needed."}},
+{"@type":"Question","name":"What happens after the report is presented?","acceptedAnswer":{"@type":"Answer","text":"You agree with the client what to try, who is responsible and when the change will be reviewed. The step, the measure and the review date are written in the report, so at the follow-up meeting everyone knows exactly what is being checked."}},
+{"@type":"Question","name":"We already use AI tools. What does ALNA add?","acceptedAnswer":{"@type":"Answer","text":"You can move from a finding to its source, review courses of action from a professional library and choose what goes into the report and how the result will be checked. You can try the choice in the demo."}},
+{"@type":"Question","name":"Who decides what the client sees?","acceptedAnswer":{"@type":"Answer","text":"You do. You choose which recommendations to show and approve the report before it is shared. In the demo you can switch to the client view and see how your choice affects the report."}},
+{"@type":"Question","name":"How is the client\u0027s and the team\u0027s information kept?","acceptedAnswer":{"@type":"Answer","text":"The demo needs no uploaded information. Before working with a real client, we clarify what information is needed, who can see it and how it is stored. Please do not send documents or identifying information about service recipients with your access request. More details in the privacy policy."}},
+{"@type":"Question","name":"Who manages the engagement with the client?","acceptedAnswer":{"@type":"Answer","text":"You lead the project, agree on the scope of work and charge the client the fee you set. System fees are paid to ALNA separately."}},
+{"@type":"Question","name":"Does the client need to buy a subscription?","acceptedAnswer":{"@type":"Answer","text":"No. In a diagnosis you run, you pay for the use of the system and set your fee with the client."}}]}
 ]}</script>
 </head>
 <body>
@@ -85,125 +159,178 @@
     <a class="logo" href="/en/"><img class="lg l" src="/assets/img/alna-wordmark.svg" alt="ALNA" width="550" height="184"><img class="lg d" src="/assets/img/alna-wordmark-white.svg" alt="" width="550" height="184"></a>
     <nav aria-label="Main navigation"><a href="/en/#how">How it works</a><a href="/en/how-alna-thinks.html">Our approach</a><a href="/en/knowledge-hub.html">Knowledge hub</a><a href="/sample-report-r04.html">Sample report</a><a href="/en/about.html">About</a><a href="/en/consultants.html" class="navc" aria-current="page">For consultants</a></nav>
     <button type="button" class="mbtn" aria-expanded="false" aria-label="Menu"><i></i><i></i><i></i></button>
-    <a class="btn btn-gold" href="#join">Join the trial list</a>
+    <a class="btn btn-gold" href="#join">Request access</a>
   </header>
 
 <main id="main" tabindex="-1">
 <section class="hero" aria-label="Opening">
-
   <div class="herogrid">
     <div>
-      <p class="eyebrow">For organizational consultants and professionals who support nonprofits</p>
-      <h1>You bring the experience. <span>ALNA connects the rest.</span></h1>
-      <p class="sub">ALNA is an organizational diagnosis system for consultants who support nonprofits and welfare organizations. Questionnaires, spreadsheets and interview notes become one picture, recommendations with sources and a report your client understands. No more late nights stitching materials together.</p>
-      <p class="key">You approve. Your client gets a link.</p>
+      <p class="eyebrow">For consultants who support nonprofits and care, rehabilitation and welfare organizations</p>
+      <h1>Less time connecting materials. <span>More time deciding with your client what to change.</span></h1>
+      <p class="sub">ALNA connects interview notes, questionnaires and work data. You see what each finding rests on, choose which recommendations to show your client and agree with them how to check whether the chosen step helped.</p>
       <div class="ctas">
-        <a class="btn btn-gold" href="#join">Join the trial list →</a>
-        <a class="btn btn-ghost" href="#steps">How it works</a>
+        <a class="btn btn-gold" href="/consultant-demo.html#p2" data-ev="demo_click">Choose a recommendation in the demo →</a>
+        <a class="btn btn-ghost" href="#price">What does it cost?</a>
       </div>
-      <p class="trust"><i aria-hidden="true">S</i>ALNA was built by a social worker and therapist, out of work in the field.</p>
+      <p class="helper">The demo is open without sign up and is currently in Hebrew. You can try it without uploading any client materials.</p>
     </div>
-    <div class="board" role="img" aria-label="Illustration of a consultant’s client board with three sample organizations">
-      <div class="bt"><b>My clients</b><span>Illustration · synthetic data</span></div>
-      <div class="org"><b>Sample nonprofit A</b><span class="tag">Mapping</span><div class="inbox"><em>Referrals spreadsheet</em><em>Intake procedure</em><em>Org chart</em></div></div>
-      <div class="org"><b>Sample nonprofit B</b><span class="tag t2">Questionnaires 14/20</span><div class="bar"><i id="pbar" style="--w:30%"></i></div><small>Answers are anonymous, with no quotes</small></div>
-      <div class="org ready"><b>Sample nonprofit C</b><span class="tag ok">Report ready for your approval</span><small>3 findings · 2 recommendations from the library · success measure and red line</small></div>
+    <a class="casecard" href="/consultant-demo.html#p2" data-ev="demo_click" aria-label="Choosing a recommendation in a sample nonprofit">
+      <span class="lbl">Sample nonprofit · illustrative data</span>
+      <h2>There is a set procedure. So why are people waiting without anyone getting back to them?</h2>
+      <div class="src">
+        <div><b>Referral files</b><span>Most files have no contact plan for the waiting period.</span></div>
+        <div><b>Staff questionnaire</b><span>Staff know the procedure, but it is not always clear who is responsible for calling.</span></div>
+      </div>
+      <p class="ask">What should you suggest to the team first: training on the procedure, or an owner and a backup for every referral?</p>
+      <span class="go" aria-hidden="true">Choose in the demo →</span>
+    </a>
+  </div>
+</section>
+
+<section class="band" id="gets">
+  <div class="wrap">
+    <h2>What will you have in hand at the management meeting?</h2>
+    <div class="gets3">
+      <div><h3>Findings you can trace back to their source</h3><p>When someone asks what a finding is based on, you can show what came from the data, what the team described and where information is still missing.</p></div>
+      <div><h3>A rationale for choosing between courses of action</h3><p>Next to each recommendation you see which findings it relates to, what research and practice show about it, and under what conditions it may fit. You choose what to edit and what to show your client.</p></div>
+      <div><h3>A starting point for the follow-up meeting</h3><p>By the end of the meeting you can agree what to try, who is responsible, what will count as improvement and when you will come back to check what actually happened.</p></div>
     </div>
   </div>
 </section>
 
-<section class="band" id="pain">
+<section class="band alt" id="tools">
   <div class="wrap">
-    <h2>Sound familiar?</h2>
-    <div class="quotes">
-      <q>I finished the interviews, and now I have to go through all the notes and connect everything.</q>
-      <q>I have data in spreadsheets, questionnaire answers and meeting notes. Now I need to understand what it all adds up to.</q>
-      <q>Every manager raises a different problem, and I am trying to work out where to start.</q>
-      <q>The client wants recommendations, but we still don’t agree on what exactly needs checking.</q>
-      <q>They ask me to recommend an AI tool, but it is not yet clear to me which process they want to improve.</q>
+    <h2>Automation, a new system or AI? First understand what is stuck.</h2>
+    <p class="lead" style="margin-top:14px">Today almost any solution is within reach: automatic reminders, a referral management system, a bot that answers callers, AI that summarizes meetings. The question is no longer what can be done, but what is worth investing in. With ALNA you check with your client what is really holding the process back, before choosing a tool.</p>
+    <p class="tools-k">The client asks for a reminder system. What does the review find?</p>
+    <div class="tools3">
+      <div><b>It is unclear who gets back to the person</b><p>The reminder will be sent, but to whom? First set an owner and a backup for every referral. Only then does the reminder have an address.</p></div>
+      <div><b>Staff enter the same information twice</b><p>Here a tool really can save time. Check which integration options exist in the systems already in use, before buying a new one.</p></div>
+      <div><b>There is an owner and a clear process, and a backlog still builds up</b><p>Reminders will not change the ratio between incoming referrals and staff time. Check the workload across the week.</p></div>
     </div>
-  </div>
-</section>
-
-<section class="band alt" id="gets">
-  <div class="wrap">
-    <h2>What you get out of it.</h2>
-    <div class="gets">
-      <div><h3>Fewer hours stitching materials together</h3><p>Data, questionnaires and notes come together into one picture. You start from findings, not from a pile of files.</p></div>
-      <div><h3>Recommendations you can stand behind</h3><p>Every recommendation comes with what was found at the client, what is known from research and practice, and what it does not solve. Recommendations are chosen from a library of documented courses of action.</p></div>
-      <div><h3>You stay in control</h3><p>Nothing reaches the client before you edit and approve it. The AI suggests explanations and options, and never invents facts about the organization.</p></div>
-      <div><h3>Income that does not end with the report</h3><p>After the diagnosis you can continue with monthly follow-up for the client: a success measure, red lines and a re-check. You decide what to charge.</p></div>
-    </div>
+    <p class="tools-end">The same request, three different pictures, and a different first step in each. That way your recommendation rests on what happens in the organization, not on what is easy to buy.</p>
   </div>
 </section>
 
 <section class="band loop" id="steps">
   <div class="wrap">
-    <h2>How it works for you.</h2>
+    <h2>How do you build a diagnosis in ALNA?</h2>
+    <p class="lead" style="color:var(--soft);margin-top:14px">You decide what to check, whom to ask and what the client will see. ALNA holds the materials, connects them and keeps everything in order.</p>
     <div class="steps">
-      <div class="step"><h3>Open a client</h3><p>Map the process that is stuck and upload existing documents and data.</p></div>
-      <div class="step"><h3>Ask the team</h3><p>A short questionnaire, anonymous and with no quotes.</p></div>
-      <div class="step"><h3>ALNA connects</h3><p>Findings and recommendations from the library, with sources and limits.</p></div>
-      <div class="step"><h3>You approve</h3><p>Edit, add your own judgment and choose what gets published.</p></div>
-      <div class="step"><h3>Your client receives</h3><p>A report by link and an organization dashboard. And you can continue with follow-up.</p></div>
+      <div class="step"><h3><span>1</span>Define the question</h3><p>Choose one process in one unit with your client, and phrase what you want to understand.</p></div>
+      <div class="step"><h3><span>2</span>Choose what to collect</h3><p>Upload the documents and data that already exist, and adapt the staff questionnaire to what matters to check.</p></div>
+      <div class="step"><h3><span>3</span>Review and decide</h3><p>See findings with sources and courses of action from the library, add your knowledge of the organization and choose what goes into the report.</p></div>
+      <div class="step"><h3><span>4</span>Wrap up with the client</h3><p>The client receives the report you approved. Together you choose a first step, an owner, a measure and a date to check.</p></div>
+    </div>
+    <p class="steplink"><a href="/sample-report-r04.html">See a sample report (in Hebrew) →</a></p>
+  </div>
+</section>
+
+<section class="band" id="continue">
+  <div class="wrap">
+    <h2>The diagnosis doesn't end with a report.</h2>
+    <p class="lead" style="margin-top:14px">A report that ends with recommendations stays in a drawer. In ALNA every decision breaks down into a first step you can check, and every step sets the next meeting with your client.</p>
+    <div class="cont">
+      <div class="cont-dec">
+        <p class="cont-l">Decision</p>
+        <p class="cont-h">Centralize meeting coordination with one coordinator</p>
+        <dl>
+          <div><dt>First step</dt><dd>In one team, every meeting that is set or changed goes through one coordinator.</dd></div>
+          <div><dt>Who is responsible</dt><dd>The service manager.</dd></div>
+          <div><dt>How we will know it helped</dt><dd>How many hours a week the social workers spend on coordination, and how many meetings were cancelled at the last minute.</dd></div>
+          <div><dt>When we check</dt><dd>In six weeks.</dd></div>
+        </dl>
+      </div>
+      <div class="cont-next">
+        <p class="cont-l">At the follow-up meeting</p>
+        <p class="cont-h">Return to the same measure and decide together</p>
+        <ul>
+          <li><b>It worked:</b> expand to another team.</li>
+          <li><b>It partly worked:</b> check what got in the way, and adjust the step.</li>
+          <li><b>It didn't work:</b> find out why. Was the step not carried out, or carried out with the difficulty still there? Each answer leads to a different step.</li>
+        </ul>
+        <p>Decisions, measures and dates are written into the report, so every meeting starts from a point of comparison rather than from scratch.</p>
+      </div>
+    </div>
+    <h3 class="gain-h">The client relationship doesn't end with the report. What does that give you?</h3>
+    <div class="gain4">
+      <div><b>A relationship that continues</b><p>The diagnosis turns into support over time, not a project that ends at delivery.</p></div>
+      <div><b>You see the impact</b><p>You know whether your recommendations worked, and can show it to your client.</p></div>
+      <div><b>Proof for the next project</b><p>Measured results are your best recommendation to the next client.</p></div>
+      <div><b>Judgment instead of admin</b><p>Steps, measures and dates are already organized. You step in when professional judgment is needed.</p></div>
     </div>
   </div>
 </section>
 
 <section class="band" id="price">
   <div class="wrap">
-    <h2>Come try it.</h2>
-    <p class="lead">The first trial group opens at the end of December. Places are limited.</p>
-    <div class="price">
-      <div class="trial">
-        <h3>The trial</h3>
-        <ol>
-          <li><b>Access to a sample organization:</b> See the whole process on synthetic data, with no real client.</li>
-          <li><b>Two diagnoses with no system fee,</b> for two of your clients.</li>
-          <li><b>Three months of follow-up with no system fee</b> for one of them.</li>
-        </ol>
-        <p class="note">You bill your clients for your professional work, as usual.</p>
+    <h2>What does it cost to work with ALNA?</h2>
+    <div class="free">
+      <p class="free-k">Your first two diagnoses are on us.</p>
+      <p>That is how much we believe in ALNA. Work with the system on two real clients, with no system fees and no commitment to continue. Decide after you have seen it work.</p>
+    </div>
+    <div class="offer2">
+      <div class="pilot">
+        <h3>A demo with a sample organization, always free</h3>
+        <p>Even before your first diagnosis you can review findings, choose recommendations and see what the client will receive. No sign up, and no client materials to upload.</p>
+        <p><a href="/consultant-demo.html#p2" data-ev="demo_click" style="color:var(--gold);font-weight:700">Open the demo (in Hebrew) →</a></p>
       </div>
-      <div class="after">
-        <h3>After the trial · launch prices</h3>
-        <div class="row"><span>Diagnosis per organization</span><b>690 ₪</b></div>
-        <div class="row"><span>Follow-up per organization, per month</span><b>199 ₪</b></div>
-        <p>These are system fees. You set the price for your client.</p>
+      <div class="paid">
+        <h3>From the third diagnosis</h3>
+        <p class="amt"><b>ILS 690</b><span>per focused diagnosis</span><small>before VAT</small></p>
+        <p class="incl-h">Every diagnosis includes:</p>
+        <ul class="incl">
+          <li>Collecting the client's documents and data</li>
+          <li>A staff questionnaire</li>
+          <li>Findings with sources</li>
+          <li>Recommendations from a professional library, your choice</li>
+          <li>A client report that you edit and approve</li>
+          <li>A first step with an owner, a success measure and a date to check</li>
+          <li>Basic technical support</li>
+        </ul>
+        <p>You pay only when you open a diagnosis, and only with your approval. No mandatory subscription and no annual commitment. Your fee to the client remains your choice.</p>
       </div>
     </div>
+    <div class="offercta"><a class="btn btn-gold" href="#join">Request access to the system →</a></div>
   </div>
 </section>
 
 <section class="band alt" id="faq">
   <div class="wrap">
-    <h2>Questions from consultants.</h2>
-    <div class="faq" id="faqs"><details id="q0"><summary>Do I need technical skills?</summary><p>No. You work in a simple interface (in Hebrew for now): upload materials, send a questionnaire to the team, and get findings and recommendations to edit.</p></details><details id="q1"><summary>Whose client is it?</summary><p>Yours. You bring the organization, lead the work and bill it. ALNA only charges you the system fee.</p></details><details id="q2"><summary>Does the AI write the recommendations for me?</summary><p>No. Recommendations are chosen from a library of documented courses of action. The AI helps word explanations and options, and never invents facts about the organization. Nothing reaches the client before you approve it.</p></details><details id="q9"><summary>How is this different from asking ChatGPT?</summary><p>ChatGPT answers whatever you paste in, and can fill in details that do not exist. In ALNA the staff questionnaire is anonymous and built in advance, findings rest on the organization’s own data, and recommendations come from a library of documented courses of action, including what they do not solve. Nothing reaches your client until you approve it.</p></details><details id="q3"><summary>How are staff answers protected?</summary><p>The questionnaire is anonymous, and the report contains no quotes. That way people say what is really happening.</p></details><details id="q4"><summary>What does the client see?</summary><p>A report by link and an organization dashboard. The client has no full access to the system.</p></details><details id="q5"><summary>What if I don’t know the welfare sector from the inside?</summary><p>ALNA was built from inside the care and welfare sector, and the library is written in its language. It suits consultants who work with nonprofits and social organizations especially well.</p></details></div>
+    <h2>Frequently asked questions</h2>
+    <div class="faq" id="faqs">
+      <details id="q0"><summary>Can I get a feel for it before I have a suitable project?</summary><p>Yes. In the demo you can review findings, choose recommendations and see what the client will receive, without entering any information.</p></details>
+      <details id="q8"><summary>What are the terms for the two diagnoses without system fees?</summary><p>The first two diagnoses are with two different clients, and are opened within 90 days of activating the first client. There is no automatic charge afterwards. You continue with payment only if you decide to.</p></details>
+      <details id="q1"><summary>What does one diagnosis include?</summary><p>One process in one unit, with a question agreed with the client. You can update the materials and edit the report until it is approved, within the agreed scope. If you want to add a unit or a process, we check in advance whether another diagnosis is needed.</p></details>
+      <details id="q6"><summary>What happens after the report is presented?</summary><p>You agree with the client what to try, who is responsible and when the change will be reviewed. The step, the measure and the review date are written in the report, so at the follow-up meeting everyone knows exactly what is being checked.</p></details>
+      <details id="q2"><summary>We already use AI tools. What does ALNA add?</summary><p>You can move from a finding to its source, review courses of action from a professional library and choose what goes into the report and how the result will be checked. You can try the choice in the demo.</p></details>
+      <details id="q3"><summary>Who decides what the client sees?</summary><p>You do. You choose which recommendations to show and approve the report before it is shared. In the demo you can switch to the client view and see how your choice affects the report.</p></details>
+      <details id="q4"><summary>How is the client's and the team's information kept?</summary><p>The demo needs no uploaded information. Before working with a real client, we clarify what information is needed, who can see it and how it is stored. Please do not send documents or identifying information about service recipients with your access request. More details in the <a href="/en/privacy-policy.html">privacy policy</a>.</p></details>
+      <details id="q5"><summary>Who manages the engagement with the client?</summary><p>You lead the project, agree on the scope of work and charge the client the fee you set. System fees are paid to ALNA separately.</p></details>
+      <details id="q7"><summary>Does the client need to buy a subscription?</summary><p>No. In a diagnosis you run, you pay for the use of the system and set your fee with the client.</p></details>
+    </div>
   </div>
 </section>
 
 <section class="band" id="join">
-  <div class="wrap join">
+  <div class="wrap join2">
     <div>
-      <h2>Join the trial list.</h2>
-      <p class="lead">Send us a short email with these details, and we will get back to you before the group opens.</p>
-      <ul><li>Your name and how to reach you</li><li>What kind of support you give organizations</li><li>How many organizations you work with today</li><li>Which process you would like to check first</li></ul>
+      <h2>Which process would you like to check with a client?</h2>
+      <p class="lead">Tell me what kind of organization it is and what you would like to find out. No need to include names or documents. I will get back to you by email with access details for the system.</p>
+      <p class="sig">Shani Shimshian, founder of ALNA</p>
     </div>
-    <div class="notfor">
-      <h3>This is for you if:</h3>
-      <ul class="checks">
-        <li>You support nonprofits or care, rehabilitation and welfare organizations.</li>
-        <li>You spend too many hours stitching materials together.</li>
-        <li>Your clients ask what the recommendations are based on.</li>
-        <li>You want to keep working with the client after the report.</li>
-      </ul>
-      <div class="sectcta"><a class="btn btn-gold" href="mailto:hello@alnasystems.com?subject=Joining%20the%20ALNA%20consultant%20trial&amp;body=Name%3A%0APhone%3A%0AWhat%20kind%20of%20support%20I%20give%20organizations%3A%0AHow%20many%20organizations%20I%20work%20with%20today%3A%0AWhich%20process%20I%20would%20like%20to%20check%20first%3A%0A" id="formlink">Email us to join →</a></div>
-      <p class="note">Or write directly to hello@alnasystems.com</p>
+    <div class="mailbox">
+      <a class="btn btn-gold" id="formlink" data-ev="mail_open" href="mailto:hello@alnasystems.com?subject=Access%20request%3A%20ALNA%20for%20consultants&amp;body=Name%3A%0AType%20of%20organization%3A%0AWhat%20I%20would%20like%20to%20check%3A%0A">Request access by email →</a>
+      <p style="margin-top:12px">The button opens a draft in your email app. Nothing is sent until you press send.</p>
+      <div class="copyrow"><span>Or write directly:</span><code id="addr">hello@alnasystems.com</code><button type="button" id="copyaddr">Copy</button><span id="copied" role="status" aria-live="polite"></span></div>
     </div>
   </div>
 </section>
 
-<a class="btn btn-gold float" id="float" href="#join">Join the trial list →</a>
+<a class="btn btn-gold float" id="float" href="#join">Request access →</a>
 </main>
+
 <footer class="site">
   <div class="fgrid">
     <div>
@@ -225,21 +352,14 @@
 
 <script>
 {
-const faq=[
- ['Do I need technical skills?','No. You work in a simple interface (in Hebrew for now): upload materials, send a questionnaire to the team, and get findings and recommendations to edit.'],
- ['Whose client is it?','Yours. You bring the organization, lead the work and bill it. ALNA only charges you the system fee.'],
- ['Does the AI write the recommendations for me?','No. Recommendations are chosen from a library of documented courses of action. The AI helps word explanations and options, and never invents facts about the organization. Nothing reaches the client before you approve it.'],
- ['How is this different from asking ChatGPT?','ChatGPT answers whatever you paste in, and can fill in details that do not exist. In ALNA the staff questionnaire is anonymous and built in advance, findings rest on the organization’s own data, and recommendations come from a library of documented courses of action, including what they do not solve. Nothing reaches your client until you approve it.'],
- ['How are staff answers protected?','The questionnaire is anonymous, and the report contains no quotes. That way people say what is really happening.'],
- ['What does the client see?','A report by link and an organization dashboard. The client has no full access to the system.'],
- ['What if I don’t know the welfare sector from the inside?','ALNA was built from inside the care and welfare sector, and the library is written in its language. It suits consultants who work with nonprofits and social organizations especially well.']
-];
-const pb=document.getElementById('pbar');
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setTimeout(()=>pb.style.setProperty('--w','70%'),700);else pb.style.setProperty('--w','70%');
-const fl=document.getElementById('float'),hero=document.querySelector('.hero'),join=document.getElementById('join');
+const fl=document.getElementById('float'),hero=document.querySelector('.hero'),join=document.getElementById('join'),pc=document.getElementById('price');
 const vis=new Map();
-const fo=new IntersectionObserver(es=>{es.forEach(en=>vis.set(en.target,en.isIntersecting));fl.classList.toggle('show',!vis.get(hero)&&!vis.get(join))},{threshold:0});
-fo.observe(hero);fo.observe(join);
+const fo=new IntersectionObserver(es=>{es.forEach(en=>vis.set(en.target,en.isIntersecting));fl.classList.toggle('show',!vis.get(hero)&&!vis.get(join)&&!vis.get(pc))},{threshold:0});
+fo.observe(hero);fo.observe(join);fo.observe(pc);
+const cb=document.getElementById('copyaddr'),cs=document.getElementById('copied');
+cb.addEventListener('click',()=>{const t=document.getElementById('addr').textContent;
+ const done=()=>{cs.textContent='Address copied';setTimeout(()=>cs.textContent='',2500)};
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(done,()=>{cs.textContent='You can select and copy the address'});else cs.textContent='You can select and copy the address';});
 }
 </script>
 <script>
@@ -249,13 +369,13 @@ hd.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{hd.class
 addEventListener('keydown',e=>{if(e.key==='Escape'&&hd.classList.contains('open')){hd.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.focus()}});
 const sc=()=>hd.classList.toggle('scrolled',scrollY>10);addEventListener('scroll',sc,{passive:true});sc();}
 </script><!-- ============ COOKIE CONSENT ============ -->
-<div id="cookie-consent-banner" role="region" aria-label="Cookie notice" style="display:none;position:fixed;bottom:0;right:0;left:0;z-index:90;background:#214669;color:#FAF8F2;padding:18px 24px;box-shadow:0 -10px 30px rgba(0,0,0,.25);flex-direction:column;gap:14px;align-items:center;text-align:center">
+<div id="cookie-consent-banner" role="region" aria-label="Cookie notice" style="display:none;position:fixed;bottom:0;right:0;left:0;z-index:90;background:#182D57;color:#FCF6EA;padding:18px 24px;box-shadow:0 -10px 30px rgba(0,0,0,.25);flex-direction:column;gap:14px;align-items:center;text-align:center">
   <div style="max-width:760px;font-size:14.5px;line-height:1.6;color:#dfe4e9">
-    This site uses analytics cookies to understand how it is used and to improve it. You can accept or decline them. More details in the <a href="/en/privacy-policy.html" style="color:#D4A017;text-decoration:underline">privacy policy</a>.
+    This site uses analytics cookies to understand how it is used and to improve it. You can accept or decline them. More details in the <a href="/en/privacy-policy.html" style="color:#D4A653;text-decoration:underline">privacy policy</a>.
   </div>
   <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center">
-    <button id="cookie-accept" type="button" style="background:#D4A017;color:#214669;font-weight:700;font-size:14.5px;padding:10px 26px;border-radius:7px;border:none;cursor:pointer">Accept</button>
-    <button id="cookie-decline" type="button" style="background:transparent;color:#FAF8F2;font-weight:600;font-size:14.5px;padding:10px 26px;border-radius:7px;border:1px solid rgba(245,241,234,.35);cursor:pointer">Decline</button>
+    <button id="cookie-accept" type="button" style="background:#E6B858;color:#182D57;font-weight:700;font-size:14.5px;padding:10px 26px;border-radius:7px;border:none;cursor:pointer">Accept</button>
+    <button id="cookie-decline" type="button" style="background:transparent;color:#FCF6EA;font-weight:600;font-size:14.5px;padding:10px 26px;border-radius:7px;border:1px solid rgba(245,241,234,.35);cursor:pointer">Decline</button>
   </div>
 </div>
 

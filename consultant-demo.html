@@ -3,101 +3,118 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>הדמיה ליועצות: מאשרים, רואים מה הלקוח מקבל ומעדכנים | ALNA</title>
-<meta name="description" content="הדמיה לחיצה של העבודה ב-ALNA ליועצות ויועצים ארגוניים: מאשרים ממצאים והמלצות, רואים בדיוק מה הלקוח מקבל, וחוזרים לעדכן בעצמכם. נתונים סינתטיים.">
+<title>ALNA | התנסות בבחירת המלצות לעמותה לדוגמה</title>
+<meta name="description" content="בחנו ממצאים מתיקי פניות ומשאלון צוות ובחרו מה להציג בדוח ללקוח. כל הנתונים בדויים.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://alnasystems.com/consultant-demo.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
 <meta property="og:site_name" content="ALNA Systems">
-<meta property="og:title" content="הדמיה ליועצות: מאשרים, רואים מה הלקוח מקבל ומעדכנים | ALNA">
-<meta property="og:description" content="הדמיה לחיצה של העבודה ב-ALNA ליועצות ויועצים ארגוניים. נתונים סינתטיים.">
+<meta property="og:title" content="ALNA | התנסות בבחירת המלצות לעמותה לדוגמה">
+<meta property="og:description" content="בחנו ממצאים מתיקי פניות ומשאלון צוות ובחרו מה להציג בדוח ללקוח. כל הנתונים בדויים.">
 <meta property="og:url" content="https://alnasystems.com/consultant-demo.html">
 <meta property="og:image" content="https://alnasystems.com/assets/img/og-image.jpg">
-<meta name="theme-color" content="#214669">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ALNA | התנסות בבחירת המלצות לעמותה לדוגמה">
+<meta name="twitter:description" content="בחנו ממצאים מתיקי פניות ומשאלון צוות ובחרו מה להציג בדוח ללקוח. כל הנתונים בדויים.">
+<meta name="theme-color" content="#182D57">
 <link rel="icon" href="/assets/img/favicon.ico" sizes="any">
 <link rel="icon" href="/assets/img/favicon-32.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="assets/fonts/heebo-hebrew-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/home-r2.css">
+<link rel="stylesheet" href="css/palette-r2.css">
 <style>
-/* Consultant demo: four clickable steps, synthetic data, same scenario as the sample report */
+/* Consultant demo R05 22.12 · gender inclusive copy ·: one professional choice. Four tabs, synthetic data, nothing is sent or saved.
+   Direct entry with #p2 opens the choice. The client view follows the decision. */
 .dm-hero,.dm{padding-inline:max(5vw,16px)}
-.dm-hero{padding-top:120px;padding-bottom:26px}
-.dm-hero h1{font-size:clamp(30px,4.4vw,48px);line-height:1.15;margin:0 0 14px}
-.dm-hero h1 span{color:var(--goldtext)}
-.dm-hero p{max-width:720px;color:var(--muted);font-size:18px;line-height:1.7;margin:0}
-.dm-pill{display:inline-block;background:var(--white);border:1px solid var(--line2);color:var(--goldtext);border-radius:999px;padding:5px 14px;font-size:14px;font-weight:600;margin-bottom:16px}
-.dm{padding-top:10px;padding-bottom:70px}
+.dm-hero{padding-top:56px;padding-bottom:22px;background:linear-gradient(180deg,#fff 0%,var(--cream) 100%)}
+.dm-hero h1{font-size:clamp(30px,4.2vw,46px);line-height:1.15;margin:0 0 14px;color:var(--blue)}
+.dm-hero p{max-width:760px;font-size:18px;line-height:1.7;margin:0}
+.dm-pill{display:inline-block;background:#fff;border:1px solid var(--line2);color:var(--goldtext);border-radius:999px;padding:5px 14px;font-size:14px;font-weight:700;margin-bottom:16px}
+.dm{padding-top:18px;padding-bottom:70px}
 .dm-steps{scroll-margin-top:96px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;list-style:none;margin:0 0 18px;padding:0}
-.dm-steps button{width:100%;text-align:start;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font:inherit;color:var(--ink);cursor:pointer;display:flex;gap:10px;align-items:center}
-.dm-steps button b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--cream);border:1px solid var(--line2);font-size:14px;flex:none}
-.dm-steps button span{font-size:15px;font-weight:600;line-height:1.3}
+.dm-steps button{width:100%;text-align:start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;font:inherit;color:var(--blue);cursor:pointer;display:flex;gap:10px;align-items:center}
+.dm-steps button b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--row);border:1px solid var(--line2);font-size:14px;flex:none}
+.dm-steps button span{font-size:15px;font-weight:700;line-height:1.3}
 .dm-steps button[aria-selected="true"]{border-color:var(--blue);box-shadow:0 0 0 2px var(--blue) inset}
-.dm-steps button[aria-selected="true"] b{background:var(--blue);color:var(--white);border-color:var(--blue)}
-.dm-steps button.done b{background:var(--gold);border-color:var(--gold);color:var(--blue)}
-.dm-steps button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.dm-panel{background:var(--white);border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:0 24px 50px rgb(33 70 105 / .10)}
+.dm-steps button[aria-selected="true"] b{background:var(--blue);color:#fff;border-color:var(--blue)}
+.dm-steps button.done b{background:var(--gold);border-color:var(--gold);color:var(--goldink)}
+.dm-steps button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.dm-panel{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:0 24px 50px rgb(24 45 87 / .08)}
 .dm-panel[hidden]{display:none}
-.dm-panel h2{font-size:26px;margin:0 0 6px}
-.dm-panel .lead{color:var(--muted);margin:0 0 20px;font-size:16.5px;line-height:1.65}
-.dm-tag{display:inline-block;font-size:13px;font-weight:600;border-radius:999px;padding:3px 10px;background:var(--cream);border:1px solid var(--line2);color:var(--ink)}
-.dm-tag.ok{background:var(--gold);border-color:var(--gold);color:var(--blue)}
-.dm-tag.lock{background:var(--white);color:var(--muted)}
+.dm-panel h2{font-size:26px;margin:0 0 6px;color:var(--blue)}
+.dm-panel .lead{margin:0 0 20px;font-size:16.5px;line-height:1.65;color:var(--body)}
+.dm-dilemma{background:var(--row);border-inline-start:4px solid var(--accent);border-radius:10px;padding:14px 16px;margin:0 0 18px;font-size:16.5px;line-height:1.6;color:var(--blue);font-weight:700}
+.dm-tag{display:inline-block;font-size:13px;font-weight:700;border-radius:999px;padding:3px 10px;background:var(--row);border:1px solid var(--line2);color:var(--blue)}
+.dm-tag.ok{background:var(--gold);border-color:var(--gold);color:var(--goldink)}
 .dm-org{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 14px;align-items:center;border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}
-.dm-org b{font-size:17px}
+.dm-org b{font-size:17px;color:var(--blue)}
 .dm-org small{grid-column:1/-1;color:var(--muted);font-size:14px}
-.dm-org.ready{border-color:var(--gold);background:#fffaf0}
-.dm-bar{grid-column:1/-1;height:8px;background:var(--cream);border-radius:9px;overflow:hidden}
-.dm-bar i{display:block;height:100%;width:70%;background:var(--blue)}
-.dm-sec{margin:22px 0 10px;font-size:18px}
-.dm-card{border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:12px;background:var(--white)}
-.dm-card.approved{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
-.dm-card.hiddenrec{opacity:.6;background:var(--cream)}
-.dm-card h3{font-size:17px;margin:0 0 8px;line-height:1.4}
+.dm-org.ready{border-color:var(--accent);background:#fffaf0}
+.dm-bar{grid-column:1/-1;height:8px;background:var(--row);border-radius:9px;overflow:hidden}
+.dm-bar i{display:block;height:100%;width:70%;background:var(--indigo)}
+.dm-sec{margin:22px 0 10px;font-size:18px;color:var(--blue)}
+.dm-card{border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:12px;background:#fff}
+.dm-card h3{font-size:17px;margin:0 0 8px;line-height:1.4;color:var(--blue)}
 .dm-card p{margin:0 0 8px;line-height:1.65;font-size:15.5px}
 .dm-src{font-size:13.5px;color:var(--muted)}
-.dm-three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0}
-.dm-three div{background:var(--cream);border-radius:12px;padding:10px 12px;font-size:14.5px;line-height:1.55}
-.dm-three b{display:block;font-size:13px;color:var(--goldtext);margin-bottom:3px}
-.dm-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.dm-btn{font:inherit;font-size:14.5px;font-weight:600;border-radius:10px;padding:8px 14px;cursor:pointer;border:1px solid var(--blue);background:var(--white);color:var(--blue)}
-.dm-btn.pri{background:var(--blue);color:var(--white)}
-.dm-btn.gold{background:var(--gold);border-color:var(--gold);color:var(--blue)}
+.dm-recs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.dm-rec{border:1px solid var(--line);border-radius:18px;padding:18px;background:#fff;display:flex;flex-direction:column}
+.dm-rec[data-state="add"]{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
+.dm-rec[data-state="out"]{background:var(--row)}
+.dm-rec[data-state="ask"]{border-style:dashed;border-color:var(--indigo)}
+.dm-rec h3{font-size:18px;margin:0 0 10px;color:var(--blue);line-height:1.35}
+.dm-rec dl{margin:0;display:grid;gap:8px}
+.dm-rec dt{font-size:13px;font-weight:700;color:var(--goldtext)}
+.dm-rec dd{margin:0;font-size:15px;line-height:1.55}
+.dm-choice{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:14px}
+.dm-btn{font:inherit;font-size:14.5px;font-weight:700;border-radius:10px;padding:8px 14px;cursor:pointer;border:1px solid var(--blue);background:#fff;color:var(--blue);min-height:40px}
+.dm-btn.pri{background:var(--blue);color:#fff}
+.dm-btn.gold{background:var(--gold);border-color:var(--gold);color:var(--goldink)}
+.dm-btn[aria-pressed="true"]{background:var(--blue);color:#fff}
 .dm-btn[disabled]{opacity:.45;cursor:not-allowed}
-.dm-btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.dm-measure{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.dm-measure div{border:1px dashed var(--line2);border-radius:12px;padding:10px 12px;font-size:15px;line-height:1.55}
-.dm-measure b{display:block;font-size:13px;color:var(--muted)}
+.dm-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.dm-fb{margin-top:18px;border:1px solid var(--line2);background:var(--row);border-radius:16px;padding:16px 18px}
+.dm-fb[hidden]{display:none}
+.dm-fb>div+div,.dm-next div>div+div{margin-top:12px}
+.dm-fb h3{font-size:16px;margin:0 0 6px;color:var(--blue)}
+.dm-fb p{margin:0 0 10px;font-size:15.5px;line-height:1.6}
+.dm-fb p:last-child{margin-bottom:0}
 .dm-foot{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
 .dm-foot small{color:var(--muted);font-size:14px}
-.dm-client{background:var(--cream);border-radius:18px;padding:18px}
-.dm-doc{background:var(--white);border-radius:14px;padding:22px;max-width:760px;margin:0 auto;box-shadow:0 10px 30px rgb(33 70 105 / .10)}
-.dm-doc .hd{display:flex;justify-content:space-between;gap:10px;align-items:center;border-bottom:2px solid var(--gold);padding-bottom:10px;margin-bottom:14px}
-.dm-doc .hd b{font-size:18px}
-.dm-doc h3{font-size:16.5px;margin:16px 0 6px}
+.dm-client{background:var(--row);border-radius:18px;padding:18px}
+.dm-doc{background:#fff;border-radius:14px;padding:22px;max-width:760px;margin:0 auto;box-shadow:0 10px 30px rgb(24 45 87 / .08)}
+.dm-doc .hd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center;border-bottom:2px solid var(--accent);padding-bottom:10px;margin-bottom:14px}
+.dm-doc .hd b{font-size:18px;color:var(--blue)}
+.dm-doc h3{font-size:16.5px;margin:16px 0 6px;color:var(--blue)}
 .dm-doc p,.dm-doc li{font-size:15px;line-height:1.65}
 .dm-doc ul{margin:0;padding-inline-start:20px}
-.dm-note{background:#fffaf0;border-inline-start:4px solid var(--gold);border-radius:8px;padding:10px 12px;margin:12px 0;font-size:15px;line-height:1.6}
+.dm-note{background:#fffaf0;border-inline-start:4px solid var(--accent);border-radius:8px;padding:10px 12px;margin:12px 0;font-size:15px;line-height:1.6}
 .dm-stamp{font-size:13px;font-weight:700;color:var(--goldtext)}
+.dm-empty{text-align:center;padding:30px 10px}
+.dm-empty p{margin:0 0 14px;font-size:16px}
+.dm-next{margin-top:18px;border:1px dashed var(--line2);border-radius:16px;padding:16px 18px;max-width:760px;margin-inline:auto}
+.dm-next .dm-tag{margin-bottom:8px}
+.dm-next h3{font-size:16.5px;margin:10px 0 4px;color:var(--blue)}
+.dm-next p{margin:0;font-size:15px;line-height:1.6}
+.dm-fixed{font-size:14px;color:var(--muted)}
 .dm-two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.dm-two h3{font-size:17px;margin:0 0 10px}
+.dm-two h3{font-size:17px;margin:0 0 10px;color:var(--blue)}
 .dm-two ul{margin:0;padding:0;list-style:none}
 .dm-two li{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;font-size:15px;line-height:1.55}
-.dm-two li b{display:block}
+.dm-two li b{display:block;color:var(--blue)}
 .dm-edit{border:1px solid var(--line2);border-radius:16px;padding:16px;margin-top:16px}
-.dm-edit [contenteditable="true"]{outline:2px dashed var(--gold);outline-offset:4px;border-radius:4px;background:#fffdf6}
+.dm-edit [contenteditable="true"]{outline:2px dashed var(--accent);outline-offset:4px;border-radius:4px;background:#fffdf6}
 .dm-num{font-weight:700;border-bottom:1px dotted var(--muted);cursor:help}
-.dm-msg{min-height:24px;font-size:14.5px;color:var(--goldtext);font-weight:600;margin-top:8px}
-.dm-cta{text-align:center;padding:30px 0 0}
-.dm-cta h2{font-size:26px;margin:0 0 10px}
-.dm-cta p{color:var(--muted);margin:0 0 16px}
-.dm-cta .ctas{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.dm-msg{min-height:24px;font-size:14.5px;color:var(--goldtext);font-weight:700;margin-top:8px}
+.dm-join{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:center;text-align:center;background:var(--cream);border-radius:16px;padding:18px}
+.dm-join p{margin:0;font-weight:700;color:var(--blue)}
 @media screen and (max-width:760px){
-  .dm-hero{padding-top:96px}
+  .dm-hero{padding-top:36px}
   .dm-steps{grid-template-columns:1fr 1fr}
-  .dm-three,.dm-measure,.dm-two{grid-template-columns:1fr}
+  .dm-recs,.dm-two{grid-template-columns:1fr}
   .dm-panel{padding:18px}
   .dm-doc{padding:16px}
 }
@@ -107,17 +124,17 @@
 <a class="skip-link" href="#main">דלג לתוכן הראשי</a>
 <header class="top">
     <a class="logo" href="/"><img class="lg l" src="assets/img/alna-wordmark.svg" alt="ALNA" width="550" height="184"><img class="lg d" src="assets/img/alna-wordmark-white.svg" alt="" width="550" height="184"></a>
-    <nav aria-label="ניווט ראשי"><a href="/#how">איך זה עובד</a><a href="/how-alna-thinks.html">הגישה שלנו</a><a href="/knowledge-hub.html">מרכז ידע</a><a href="/sample-report-r04.html">דוח לדוגמה</a><a href="/about.html">אודות</a><a href="/consultants.html" class="navc" aria-current="page">ליועצות</a></nav>
+    <nav aria-label="ניווט ראשי"><a href="/#how">איך זה עובד</a><a href="/how-alna-thinks.html">הגישה שלנו</a><a href="/knowledge-hub.html">מרכז ידע</a><a href="/sample-report-r04.html">דוח לדוגמה</a><a href="/about.html">אודות</a><a href="/consultants.html" class="navc" aria-current="page">ליועצות ויועצים</a></nav>
     <button type="button" class="mbtn" aria-expanded="false" aria-label="תפריט"><i></i><i></i><i></i></button>
-    <a class="btn btn-gold" href="/consultants.html#join">לרשימת ההתנסות</a>
+    <a class="btn btn-gold" href="/consultants.html#price">כמה זה עולה?</a>
   </header>
 
 <main id="main">
 <section class="dm-hero">
   <div class="wrap">
-    <span class="dm-pill">הדמיה לחיצה · נתונים סינתטיים</span>
-    <h1>ככה זה נראה אצלך. <span>מאשרת, רואה מה הלקוח מקבל, ומעדכנת.</span></h1>
-    <p>ארבעה צעדים בתרחיש לדוגמה של קשר עם אנשים שממתינים לשירות. לחצי על הכפתורים כמו שהיית עושה במערכת. שום דבר כאן לא נשמר.</p>
+    <span class="dm-pill">עמותה לדוגמה · נתונים בדויים</span>
+    <h1>מה כדאי להמליץ לעמותה לעשות קודם?</h1>
+    <p>העמותה רוצה לשמור על קשר עם אנשים שממתינים לשירות. בוחנים את הממצאים, בוחרים מה להמליץ ורואים מה יופיע בדוח ללקוח. הנתונים בדויים. שום דבר לא נשלח או נשמר.</p>
   </div>
 </section>
 
@@ -125,119 +142,131 @@
   <div class="wrap">
     <ol class="dm-steps" role="tablist" aria-label="שלבי ההדמיה">
       <li><button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="true"><b>1</b><span>הלקוחות שלי</span></button></li>
-      <li><button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><b>2</b><span>מאשרת את הדוח</span></button></li>
-      <li><button type="button" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1"><b>3</b><span>מה הלקוח רואה</span></button></li>
-      <li><button type="button" role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1"><b>4</b><span>מה אפשר לעדכן</span></button></li>
+      <li><button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><b>2</b><span>בחירת המלצות</span></button></li>
+      <li><button type="button" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1"><b>3</b><span>תצוגת הלקוח</span></button></li>
+      <li><button type="button" role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1"><b>4</b><span>עריכת ההערה</span></button></li>
     </ol>
 
     <!-- STEP 1 -->
     <div class="dm-panel" role="tabpanel" id="p1" aria-labelledby="t1" tabindex="0">
       <h2>הלקוחות שלי</h2>
-      <p class="lead">כל ארגון שאת מלווה נמצא כאן, עם המצב שלו. כשהחומרים התחברו, הדוח מחכה לאישור שלך.</p>
+      <p class="lead">כל ארגון שאתם מלווים נמצא כאן, עם השלב שבו הוא נמצא.</p>
       <div class="dm-org"><b>עמותת דוגמה א</b><span class="dm-tag">מיפוי התהליך</span><small>הועלו: אקסל פניות, נוהל קליטה, תרשים מבנה</small></div>
       <div class="dm-org"><b>עמותת דוגמה ב</b><span class="dm-tag">שאלון לצוות 14 מתוך 20</span><div class="dm-bar"><i></i></div><small>התשובות אנונימיות ובלי ציטוטים</small></div>
-      <div class="dm-org ready"><b>עמותת דוגמה ג · קשר בזמן ההמתנה לשירות</b><span class="dm-tag ok">דוח מוכן לאישור שלך</span><small>3 ממצאים · 2 המלצות מתוך הספרייה · מדד הצלחה וקו אדום</small></div>
-      <div class="dm-foot"><small>נתונים סינתטיים, להמחשה בלבד.</small><button type="button" class="dm-btn pri" data-go="2">פתחי את הדוח של עמותה ג ←</button></div>
+      <div class="dm-org ready"><b>עמותת דוגמה ג · קשר בזמן ההמתנה לשירות</b><span class="dm-tag ok">ממצאים מוכנים לבחירה</span><small>3 ממצאים משלושה מקורות · 2 דרכי פעולה לבחינה</small></div>
+      <div class="dm-foot"><small>נתונים בדויים, להמחשה בלבד.</small><button type="button" class="dm-btn pri" data-go="2">לממצאים של עמותה ג ←</button></div>
     </div>
 
     <!-- STEP 2 -->
     <div class="dm-panel" role="tabpanel" id="p2" aria-labelledby="t2" tabindex="0" hidden>
-      <h2>מאשרת את הדוח</h2>
-      <p class="lead">הממצאים נשענים על הנתונים של הארגון, וליד כל אחד רשום המקור. ההמלצות נבחרו מספריית דרכי הפעולה. את מחליטה מה נכנס, ושום דבר לא מגיע ללקוח לפני שאת מאשרת.</p>
+      <h2>מה עולה משלושת המקורות?</h2>
+      <p class="dm-dilemma">יש נוהל קבוע, ובכל זאת אנשים ממתינים בלי שאיש חוזר אליהם. מה כדאי להציע קודם?</p>
 
-      <h3 class="dm-sec">מה עלה מהנתונים</h3>
-      <div class="dm-card"><h3>ב-8 מתוך 10 תיקים אין תוכנית קשר מוסכמת לתקופת ההמתנה.</h3><p class="dm-src">מקור: אקסל פניות, 10 תיקים פתוחים · <span class="dm-tag lock">נשען על נתונים</span></p></div>
-      <div class="dm-card"><h3>אנשי הצוות מתארים חוסר בהירות לגבי מי אחראי ליצור קשר בזמן ההמתנה.</h3><p class="dm-src">מקור: שאלון צוות אנונימי, ללא ציטוטים · <span class="dm-tag lock">נשען על נתונים</span></p></div>
-      <div class="dm-card"><h3>קיים מסלול מענה אנושי, אבל הוא לא מופעל באופן עקבי.</h3><p class="dm-src">מקור: נוהל קליטה ותיעוד פניות · <span class="dm-tag lock">נשען על נתונים</span></p></div>
+      <h3 class="dm-sec">הממצאים</h3>
+      <div class="dm-card"><h3>ב-8 מתוך 10 תיקים אין תוכנית קשר מוסכמת לתקופת ההמתנה.</h3><p class="dm-src">מקור: אקסל פניות, 10 תיקים פתוחים · <span class="dm-tag">נתוני עבודה</span></p></div>
+      <div class="dm-card"><h3>בשאלון עלתה אי בהירות לגבי האחריות לקשר.</h3><p class="dm-src">מקור: שאלון צוות אנונימי, ללא ציטוטים · <span class="dm-tag">שאלון צוות</span></p></div>
+      <div class="dm-card"><h3>הנוהל כולל מסלול מענה אנושי. בתיעוד הפניות לא תמיד רשום אם הוא הופעל.</h3><p class="dm-src">מקור: נוהל קליטה ותיעוד פניות · <span class="dm-tag">מסמכים</span></p></div>
 
-      <h3 class="dm-sec">המלצות מתוך הספרייה</h3>
-      <div class="dm-card" data-rec="a">
-        <h3>הסדרת קשר בזמן ההמתנה: אחריות וגיבוי ברורים לכל תיק</h3>
-        <div class="dm-three">
-          <div><b>מה ראינו אצלכם</b>רוב התיקים בלי תוכנית קשר, ואחריות לא ברורה.</div>
-          <div><b>מה ידוע מהמחקר ומהשטח</b>קשר מתואם בזמן ההמתנה מפחית נשירה ופניות חוזרות.</div>
-          <div><b>מה היא לא פותרת</b>היא לא מקצרת את רשימת ההמתנה עצמה.</div>
+      <h3 class="dm-sec">שתי דרכי פעולה לבחינה</h3>
+      <div class="dm-recs">
+        <div class="dm-rec" data-rec="a" data-state="">
+          <h3>לקבוע אחראי וגיבוי לכל פנייה</h3>
+          <dl>
+            <dt>לאילו ממצאים זה קשור</dt><dd>רוב התיקים בלי תוכנית קשר, ואי בהירות לגבי האחריות.</dd>
+            <dt>מה ידוע מהמחקר ומהשטח</dt><dd>קשר מתואם בזמן ההמתנה מפחית פניות חוזרות ונשירה.</dd>
+            <dt>מה זה לא פותר</dt><dd>זה לא מקצר את ההמתנה לשירות עצמו.</dd>
+          </dl>
+          <div class="dm-choice" role="group" aria-label="החלטה על אחראי וגיבוי">
+            <button type="button" class="dm-btn" data-k="a" data-v="add" aria-pressed="false">להוסיף לדוח</button>
+            <button type="button" class="dm-btn" data-k="a" data-v="out" aria-pressed="false">להשאיר בחוץ</button>
+            <button type="button" class="dm-btn" data-k="a" data-v="ask" aria-pressed="false">נדרש בירור</button>
+          </div>
         </div>
-        <div class="dm-acts"><button type="button" class="dm-btn" data-approve="a">אישור ההמלצה</button></div>
-      </div>
-      <div class="dm-card" data-rec="b">
-        <h3>הדרכה נוספת לצוות על נוהל הקליטה</h3>
-        <div class="dm-three">
-          <div><b>מה ראינו אצלכם</b>הנוהל קיים והצוות מכיר אותו.</div>
-          <div><b>מה ידוע מהמחקר ומהשטח</b>כשהפער הוא באחריות, הדרכה לבדה לא משנה התנהגות.</div>
-          <div><b>מה היא לא פותרת</b>את השאלה מי אחראי לקשר.</div>
+        <div class="dm-rec" data-rec="b" data-state="">
+          <h3>לקיים הדרכת רענון על נוהל הקליטה</h3>
+          <dl>
+            <dt>לאילו ממצאים זה קשור</dt><dd>מסלול המענה שבנוהל לא תמיד מתועד כמופעל.</dd>
+            <dt>מה ידוע מהמחקר ומהשטח</dt><dd>הדרכה עוזרת כשיש פער בידע או בהבנה של הנוהל.</dd>
+            <dt>מה זה לא פותר</dt><dd>אם הקושי הוא בחלוקת האחריות או בזמן, הדרכה לבדה לא תשנה אותו.</dd>
+          </dl>
+          <div class="dm-choice" role="group" aria-label="החלטה על הדרכת רענון">
+            <button type="button" class="dm-btn" data-k="b" data-v="add" aria-pressed="false">להוסיף לדוח</button>
+            <button type="button" class="dm-btn" data-k="b" data-v="out" aria-pressed="false">להשאיר בחוץ</button>
+            <button type="button" class="dm-btn" data-k="b" data-v="ask" aria-pressed="false">נדרש בירור</button>
+          </div>
         </div>
-        <div class="dm-acts"><button type="button" class="dm-btn" data-approve="b">אישור ההמלצה</button><button type="button" class="dm-btn" data-hide="b">לא להעביר ללקוח</button></div>
       </div>
 
-      <h3 class="dm-sec">איך נדע שזה עובד</h3>
-      <div class="dm-measure">
-        <div><b>מדד הצלחה</b>בתוך חודש, לכל תיק פתוח יש תוכנית קשר מוסכמת ואחראי.</div>
-        <div><b>קו אדום</b>אדם שממתין יותר משבועיים בלי שום קשר.</div>
-      </div>
+      <div class="dm-fb" id="fb" role="status" aria-live="polite" hidden></div>
 
-      <div class="dm-foot"><small id="appr-state">החליטי על כל אחת מההמלצות כדי לאשר.</small><button type="button" class="dm-btn gold" id="send" disabled>אישור ושליחה ללקוח ←</button></div>
+      <div class="dm-foot"><small id="appr-state">בוחרים מה לעשות עם כל אחת מדרכי הפעולה.</small><button type="button" class="dm-btn gold" id="send" data-ev="client_view" disabled>מה יוצג ללקוח? ←</button></div>
     </div>
 
     <!-- STEP 3 -->
     <div class="dm-panel" role="tabpanel" id="p3" aria-labelledby="t3" tabindex="0" hidden>
-      <h2>מה הלקוח רואה</h2>
-      <p class="lead">הלקוח מקבל קישור לדוח נקי וברור, רק עם מה שאישרת. בלי ההערות הפנימיות שלך, ובלי תשובות של עובדים.</p>
-      <div class="dm-client">
-        <div class="dm-doc" aria-label="תצוגת הדוח כפי שהלקוח רואה אותו">
-          <div class="hd"><b>עמותת דוגמה ג · קשר בזמן ההמתנה לשירות</b><span class="dm-stamp">אושר על ידי היועצת המלווה</span></div>
-          <div class="dm-note" id="c-note"><b>מהיועצת:</b> <span id="c-note-text">הפער המרכזי הוא באחריות, לא בידע. מציעה להתחיל מצוות אחד לחודש ולבדוק לפני הרחבה.</span></div>
-          <h3>מה מצאנו</h3>
-          <ul><li>ב-8 מתוך 10 תיקים אין תוכנית קשר מוסכמת לתקופת ההמתנה.</li><li>לא ברור מי אחראי ליצור קשר בזמן ההמתנה.</li><li>קיים מסלול מענה אנושי, אבל הוא לא מופעל באופן עקבי.</li></ul>
-          <h3>מה כדאי לעשות קודם</h3>
-          <ul id="c-recs"></ul>
-          <h3>איך נדע שזה עובד</h3>
-          <p>מדד הצלחה: בתוך חודש, לכל תיק פתוח יש תוכנית קשר מוסכמת ואחראי. קו אדום: אדם שממתין יותר משבועיים בלי שום קשר.</p>
-        </div>
+      <h2>כך ייראה הסיכום ללקוח</h2>
+      <p class="lead">הלקוח רואה רק את מה שנבחר ואושר. בלי הערות פנימיות ובלי תשובות של עובדים.</p>
+      <div id="c-empty" class="dm-empty">
+        <p>עוד לא נבחר מה לעשות עם שתי דרכי הפעולה.</p>
+        <button type="button" class="dm-btn pri" data-go="2">לבחירת המלצות ←</button>
       </div>
-      <div class="dm-foot"><small>רוצה לראות דוח מלא כזה? <a href="/sample-report-r04.html">פתחי את הדוח לדוגמה</a>.</small><button type="button" class="dm-btn pri" data-go="4">חזרה לעדכן ←</button></div>
+      <div id="c-full" hidden>
+        <div class="dm-client">
+          <div class="dm-doc" aria-label="תצוגה מקדימה של הסיכום ללקוח">
+            <div class="hd"><b>עמותת דוגמה ג · קשר בזמן ההמתנה לשירות</b><span class="dm-stamp">תצוגה מקדימה לאישור</span></div>
+            <div class="dm-note"><b>בקצרה:</b> <span id="c-note-text"></span></div>
+            <h3>מה מצאנו</h3>
+            <ul><li>ב-8 מתוך 10 תיקים אין תוכנית קשר מוסכמת לתקופת ההמתנה.</li><li>בשאלון עלתה אי בהירות לגבי האחריות לקשר.</li><li>הנוהל כולל מסלול מענה אנושי, ובתיעוד לא תמיד רשום אם הופעל.</li></ul>
+            <h3 id="c-recs-h">מה כדאי לעשות קודם</h3>
+            <ul id="c-recs"></ul>
+            <div id="c-ask" hidden><h3>שאלה להמשך הבירור</h3><p>מי קיבל כל פנייה, מה קרה אחר כך ואיפה זה תועד? נעבור עם הצוות על שתי פניות מהשבוע האחרון.</p></div>
+            <div id="c-measure" hidden><h3>איך נדע שזה עזר</h3><p id="c-measure-text"></p></div>
+          </div>
+          <div class="dm-next" id="c-next" hidden>
+            <span class="dm-tag">המחשה לפגישת המשך</span>
+            <div id="c-next-body"></div>
+          </div>
+        </div>
+        <p class="dm-fixed" style="margin-top:12px">רוצה לראות דוח מלא? <a href="/sample-report-r04.html">לדוח מלא לדוגמה</a>. זו דוגמה קבועה, והיא לא משתנה לפי הבחירה כאן.</p>
+      </div>
+      <div class="dm-foot"><small>שום דבר לא נשלח ללקוח.</small><button type="button" class="dm-btn pri" data-go="4">לעריכת ההערה ללקוח ←</button></div>
+      <div class="dm-join"><p>רוצה לעבוד כך עם לקוח אמיתי?</p><a class="btn btn-gold" href="/consultants.html#join">בקשת גישה למערכת ←</a></div>
     </div>
 
     <!-- STEP 4 -->
     <div class="dm-panel" role="tabpanel" id="p4" aria-labelledby="t4" tabindex="0" hidden>
-      <h2>מה את יכולה לעדכן בעצמך</h2>
-      <p class="lead">את הניסוח, הסדר והדגשים את קובעת. את העובדות על הארגון לא משנים ידנית: הן נשענות על הנתונים, ומתקנים אותן בנתונים עצמם.</p>
+      <h2>מה תרצו להוסיף מהניסיון שלכם?</h2>
+      <p class="lead">את הניסוח, הסדר והדגשים אתם קובעים. את המספרים והממצאים לא משנים ידנית: הם נשענים על הנתונים, ומתקנים אותם בנתונים עצמם.</p>
       <div class="dm-two">
         <div>
-          <h3>את מעדכנת</h3>
+          <h3>אתם מעדכנים</h3>
           <ul>
+            <li><b>הערה אישית ללקוח</b>מה חשוב שההנהלה תבין קודם.</li>
             <li><b>הניסוח וההסברים</b>להתאים את השפה ללקוח ולהוסיף הקשר.</li>
-            <li><b>הערה אישית ללקוח</b>מה חשוב לך שהוא יבין קודם.</li>
-            <li><b>סדר ההמלצות</b>מה מתחילים קודם ומה אחר כך.</li>
-            <li><b>מה עובר ללקוח</b>להשאיר המלצה בחוץ, עם נימוק.</li>
-            <li><b>מדד הצלחה, קו אדום ומועד בדיקה</b>בתיאום עם הלקוח.</li>
+            <li><b>מה נכנס לדוח</b>אילו דרכי פעולה מוצגות ואילו נשארות בחוץ.</li>
+            <li><b>מדד הצלחה ומועד בדיקה</b>בתיאום עם הלקוח.</li>
           </ul>
         </div>
         <div>
           <h3>נשען על נתונים</h3>
           <ul>
-            <li><b>מספרים וממצאים</b>מגיעים מהנתונים. אם משהו לא מדויק, מתקנים את הנתונים והממצא מתעדכן.</li>
-            <li><b>תשובות הצוות</b>אנונימיות ובלי ציטוטים, גם בשבילך.</li>
-            <li><b>מקור ההמלצות</b>ספריית דרכי הפעולה המתועדות. ה-AI עוזר בניסוח, ולא ממציא עובדות.</li>
+            <li><b>מספרים וממצאים</b>מגיעים מהחומרים של הארגון. אם משהו לא מדויק, מתקנים את המקור.</li>
+            <li><b>תשובות הצוות</b>אנונימיות ובלי ציטוטים, גם בשבילכם.</li>
+            <li><b>דרכי הפעולה</b>מתוך ספרייה מקצועית, עם המקורות והמגבלות של כל אחת.</li>
           </ul>
         </div>
       </div>
 
       <div class="dm-edit">
-        <h3 style="margin:0 0 8px;font-size:17px">נסי בעצמך</h3>
-        <p style="margin:0 0 6px;font-size:15px">ההערה שלך ללקוח:</p>
-        <p id="e-note" style="font-size:15.5px;line-height:1.65;margin:0 0 10px">הפער המרכזי הוא באחריות, לא בידע. מציעה להתחיל מצוות אחד לחודש ולבדוק לפני הרחבה.</p>
+        <h3 style="margin:0 0 8px;font-size:17px;color:var(--blue)">נסו בעצמכם</h3>
+        <p style="margin:0 0 6px;font-size:15px">ההערה ללקוח:</p>
+        <p id="e-note" style="font-size:15.5px;line-height:1.65;margin:0 0 10px"></p>
         <p style="margin:0 0 10px;font-size:15.5px">ממצא: ב-<span class="dm-num" id="e-num" tabindex="0" role="button">8 מתוך 10</span> תיקים אין תוכנית קשר מוסכמת.</p>
-        <div class="dm-acts"><button type="button" class="dm-btn" id="e-edit">עריכת ההערה</button><button type="button" class="dm-btn gold" id="e-save" hidden>שמירה ואישור מחדש</button></div>
+        <div class="dm-choice" style="padding-top:0"><button type="button" class="dm-btn" id="e-edit">עריכת ההערה</button><button type="button" class="dm-btn gold" id="e-save" hidden>עדכון בתצוגה המקדימה</button></div>
         <div class="dm-msg" id="e-msg" role="status" aria-live="polite"></div>
       </div>
-      <div class="dm-foot"><small>כל שינוי מגיע ללקוח רק אחרי שאת מאשרת שוב.</small><button type="button" class="dm-btn pri" data-go="3">לראות מה הלקוח רואה עכשיו ←</button></div>
-    </div>
-
-    <div class="dm-cta">
-      <h2>רוצה לנסות את זה עם לקוח אמיתי?</h2>
-      <p>ההתנסות ליועצות נפתחת בקרוב. הצטרפי לרשימה ונחזור אלייך.</p>
-      <div class="ctas"><a class="btn btn-gold" href="/consultants.html#join">הצטרפי לרשימת ההתנסות ←</a><a class="btn btn-ghost" href="/consultants.html">חזרה לעמוד היועצות</a></div>
+      <div class="dm-foot"><a href="/consultants.html" class="dm-fixed">חזרה לעמוד הייעוץ</a><button type="button" class="dm-btn pri" data-go="3">לסיכום המעודכן ←</button></div>
+      <div class="dm-join"><p>רוצה לעבוד כך עם לקוח אמיתי?</p><a class="btn btn-gold" href="/consultants.html#join">בקשת גישה למערכת ←</a></div>
     </div>
   </div>
 </section>
@@ -252,7 +281,7 @@
     </div>
     <div>
       <p class="fh">קישורים</p>
-      <div class="fcol"><a href="process-improvement.html">אבחון ושיפור תהליכים</a><a href="how-alna-thinks.html">הגישה שלנו</a><a href="knowledge-hub.html">מרכז ידע</a><a href="sample-report-r04.html">דוח לדוגמה</a><a href="consultants.html">ליועצות ולאנשי מקצוע</a><a href="about.html">אודות</a></div>
+      <div class="fcol"><a href="process-improvement.html">אבחון ושיפור תהליכים</a><a href="how-alna-thinks.html">הגישה שלנו</a><a href="knowledge-hub.html">מרכז ידע</a><a href="sample-report-r04.html">דוח לדוגמה</a><a href="consultants.html">ליועצות, ליועצים ולאנשי מקצוע</a><a href="about.html">אודות</a></div>
     </div>
     <div>
       <p class="fh">יצירת קשר</p>
@@ -265,26 +294,69 @@
 <script>
 {
 const tabs=[...document.querySelectorAll('.dm-steps [role=tab]')],panels=[...document.querySelectorAll('.dm-panel')];
-const done=new Set();
-function show(n,focus){tabs.forEach((t,i)=>{const on=i===n-1;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;panels[i].hidden=!on});if(focus)tabs[n-1].focus();if(focus!==false)document.querySelector('.dm-steps').scrollIntoView({behavior:'smooth',block:'start'})}
+function show(n,focus){tabs.forEach((t,i)=>{const on=i===n-1;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;panels[i].hidden=!on});
+ if(n===3)renderClient();if(n===4)syncEdit();
+ if(location.hash!=='#p'+n)history.replaceState(null,'','#p'+n);
+ if(focus)tabs[n-1].focus();if(focus!==false)document.querySelector('.dm-steps').scrollIntoView({behavior:'smooth',block:'start'})}
 tabs.forEach((t,i)=>{t.addEventListener('click',()=>show(i+1,false));t.addEventListener('keydown',e=>{let k=null;if(e.key==='ArrowLeft')k=i+1;if(e.key==='ArrowRight')k=i-1;if(e.key==='Home')k=0;if(e.key==='End')k=tabs.length-1;if(k!==null){e.preventDefault();k=(k+tabs.length)%tabs.length;show(k+1,true)}})});
-function mark(n){done.add(n);tabs[n-1].classList.add('done')}
+const mark=n=>tabs[n-1].classList.add('done');
 document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>{const cur=tabs.findIndex(t=>t.getAttribute('aria-selected')==='true')+1;mark(cur);show(+b.dataset.go)}));
-// step 2: decisions
-const recs={a:{title:'הסדרת קשר בזמן ההמתנה: אחריות וגיבוי ברורים לכל תיק',state:null},b:{title:'הדרכה נוספת לצוות על נוהל הקליטה',state:null}};
-const send=document.getElementById('send'),st=document.getElementById('appr-state');
-function refresh(){const left=Object.values(recs).filter(r=>!r.state).length;send.disabled=left>0;st.textContent=left?'נשארו '+left+' המלצות להחליט עליהן.':'הכול מוכן. אפשר לאשר ולשלוח ללקוח.';renderClient()}
-document.querySelectorAll('[data-approve]').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.approve,card=document.querySelector('[data-rec="'+k+'"]');recs[k].state='ok';card.classList.add('approved');card.classList.remove('hiddenrec');b.textContent='אושרה ✓';refresh()}));
-document.querySelectorAll('[data-hide]').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.hide,card=document.querySelector('[data-rec="'+k+'"]');recs[k].state='hidden';card.classList.add('hiddenrec');card.classList.remove('approved');card.querySelector('[data-approve]').textContent='אישור ההמלצה';b.textContent='לא תועבר ללקוח · נימוק: הפער הוא באחריות, לא בידע';refresh()}));
+
+/* step 2: one decision per recommendation */
+const st={a:'',b:''};
+const title={a:'לקבוע אחראי וגיבוי לכל פנייה',b:'לקיים הדרכת רענון על נוהל הקליטה'};
+const send=document.getElementById('send'),info=document.getElementById('appr-state'),fb=document.getElementById('fb');
+function para(h,txt){const w=document.createElement('div');const t=document.createElement('h3');t.textContent=h;const p=document.createElement('p');p.textContent=txt;w.append(t,p);return w}
+function feedback(){fb.replaceChildren();const A=st.a==='add',B=st.b==='add';
+ if(A&&B)fb.append(para('אם נבחרו שתיהן','מה כדאי לבדוק אחרי שינוי חלוקת האחריות כדי להחליט אם נדרשת גם הדרכה?'));
+ else if(A)fb.append(para('האחריות לקשר','הגדרת אחראי וגיבוי מתייחסת ישירות לפער שהצוות תיאר. כדאי לבדוק גם אם יש להם זמן לבצע את השיחות.'));
+ else if(B)fb.append(para('הדרכת רענון','הצוות מתאר היכרות עם הנוהל. איזה חלק ממנו עדיין לא ברור? כדאי לברר זאת לפני שמקצים זמן להדרכה.'));
+ if(st.a==='ask'||st.b==='ask')fb.append(para('אם נשאר בירור פתוח','אפשר לבקש מהצוות לעבור על שתי פניות מהשבוע האחרון. מי קיבל כל פנייה, מה קרה אחר כך ואיפה זה תועד?'));
+ fb.hidden=!fb.childElementCount}
+function refresh(){const left=['a','b'].filter(k=>!st[k]).length;send.disabled=left>0;
+ info.textContent=left?(left===2?'בוחרים מה לעשות עם כל אחת מדרכי הפעולה.':'נשארה עוד דרך פעולה אחת להחליט עליה.'):'אפשר לראות מה יוצג ללקוח.';
+ feedback();if(!noteEdited)setNote()}
+document.querySelectorAll('.dm-choice [data-k]').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.k;st[k]=b.dataset.v;
+ document.querySelector('.dm-rec[data-rec="'+k+'"]').dataset.state=st[k];
+ document.querySelectorAll('[data-k="'+k+'"]').forEach(x=>x.setAttribute('aria-pressed',x===b));refresh()}));
 send.addEventListener('click',()=>{mark(2);show(3)});
-function renderClient(){const ul=document.getElementById('c-recs');ul.innerHTML='';const ok=Object.values(recs).filter(r=>r.state==='ok');if(!ok.length){const li=document.createElement('li');li.textContent='ההמלצות יופיעו כאן אחרי שתאשרי אותן בשלב 2.';ul.appendChild(li)}ok.forEach(r=>{const li=document.createElement('li');li.textContent=r.title;ul.appendChild(li)})}
-renderClient();
-// step 4: edit
+
+/* consultant note follows the decision until she edits it herself */
+let noteEdited=false,note='';
+function defaultNote(){const A=st.a==='add',B=st.b==='add';
+ if(A&&B)return 'כדאי להתחיל בחלוקת האחריות בצוות אחד, ולבדוק אחרי חודש אם עדיין נדרשת הדרכה.';
+ if(A)return 'כדאי להתחיל בקביעת אחראי וגיבוי לכל פנייה בצוות אחד, ולבדוק בעוד חודש לפני שמרחיבים.';
+ if(B)return 'כדאי לברר עם הצוות איזה חלק בנוהל לא ברור, ולבנות את הדרכת הרענון סביבו.';
+ return 'לפני שבוחרים צעד, נעבור יחד עם הצוות על שתי פניות מהשבוע האחרון.'}
+function setNote(){note=defaultNote()}
+
+/* step 3: client view built only from the decision, as plain text */
+function renderClient(){const decided=st.a&&st.b;document.getElementById('c-empty').hidden=!!decided;document.getElementById('c-full').hidden=!decided;if(!decided)return;
+ document.getElementById('c-note-text').textContent=note;
+ const ul=document.getElementById('c-recs');ul.replaceChildren();const ok=['a','b'].filter(k=>st[k]==='add');
+ ok.forEach(k=>{const li=document.createElement('li');li.textContent=title[k];ul.appendChild(li)});
+ document.getElementById('c-recs-h').hidden=!ok.length;ul.hidden=!ok.length;
+ document.getElementById('c-ask').hidden=!(!ok.length||st.a==='ask'||st.b==='ask');
+ const A=st.a==='add',B=st.b==='add',m=document.getElementById('c-measure'),mt=document.getElementById('c-measure-text');
+ m.hidden=!(A||B);mt.textContent=A?'בעוד חודש נבדוק בכמה תיקים יש תוכנית קשר, וכמה אנשים המתינו יותר משבועיים בלי שאיש חזר אליהם.':'אחרי ההדרכה נבדוק אם התשובות של הצוות למקרה לדוגמה עקביות, ואם יותר אנשים קיבלו מענה בזמן שסוכם.';
+ const nx=document.getElementById('c-next'),nb=document.getElementById('c-next-body');nb.replaceChildren();
+ if(A){nb.append(para('מה נבדוק בעוד חודש?','נתחיל בצוות אחד. מנהלת הצוות תוודא שלכל פנייה יש אחראי, גיבוי ומועד לקשר הבא. בעוד חודש נבדוק בכמה תיקים יש תוכנית קשר וכמה אנשים המתינו יותר משבועיים בלי שאיש חזר אליהם.'),para('ואם בכל התיקים יש תוכנית ועדיין לא חוזרים לאנשים?','נבדוק מה קורה בין השיוך לעובדת לבין ביצוע השיחה. לפני שמרחיבים את הנוהל לצוות נוסף, כדאי להבין מה מנע את הקשר בפועל.'))}
+ else if(B){nb.append(para('מה נבדוק אחרי ההדרכה?','לפני ההדרכה נשאל את הצוות מי אמור לחזור לפונה במקרה לדוגמה. אחריה נבדוק אם התשובות עקביות ואם יותר אנשים קיבלו מענה בזמן שסוכם.'))}
+ nx.hidden=!nb.childElementCount}
+
+/* step 4: edit the note, never reset once edited */
 const en=document.getElementById('e-note'),eb=document.getElementById('e-edit'),es=document.getElementById('e-save'),em=document.getElementById('e-msg'),num=document.getElementById('e-num');
-eb.addEventListener('click',()=>{en.contentEditable='true';en.focus();eb.hidden=true;es.hidden=false;em.textContent='אפשר לכתוב. כשתסיימי, שמרי ואשרי מחדש.'});
-es.addEventListener('click',()=>{en.contentEditable='false';eb.hidden=false;es.hidden=true;document.getElementById('c-note-text').textContent=en.textContent.trim();em.textContent='נשמר ואושר מחדש. הלקוח יראה את הגרסה המעודכנת.'});
-const lock=()=>{em.textContent='את המספר הזה לא עורכים ידנית. הוא מגיע מהאקסל של הארגון, ואם הוא לא מדויק מתקנים את הנתונים והממצא מתעדכן.'};
+function syncEdit(){if(en.contentEditable!=='true')en.textContent=note}
+eb.addEventListener('click',()=>{en.contentEditable='true';en.focus();eb.hidden=true;es.hidden=false;em.textContent='אפשר לכתוב. בסיום לוחצים עדכון.'});
+es.addEventListener('click',()=>{en.contentEditable='false';eb.hidden=false;es.hidden=true;const v=en.textContent.trim();if(v){note=v;noteEdited=true}en.textContent=note;em.textContent='ההערה עודכנה בתצוגה המקדימה. שום דבר לא נשלח.'});
+const lock=()=>{em.textContent='את המספר הזה לא עורכים ידנית. הוא מגיע מהחומרים של הארגון, ואם הוא לא מדויק מתקנים את המקור.'};
 num.addEventListener('click',lock);num.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();lock()}});
+
+setNote();
+/* direct entry: #p1..#p4 after the tabs are ready, and on back/forward */
+const fromHash=()=>{const m=/^#p([1-4])$/.exec(location.hash);return m?+m[1]:0};
+const h=fromHash();if(h>1){show(h,false);const top=()=>scrollTo({top:0,behavior:'instant'});top();addEventListener('load',()=>setTimeout(top,0),{once:true})}
+addEventListener('hashchange',()=>{const n=fromHash();if(n)show(n,false)});
 }
 </script>
 <script>
@@ -295,15 +367,16 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&hd.classList.contains('open'
 const sc=()=>hd.classList.toggle('scrolled',scrollY>10);addEventListener('scroll',sc,{passive:true});sc();}
 </script>
 <!-- ============ COOKIE CONSENT ============ -->
-<div id="cookie-consent-banner" role="region" aria-label="הודעת עוגיות" style="display:none;position:fixed;bottom:0;right:0;left:0;z-index:90;background:#214669;color:#FAF8F2;padding:18px 24px;box-shadow:0 -10px 30px rgba(0,0,0,.25);flex-direction:column;gap:14px;align-items:center;text-align:center">
+<div id="cookie-consent-banner" role="region" aria-label="הודעת עוגיות" style="display:none;position:fixed;bottom:0;right:0;left:0;z-index:90;background:#182D57;color:#FCF6EA;padding:18px 24px;box-shadow:0 -10px 30px rgba(0,0,0,.25);flex-direction:column;gap:14px;align-items:center;text-align:center">
   <div style="max-width:760px;font-size:14.5px;line-height:1.6;color:#dfe4e9">
-    האתר משתמש בעוגיות אנליטיות כדי להבין כיצד משתמשים באתר ולשפר אותו. ניתן לאשר או לדחות את השימוש בהן. פרטים נוספים ב<a href="privacy-policy.html" style="color:#D4A017;text-decoration:underline">מדיניות הפרטיות</a>.
+    האתר משתמש בעוגיות אנליטיות כדי להבין כיצד משתמשים באתר ולשפר אותו. ניתן לאשר או לדחות את השימוש בהן. פרטים נוספים ב<a href="privacy-policy.html" style="color:#D4A653;text-decoration:underline">מדיניות הפרטיות</a>.
   </div>
   <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center">
-    <button id="cookie-accept" type="button" style="background:#D4A017;color:#214669;font-weight:700;font-size:14.5px;padding:10px 26px;border-radius:7px;border:none;cursor:pointer">מאשר/ת</button>
-    <button id="cookie-decline" type="button" style="background:transparent;color:#FAF8F2;font-weight:600;font-size:14.5px;padding:10px 26px;border-radius:7px;border:1px solid rgba(245,241,234,.35);cursor:pointer">דוחה</button>
+    <button id="cookie-accept" type="button" style="background:#E6B858;color:#182D57;font-weight:700;font-size:14.5px;padding:10px 26px;border-radius:7px;border:none;cursor:pointer">מאשר/ת</button>
+    <button id="cookie-decline" type="button" style="background:transparent;color:#FCF6EA;font-weight:600;font-size:14.5px;padding:10px 26px;border-radius:7px;border:1px solid rgba(245,241,234,.35);cursor:pointer">דוחה</button>
   </div>
 </div>
 <script src="js/consent.js"></script>
+<script src="js/cta-events.js" defer></script>
 </body>
 </html>

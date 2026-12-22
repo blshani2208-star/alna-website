@@ -3,47 +3,81 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ALNA | אבחון ושיפור תהליכים לעמותות וארגוני טיפול, שיקום ורווחה</title>
-<meta name="description" content="ALNA היא מערכת לאבחון ולשיפור תהליכים בעמותות ובארגוני טיפול, שיקום ורווחה. מחברת נתונים, מסמכים ונקודת המבט של הצוות, ומראה מה לשנות קודם ואיך תדעו שזה עבד.">
+<title>ALNA | אבחון ושיפור תהליכים בעמותות ובארגוני טיפול ושיקום</title>
+<meta name="description" content="בדקו תהליך אחד בליווי מקצועי, בחרו מה לנסות קודם והגדירו איך תדעו מה השתנה עבור מקבלי השירות. ראו דוגמה.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://alnasystems.com/">
 <link rel="alternate" hreflang="he" href="https://alnasystems.com/"><link rel="alternate" hreflang="en" href="https://alnasystems.com/en/"><link rel="alternate" hreflang="x-default" href="https://alnasystems.com/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
 <meta property="og:site_name" content="ALNA Systems">
-<meta property="og:title" content="ALNA | אבחון ושיפור תהליכים לעמותות וארגוני טיפול, שיקום ורווחה">
-<meta property="og:description" content="ALNA היא מערכת לאבחון ולשיפור תהליכים בעמותות ובארגוני טיפול, שיקום ורווחה. מחברת נתונים, מסמכים ונקודת המבט של הצוות, ומראה מה לשנות קודם ואיך תדעו שזה עבד.">
+<meta property="og:title" content="ALNA | אבחון ושיפור תהליכים בעמותות ובארגוני טיפול ושיקום">
+<meta property="og:description" content="בדקו תהליך אחד בליווי מקצועי, בחרו מה לנסות קודם והגדירו איך תדעו מה השתנה עבור מקבלי השירות. ראו דוגמה.">
 <meta property="og:url" content="https://alnasystems.com/">
 <meta property="og:image" content="https://alnasystems.com/assets/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ALNA | אבחון ושיפור תהליכים לעמותות וארגוני טיפול, שיקום ורווחה">
-<meta name="twitter:description" content="ALNA היא מערכת לאבחון ולשיפור תהליכים בעמותות ובארגוני טיפול, שיקום ורווחה. מחברת נתונים, מסמכים ונקודת המבט של הצוות, ומראה מה לשנות קודם ואיך תדעו שזה עבד.">
+<meta name="twitter:title" content="ALNA | אבחון ושיפור תהליכים בעמותות ובארגוני טיפול ושיקום">
+<meta name="twitter:description" content="בדקו תהליך אחד בליווי מקצועי, בחרו מה לנסות קודם והגדירו איך תדעו מה השתנה עבור מקבלי השירות. ראו דוגמה.">
 <meta name="twitter:image" content="https://alnasystems.com/assets/img/og-image.jpg">
-<meta name="theme-color" content="#214669">
+<meta name="theme-color" content="#182D57">
 <link rel="icon" href="/assets/img/favicon.ico" sizes="any">
 <link rel="icon" href="/assets/img/favicon-32.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="assets/fonts/heebo-hebrew-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/home-r2.css">
+<link rel="stylesheet" href="css/palette-r2.css">
+<style>
+/* R08 22.12 · home: two paths, positioning once, diagnosis does not end in a report, no price */
+.paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:1180px;margin:30px auto 0;padding:0 24px}
+.paths a{display:flex;flex-direction:column;gap:2px;background:#fff;border:1px solid var(--line);border-inline-start:4px solid var(--accent);border-radius:16px;padding:14px 18px;text-decoration:none}
+.paths small{font-size:15px;color:var(--muted)}.paths b{font-size:18px;color:var(--blue)}
+#pains h2{max-width:26ch}
+.jnote{margin-top:28px;border-top:1px solid rgba(255,255,255,.18);padding-top:20px;max-width:72ch}
+.jnote b{color:#fff;font-size:18px}.jnote p{color:var(--soft);margin-top:6px}.jnote a{color:var(--gold);font-weight:700}
+.after3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}
+.after3>div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
+.after3 span{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--goldink);font-weight:800}
+.after3 h3{margin-top:10px;font-size:19px;line-height:1.35}.after3 p{margin-top:6px}
+.ifnot{margin-top:18px;background:var(--blue);color:#fff;border-radius:16px;padding:16px 20px;font-size:17.5px}.ifnot b{color:var(--gold)}
+.gain-h{margin-top:36px;font-size:24px;font-weight:800;color:var(--blue)}
+.gain4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:14px}
+.gain4>div{background:#fff;border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:16px;padding:18px}
+.gain4 b{display:block;font-size:17px;color:var(--blue)}.gain4 p{margin-top:6px;font-size:15.5px}
+.start2{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;margin-top:22px;align-items:start}
+.start2 p+p{margin-top:12px}
+.cost{background:var(--row);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:18px;padding:20px}.cost p{margin-top:6px}
+.founder1{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:baseline;justify-content:space-between}.founder1 p{max-width:70ch;font-size:18px;color:var(--blue)}.founder1 a{font-weight:700;color:var(--goldtext)}
+.final .copyrow{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:center;color:var(--soft)}
+.final .copyrow code{color:#fff;font-size:16px}.final .copyrow button{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:8px;padding:4px 12px;cursor:pointer;font:inherit}
+.final .alt2{margin-top:14px}.final .alt2 a{color:var(--gold);font-weight:700}
+@media(max-width:900px){.after3,.start2{grid-template-columns:minmax(0,1fr)}.gain4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.paths,.gain4{grid-template-columns:minmax(0,1fr)}}
+#jprev{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45)}
+</style>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[
 {"@type":"Organization","@id":"https://alnasystems.com/#organization","name":"ALNA Systems","alternateName":"ALNA","url":"https://alnasystems.com/","logo":"https://alnasystems.com/assets/img/alna-wordmark.svg","email":"hello@alnasystems.com","telephone":"+972-54-520-6037","description":"ALNA היא מערכת לאבחון ולשיפור תהליכים בעמותות ובארגוני טיפול, שיקום ורווחה. היא מחברת נתונים, מסמכים והידע של העובדים והמנהלים, כדי להחליט מה לשנות קודם, מי אחראי ואיך יודעים שזה עזר.","founder":{"@id":"https://alnasystems.com/#founder"},"sameAs":["https://www.linkedin.com/company/alna-systems/","https://www.facebook.com/profile.php?id=61592089082033"],"knowsLanguage":["he","en"],"areaServed":"IL","knowsAbout":["אבחון ארגוני","שיפור תהליכים","עמותות","ארגוני רווחה","ארגוני שיקום","ארגוני טיפול","רשימות המתנה","רצף טיפול","עומס צוות"]},
 {"@type":"Person","@id":"https://alnasystems.com/#founder","name":"שני שמשיאן","jobTitle":"מייסדת ALNA, עובדת סוציאלית ומטפלת","worksFor":{"@id":"https://alnasystems.com/#organization"},"image":"https://alnasystems.com/assets/img/shani-shimshian-founder.jpg","url":"https://alnasystems.com/about.html"},
 {"@type":"WebSite","@id":"https://alnasystems.com/#website","url":"https://alnasystems.com/","name":"ALNA","inLanguage":["he","en"],"publisher":{"@id":"https://alnasystems.com/#organization"}},
-{"@type":"Service","@id":"https://alnasystems.com/#diagnostic-service","name":"אבחון ושיפור תהליכים לעמותות וארגוני טיפול, שיקום ורווחה","serviceType":["Organizational diagnosis","Process improvement"],"provider":{"@id":"https://alnasystems.com/#organization"},"areaServed":"IL","audience":{"@type":"Audience","audienceType":"הנהלות של עמותות וארגוני טיפול, שיקום ורווחה"},"description":"מתחילים בתהליך אחד, כמו רשימת המתנה, רצף טיפול או עומס צוות. מחברים נתונים, מסמכים ושאלון אנונימי לצוות, בוחרים דרך פעולה מתוך ספרייה מתועדת, ובודקים מול מדד הצלחה וקווים אדומים שהוגדרו מראש."},
-{"@type":"FAQPage","@id":"https://alnasystems.com/#faq","inLanguage":"he","mainEntity":[{"@type":"Question","name":"מה ALNA עושה בפועל?","acceptedAnswer":{"@type":"Answer","text":"בפועל אתם מקבלים תמונה אחת של תהליך שתקוע: מה קורה, למה, מה כדאי לשנות קודם ואיך תדעו שזה עבד. הממצאים וההמלצות מוצגים לכם בפגישה, ואתם מחליטים מה מיישמים ומי אחראי."}},{"@type":"Question","name":"האם צריך להטמיע מערכת חדשה בארגון?","acceptedAnswer":{"@type":"Answer","text":"לא כדי להתחיל. האבחון הממוקד נעשה בליווי מקצועי באמצעות ALNA. ההמשך נקבע לפי הצורך."}},{"@type":"Question","name":"כמה זמן ומעורבות נדרשים מאיתנו?","acceptedAnswer":{"@type":"Answer","text":"שאלון קצר למשתתפים, מסמכים קיימים, אשת קשר, שיחת מיקוד ופגישת ממצאים. עד 10 ימי עסקים מקבלת המידע שסוכם."}},{"@type":"Question","name":"מי מקבל את ההחלטות המקצועיות?","acceptedAnswer":{"@type":"Answer","text":"אנשי המקצוע והארגון. ALNA מחברת ומארגנת את המידע ומתעדת את ההחלטות. שיקול הדעת נשאר אצל האנשים."}},{"@type":"Question","name":"מה קורה אחרי האבחון?","acceptedAnswer":{"@type":"Answer","text":"מגדירים צעדים, אחריות ומדדים. אפשר להמשיך בליווי, לתעד את הביצוע ולבדוק מה השתנה."}},{"@type":"Question","name":"כמה זה עולה?","acceptedAnswer":{"@type":"Answer","text":"המחיר נקבע לפי התהליך, היקף העבודה והליווי. בשיחת ההיכרות נציג את האפשרויות והעלות, לפני שמתחילים."}},{"@type":"Question","name":"מי מלווה את התהליך?","acceptedAnswer":{"@type":"Answer","text":"יועצת מלווה: יועצת ארגונית או עובדת סוציאלית שמכירה עמותות מבפנים. היא עובדת עם המערכת, בוחנת את הממצאים יחד אתכם ומאשרת כל המלצה לפני שהיא מגיעה אליכם."}},{"@type":"Question","name":"במה ALNA שונה מדוח אבחון רגיל?","acceptedAnswer":{"@type":"Answer","text":"דוח רגיל נגמר כשהוא נמסר. ב-ALNA כל המלצה מגיעה עם מה שראינו אצלכם, מה שידוע מהמחקר ומה היא לא פותרת, ולצידה מדד הצלחה וקו אדום שמגדירים מראש. אחר כך חוזרים לבדוק: מה עבד, מה לא, ולאן ממשיכים. כך יש לכם גם בסיס מוכן לדיווח לתורמים ולבקשות מענק."}},{"@type":"Question","name":"איך מוגנות התשובות של הצוות?","acceptedAnswer":{"@type":"Answer","text":"השאלון לצוות אנונימי, ובדוח אין ציטוטים. ככה אנשים יכולים להגיד מה באמת קורה."}}]}
+{"@type":"Service","@id":"https://alnasystems.com/#diagnostic-service","name":"אבחון ושיפור תהליכים לעמותות וארגוני טיפול, שיקום ורווחה","serviceType":["Organizational diagnosis","Process improvement"],"provider":{"@id":"https://alnasystems.com/#organization"},"areaServed":"IL","audience":{"@type":"Audience","audienceType":"הנהלות של עמותות וארגוני טיפול, שיקום ורווחה"},"description":"מתחילים בתהליך אחד, כמו רשימת המתנה, רצף טיפול או עומס צוות. מחברים נתונים, מסמכים ושאלון אנונימי לצוות, בוחרים דרך פעולה מתוך ספרייה מתועדת, ובודקים מול מדד הצלחה שהוגדר מראש."},
+{"@type":"FAQPage","@id":"https://alnasystems.com/#faq","inLanguage":"he","mainEntity":[{"@type":"Question","name":"צריך להטמיע מערכת חדשה כדי להתחיל?","acceptedAnswer":{"@type":"Answer","text":"לא. אפשר להתחיל עם המידע שכבר קיים אצלכם. איש או אשת מקצוע מלווים את הבדיקה באמצעות ALNA."}},
+{"@type":"Question","name":"מה אם כבר ניסינו לפתור את הבעיה?","acceptedAnswer":{"@type":"Answer","text":"נבחן יחד מה בחרתם לעשות, מה התבצע ומה השתנה. גם ניסיון שלא הביא לתוצאה הרצויה יכול לעזור לבחור מה לבדוק הפעם."}},
+{"@type":"Question","name":"מי מחליט מה ליישם?","acceptedAnswer":{"@type":"Answer","text":"אתם. בוחרים יחד עם מי שמלווה אתכם במה להתמקד ומי יוביל את הפעולה בארגון."}},
+{"@type":"Question","name":"מה קורה אחרי הצגת הממצאים?","acceptedAnswer":{"@type":"Answer","text":"קובעים מה ייבדק ומתי. אם תרצו ליווי נוסף, נסכם מראש מה הוא כולל ומה עלותו."}},
+{"@type":"Question","name":"כמה זה עולה?","acceptedAnswer":{"@type":"Answer","text":"המחיר תלוי בתהליך ובהיקף הליווי. אחרי שנבין מה תרצו לבדוק, תקבלו הצעה לפני תחילת העבודה."}},
+{"@type":"Question","name":"איזה מידע צריך לשלוח בהתחלה?","acceptedAnswer":{"@type":"Answer","text":"מספיק תיאור קצר של התהליך. אין לשלוח בפנייה הראשונה מסמכים, שמות או פרטים מזהים של מקבלי שירות. לפני איסוף חומרים נסכם איזה מידע דרוש ומי יקבל גישה אליו. פרטים נוספים במדיניות הפרטיות."}}]}
 ]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">דלג לתוכן הראשי</a>
 <header class="top">
     <a class="logo" href="/"><img class="lg l" src="assets/img/alna-wordmark.svg" alt="ALNA" width="550" height="184"><img class="lg d" src="assets/img/alna-wordmark-white.svg" alt="" width="550" height="184"></a>
-    <nav aria-label="ניווט ראשי"><a href="/#how">איך זה עובד</a><a href="/how-alna-thinks.html">הגישה שלנו</a><a href="/knowledge-hub.html">מרכז ידע</a><a href="/sample-report-r04.html">דוח לדוגמה</a><a href="/about.html">אודות</a><a href="/consultants.html" class="navc">ליועצות</a></nav>
+    <nav aria-label="ניווט ראשי"><a href="/#how">איך זה עובד</a><a href="/how-alna-thinks.html">הגישה שלנו</a><a href="/knowledge-hub.html">מרכז ידע</a><a href="/sample-report-r04.html">דוח לדוגמה</a><a href="/about.html">אודות</a><a href="/consultants.html" class="navc">ליועצות ויועצים</a></nav>
     <button type="button" class="mbtn" aria-expanded="false" aria-label="תפריט"><i></i><i></i><i></i></button>
-    <a class="btn btn-gold" href="https://calendly.com/alna-insights">קביעת שיחת היכרות</a>
+    <a class="btn btn-gold" href="#start">איך מתחילים?</a>
   </header>
 
 <main id="main" tabindex="-1">
@@ -53,169 +87,141 @@
     <div>
       <p class="eyebrow">לעמותות ולארגוני טיפול, שיקום ורווחה</p>
       <h1>אתם יודעים מה לא עובד. <span><mark>אבל מה באמת צריך להשתנות?</mark></span></h1>
-      <p class="sub">הרשימה מתארכת, הצוות קורס, ואנשים נופלים בין הכיסאות. ניסיתם עוד עובדת, עוד ישיבה, עוד נוהל, והקושי חוזר.</p>
-      <p class="key">אותו קושי. סיבות שונות. פתרונות שונים.</p>
-      <p class="sub2">ALNA מחברת את הנתונים שכבר יש לכם עם מה שהצוות וההנהלה רואים בשטח, כדי למצוא את הסיבה לפני שמשקיעים בפתרון. מתחילים מאתגר אחד, ולא עוצרים בדוח.</p>
+      <p class="sub">הפניות מצטברות. יש מי שמציע להוסיף עובדת, אחרים רוצים להטמיע מערכת תזכורות. איך תדעו במה כדאי להשקיע?</p>
+      <p class="sub2">בוחרים תהליך אחד ובוחנים בליווי מקצועי את נתוני העבודה ואת מה שהצוות והמנהלים רואים בשטח. בעזרת ALNA תוכלו להחליט מה לנסות קודם, מי יוביל את השינוי ואיך תבדקו מה השתנה עבור מקבלי השירות.</p>
       <div class="ctas">
-        <a class="btn btn-gold" href="https://calendly.com/alna-insights">בואו נבחן תהליך אחד ←</a>
-        <a class="btn btn-ghost" href="#how">איך זה עובד</a>
+        <a class="btn btn-gold" href="#how">ראו דוגמה להחלטה ←</a>
+        <a class="btn btn-ghost" href="#start">מה כולל האבחון?</a>
       </div>
-      <p class="trust"><i aria-hidden="true">ש</i>ALNA נבנתה על ידי עובדת סוציאלית ומטפלת, מתוך העבודה בשטח.</p>
     </div>
-    <div class="fig" id="fig" role="img" aria-label="נתונים מפוזרים ומשפטים של הצוות מתכנסים לתמונה אחת: מה קורה, למה, מה משנים קודם ואיך יודעים שזה עבד">
+    <div class="fig" id="fig" role="img" aria-label="נתונים מפוזרים ומשפטים של הצוות מתכנסים לתמונה אחת: מה ידוע, מה כדאי לנסות קודם ואיך בודקים מה השתנה">
       <button class="pause" id="pause" type="button" aria-pressed="false">עצירת התנועה</button>
       <div id="items"></div>
       <div class="insight">
         <b>תמונה אחת. החלטה אחת.</b>
-        <p>מה באמת קורה, למה, מה משנים קודם, ואיך תדעו שזה עבד.</p>
+        <p>מה ידוע, מה כדאי לנסות קודם, ואיך תבדקו מה השתנה.</p>
       </div>
-      <span class="figcap">המחשה · נתונים סינתטיים</span>
+      <span class="figcap">המחשה · נתונים בדויים</span>
     </div>
+  </div>
+  <div class="paths" aria-label="בחירת מסלול">
+    <a href="#how"><small>מנהלים עמותה או ארגון?</small><b>איך זה עובד אצלכם ←</b></a>
+    <a href="/consultants.html"><small>מלווים ארגונים כיועצות או כיועצים?</small><b>לעמוד הייעוץ ←</b></a>
   </div>
 </section>
 
 <section class="band" id="pains">
   <div class="wrap">
-    <h2>הבעיה מוכרת. היא פשוט ממשיכה לחזור.</h2>
+    <h2>ככל שקל יותר לייצר פתרון, כך עולה החשיבות של ההחלטה במה בכלל כדאי להשקיע.</h2>
+    <p class="lead">נניח שההכנסות מתרומות לא גדלות. יש מי שמציע לגייס רכזת פיתוח משאבים, אחרים רוצים מערכת לניהול תורמים או קמפיין דיגיטלי. לפני שבוחרים, כדאי להבין מה עוצר את הגיוס.</p>
     <div class="pains">
-      <div class="pain"><h3>רשימות המתנה</h3><p>המענה מתעכב, וקשה לראות איפה התהליך נתקע.</p><q>גייסנו עוד עובדת, והרשימה לא התקצרה.</q></div>
-      <div class="pain"><h3>רצף הטיפול</h3><p>מידע ואחריות לא עוברים בצורה ברורה בין הגורמים.</p><q>דיברנו על זה בישיבת צוות, ועדיין לא ברור מי אמור להתקשר אליו.</q></div>
-      <div class="pain"><h3>עומס ותיאום</h3><p>הצוות עסוק בדחוף, והקשיים חוזרים.</p><q>הצוות אומר שהוא לא עומד בעומס. אני צריכה להבין מה בדיוק אפשר לשנות.</q></div>
+      <div class="pain"><h3>אין מי שמחזיק את הקשר עם התורמים</h3><p>נבדוק מי מעדכן כל תורם, מתי, ומה קורה כשהאחראית עוזבת. כאן הצעד הראשון הוא חלוקת אחריות, לא מערכת חדשה.</p></div>
+      <div class="pain"><h3>קשה להראות לתורמים מה השתנה</h3><p>נבדוק אילו נתוני תוצאה כבר נאספים ואילו חסרים. כאן הצעד הראשון הוא להחליט מה מודדים, לפני שמשקיעים בקמפיין.</p></div>
+      <div class="pain"><h3>כל בקשה לקרן נכתבת מאפס</h3><p>נבדוק כמה זמן הולך על איסוף מידע לכל בקשה. כאן כלי או מאגר משותף באמת יכולים לחסוך.</p></div>
     </div>
-    <p class="tired">הצוות שלכם לא נגד שינוי. <span>הוא עייף מפתרונות שלא קלעו.</span></p>
-  </div>
-</section>
-
-<section class="band alt" id="why">
-  <div class="wrap">
-    <h2>הצוות בעומס. אבל למה?</h2>
-    <p class="lead">אותו משפט יכול להסתיר ארבע סיבות שונות לגמרי, ולכל אחת פתרון אחר. אם מגייסים עובדת כשהבעיה היא אחריות לא ברורה, משלמים על עוד משכורת והעומס נשאר.</p>
-    <div class="tree" id="tree">
-      <div class="root">עומס בצוות<small>אותו סימפטום</small></div>
-      <div class="branches" id="branches"></div>
-    </div>
-    <div class="why">
-      <div><h3>הנתונים מפוזרים.</h3><p>חלק באקסלים, חלק במערכות, חלק בדיווחים לתורמים. אף אחד לא רואה את כל התמונה.</p></div>
-      <div><h3>סופרים פעילות, לא תוצאה.</h3><p>קל לספור כמה פגישות התקיימו. קשה יותר לדעת אם למישהו נהיה טוב יותר.</p></div>
-      <div class="key"><h3>המספרים מראים מה קרה. הצוות יודע למה.</h3><p>כשלא מחברים בין השניים, כל ניתוח, גם עם AI, מגיע מהר יותר לתשובה הלא נכונה.</p></div>
-    </div>
-    <div class="sectcta"><a class="btn btn-gold" href="https://calendly.com/alna-insights">בואו נמצא את הסיבה אצלכם ←</a><p>מתחילים בשיחת היכרות קצרה.</p></div>
-  </div>
-</section>
-
-
-
-
-
-<section class="band">
-  <div class="wrap def">
-    <h2>מה זה ALNA</h2>
-    <p><b>ALNA היא מערכת לאבחון ולשיפור תהליכים בעמותות ובארגוני טיפול, שיקום ורווחה.</b> היא מחברת נתונים, מסמכים והידע של העובדים והמנהלים עם ניתוח מקצועי מעולמות הטיפול והרווחה, כדי לזהות מה באמת משפיע על העבודה, ולהחליט מה לשנות קודם, מי אחראי ואיך תדעו שזה עזר.</p>
   </div>
 </section>
 
 <section class="band loop" id="how">
   <div class="wrap">
-    <h2>מהבנה, להחלטה, ללמידה. כל המערכת בדרך אחת.</h2>
-    <p class="lead">כך ALNA מלווה את הארגון לאורך כל הדרך, ולא רק באבחון. הפעילו את הדמו, או לחצו על שלב, וראו את המערכת עובדת על ארגון לדוגמה מההתחלה ועד הסוף.</p>
+    <h2>מה קורה בין הקליטה לפגישה הראשונה?</h2>
+    <p class="lead">בעמותה לדוגמה עוברים בממוצע 23 ימים מההחלטה להעביר אדם לצוות המטפל ועד הפגישה הראשונה שם. עברו בין השלבים כדי לראות מה העמותה בחרה לנסות ואיך אפשר לבדוק את התוצאה.</p>
     <div class="jtabs" role="tablist" aria-label="שלבי העבודה" id="jtabs"></div>
     <div class="jpanel" id="jpanel" role="tabpanel">
-      <div class="jsys"><span class="jlab">מה המערכת עושה</span><h3 id="jt"></h3><p id="js"></p><button type="button" class="play" id="jplay" aria-pressed="false"><span class="pi" aria-hidden="true"></span><span id="jplayt">הפעלת הדמו</span></button><div class="jprog" aria-hidden="true"><i id="jprog"></i></div></div>
+      <div class="jsys"><span class="jlab">תרחיש להמחשה · נתונים בדויים</span><h3 id="jt"></h3><p id="js"></p><button type="button" class="play" id="jplay" aria-pressed="false"><span class="pi" aria-hidden="true"></span><span id="jplayt">הפעלת ההדגמה</span></button><div class="jprog" aria-hidden="true"><i id="jprog"></i></div></div>
       <div class="app" aria-live="polite">
-        <div class="abar"><span class="dots3" aria-hidden="true"><i></i><i></i><i></i></span><img class="alogo l" src="assets/img/alna-wordmark.svg" alt="ALNA" width="550" height="184"><img class="alogo d" src="assets/img/alna-wordmark-white.svg" alt="" width="550" height="184"><span class="crumb">עמותת דוגמה · קשר בזמן המתנה</span><span class="syn">נתונים סינתטיים</span></div>
+        <div class="abar"><span class="dots3" aria-hidden="true"><i></i><i></i><i></i></span><img class="alogo l" src="assets/img/alna-wordmark.svg" alt="ALNA" width="550" height="184"><img class="alogo d" src="assets/img/alna-wordmark-white.svg" alt="" width="550" height="184"><span class="crumb">עמותה לדוגמה · מעבר מקליטה לטיפול</span><span class="syn">נתונים בדויים</span></div>
         <div class="ascr" id="je"></div>
       </div>
     </div>
-    <div class="jnav"><button type="button" id="jprev" class="btn btn-ghost">→ הקודם</button><span id="jcount"></span><button type="button" id="jnext" class="btn btn-gold">הבא ←</button></div>
-    <div class="back" aria-hidden="true"><span>מה שנלמד חוזר להחלטה הבאה</span></div>
-    <p class="end">אבחון הוא נקודת הכניסה. המטרה היא ארגון שיודע מה עובד אצלו.</p>
-    <div class="sectcta"><a class="btn btn-gold" href="#start">איך מתחילים ←</a></div>
+    <div class="jnav"><button type="button" id="jprev" class="btn btn-ghost">→ לשלב הקודם</button><span id="jcount"></span><button type="button" id="jnext" class="btn btn-gold">לשלב הבא ←</button></div>
+    <div class="jnote">
+      <b>יכול להיות שהזמן עד הפגישה התקצר, ועדיין חלק מהאנשים לא מגיעים אליה.</b>
+      <p>אז כדאי לבדוק מה קורה בפגישה הראשונה עצמה ואיך האדם מוזמן אליה. כל תשובה מובילה לצעד אחר.</p>
+      <p><a href="/sample-report-r04.html">לצפייה בדוח מלא לדוגמה, על מקרה אחר ←</a></p>
+    </div>
   </div>
 </section>
 
-<section class="band" id="library">
+<section class="band" id="after">
   <div class="wrap">
-    <h2>מאיפה מגיעות ההמלצות?</h2>
-    <p class="libintro">לא מהבטן, ולא מטקסט ש-AI המציא. כל המלצה נבחרת מתוך ספרייה של דרכי פעולה מתועדות, שמחברת בין מחקר לבין ניסיון מהשטח בארגוני טיפול, שיקום ורווחה. בכל המלצה תראו שלושה דברים:</p>
+    <h2>האבחון לא נגמר בדוח.</h2>
+    <div class="after3">
+      <div><span>1</span><h3>מבינים מה באמת מעכב</h3><p>מחברים נתונים, מסמכים ונקודות מבט של הצוות וההנהלה.</p></div>
+      <div><span>2</span><h3>בוחרים צעדים ומגדירים איך יודעים שהם עובדים</h3><p>לכל פעולה יש אחראי, מועד ומדד.</p></div>
+      <div><span>3</span><h3>בודקים מה השתנה</h3><p>במועד שנקבע מודדים שוב את אותו מדד, ורואים אם השינוי עובד.</p></div>
+    </div>
+    <p class="ifnot"><b>ואם לא?</b> בודקים למה. האם הפעולה לא יושמה, או שיושמה והקושי נשאר? משם ממשיכים.</p>
+    <h3 class="gain-h">שינוי שאפשר לראות שהוא עובד</h3>
+    <div class="gain4">
+      <div><b>איך נדע שזה עזר?</b><p>המדדים מוגדרים מראש, לפני שמתחילים, ונכתבים בדוח.</p></div>
+      <div><b>ההמלצות לא יושמו</b><p>כל פעולה מקבלת אחראי ומועד, כדי שלא תיעלם בעומס.</p></div>
+      <div><b>צריך להראות לקרן מה השתנה</b><p>יש מדדים שהוגדרו מראש ונקודת השוואה, בלי לבנות את הסיפור מחדש לפני כל ועדה.</p></div>
+      <div><b>מה שלמדנו נעלם עם הזמן</b><p>הממצאים וההחלטות נשמרים בארגון, גם כשעובדים מתחלפים.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="library">
+  <div class="wrap">
+    <h2>על מה נשענת ההמלצה?</h2>
     <div class="pains">
-      <div class="pain"><h3>מה ראינו אצלכם</h3><p>הנתונים ותשובות הצוות שמצביעים על הסיבה לקושי.</p></div>
-      <div class="pain"><h3>מה ידוע מהמחקר ומהשטח</h3><p>למה דרך הפעולה הזאת עובדת, ובאילו תנאים.</p></div>
-      <div class="pain"><h3>מה היא לא פותרת</h3><p>כדי שיהיה ברור מראש מה עוד צריך, ולא יתאכזבו באמצע.</p></div>
+      <div class="pain"><h3>מה ראינו אצלכם</h3><p>אילו נתונים ותיאורים של הצוות תומכים בכיוון הזה ומה עדיין לא בדקנו.</p></div>
+      <div class="pain"><h3>מה ידוע מהמחקר ומהשטח</h3><p>אילו דרכי פעולה תועדו במצבים דומים ובאילו תנאים הן עשויות להתאים גם לכם.</p></div>
+      <div class="pain"><h3>מה יישאר פתוח</h3><p>איזו תוצאה אפשר לצפות לראות בעקבות הפעולה ואילו קשיים דורשים בדיקה נפרדת.</p></div>
     </div>
-    <p class="libmore"><a href="/how-alna-thinks.html#library">עוד על ספריית דרכי הפעולה ←</a></p>
+    <p class="libmore"><a href="/how-alna-thinks.html#library">איך נבחרות דרכי הפעולה? ←</a></p>
   </div>
 </section>
-<section class="band alt" id="diff">
+
+<section class="band" id="start">
   <div class="wrap">
-    <h2>החלטה מהבטן, או החלטה עם ALNA.</h2>
-    <div class="cmp scroll">
-      <table>
-        <thead><tr><th></th><th>מהבטן</th><th>עם ALNA</th></tr></thead>
-        <tbody>
-          <tr><th>מה סופרים</th><td>כמה סדנאות התקיימו</td><td>האם למישהו נהיה טוב יותר</td></tr>
-          <tr><th>תקציב וצוות</th><td>מרחיבים את מה שנשמע טוב</td><td>יודעים מה מצדיק הרחבה, ואיפה שוחקים כוח אדם בלי תמורה</td></tr>
-          <tr><th>נשירה ותקיעות</th><td>מגלים בסוף השנה</td><td>רואים באמצע הדרך</td></tr>
-          <tr><th>תורמים וקולות קוראים</th><td>מאלתרים סיפור לפני הוועדה</td><td>מדדים שהוגדרו מראש, ובסיס מוכן לבקשת מענק</td></tr>
-          <tr><th>AI</th><td>על נתונים לא מסודרים, ומקבלים טעויות משכנעות מהר יותר</td><td>רק על נתונים מסודרים, ולא ממציא עובדות על הארגון</td></tr>
-          <tr><th>אחרי הדוח</th><td>הדוח נגמר במגירה</td><td>חוזרים לבדוק את מדד ההצלחה ואת הקווים האדומים</td></tr>
-          <tr><th>כשמשהו מתדרדר</th><td>שומעים על זה כשזה כבר משבר</td><td>התראה כשמדד חוצה קו אדום שהגדרתם <span class="soon">בקרוב</span></td></tr>
-        </tbody>
-      </table>
+    <h2>מתחילים בהחלטה אחת שעומדת על הפרק</h2>
+    <div class="start2">
+      <div>
+        <p>נבחר יחד תהליך אחד ביחידה אחת. נבחן את המסמכים והנתונים שכבר יש לכם ונשמע איך הצוות מתאר את העבודה בפועל.</p>
+        <p>בפגישת הממצאים תראו אילו הסברים נתמכים במידע ומה עוד דורש בירור. נבחר יחד פעולה ראשונה, אחראי, מדד ומועד לבדיקה.</p>
+      </div>
+      <div class="cost">
+        <h3>מה העלות?</h3>
+        <p>המחיר נקבע לפי היקף הבדיקה והעבודה המקצועית. לפני שמתחילים תקבלו הצעה כתובה שמפרטת מה כלול וכמה זה יעלה. אם תרצו ליווי ביישום, נסכם אותו בנפרד.</p>
+      </div>
     </div>
-    <p class="tired small">יד על הדופק, לא רק אבחון. כך יודעים לאן ממשיכים.</p>
+    <div class="sectcta"><a class="btn btn-gold" href="#contact">כתבו לנו על התהליך ←</a></div>
   </div>
 </section>
 
-
-
-<section class="band alt" id="start">
-  <div class="wrap">
-    <h2>לא צריך להתחיל מכל הארגון. מתחילים בתהליך אחד.</h2>
-    <div class="facts">
-      <div class="fact"><h3>כמה זמן</h3><div class="n">עד 10</div><p>ימי עסקים מקבלת המידע שסוכם</p></div>
-      <div class="fact"><h3>מה צריך מכם</h3><ul><li>שאלון קצר למשתתפים שנבחר יחד</li><li>מסמכים קיימים</li><li>אשת קשר, שיחת מיקוד ופגישת ממצאים</li></ul></div>
-      <div class="fact"><h3>מה מקבלים</h3><ul><li>תמונת מצב וממצאים</li><li>סדרי עדיפויות שנקבעים עם היועצת</li><li>תוכנית פעולה עם אחריות ומדדים</li></ul></div>
-    </div>
-    <div class="sectcta"><a class="btn btn-gold" href="https://calendly.com/alna-insights">קובעים שיחת היכרות ובוחרים תהליך ←</a><p>בשיחה בוחרים יחד תהליך אחד ומסכמים מה צריך מכם. המחיר מוצג לפני שמתחילים.</p></div>
+<section class="band alt">
+  <div class="wrap founder1">
+    <p>שני שמשיאן, עובדת סוציאלית ומטפלת, הקימה את ALNA כדי לחבר בין ההחלטות שמתקבלות בהנהלה לבין מה שקורה לצוות ולאנשים שמקבלים שירות.</p>
+    <a href="/about.html">על שני ועל ALNA ←</a>
   </div>
 </section>
 
-<section class="band">
-  <div class="wrap founder">
-    <div>
-      <blockquote>אנשי נתונים לא מכירים את השטח. אנשי השטח לא מגיעים לנתונים. ALNA נולדה כדי לחבר בין השניים.</blockquote>
-      <p class="who">שני שמשיאן, עובדת סוציאלית ומטפלת, מייסדת ALNA. <a href="about.html">לסיפור המלא</a></p>
-    </div>
-    <div class="notfor">
-      <h3>זה בשבילכם אם:</h3>
-      <ul class="checks">
-        <li>ניסיתם כבר פתרון אחד או שניים, והקושי חזר.</li>
-        <li>יש לכם נתונים, אבל הם לא עוזרים להחליט.</li>
-        <li>הצוות עייף מעוד פיילוט שלא התאים.</li>
-        <li>צריך להסביר להנהלה או לתורמים למה בחרתם בכיוון הזה.</li>
-        <li>אתם רוצים לדעת באמצע הדרך, לא בסוף השנה.</li>
-      </ul>
-      <p class="sting">ואם מה שצריך זה רק דוח שיסגור ועדה, כנראה שאנחנו לא הכתובת.</p>
-    </div>
-  </div>
-</section>
-
-<section class="band alt" id="faq">
+<section class="band" id="faq">
   <div class="wrap">
     <h2>שאלות נפוצות</h2>
-    <div class="faq" id="faqs"><details id="q0"><summary>מה ALNA עושה בפועל?</summary><p>בפועל אתם מקבלים תמונה אחת של תהליך שתקוע: מה קורה, למה, מה כדאי לשנות קודם ואיך תדעו שזה עבד. הממצאים וההמלצות מוצגים לכם בפגישה, ואתם מחליטים מה מיישמים ומי אחראי.</p></details><details id="q1"><summary>האם צריך להטמיע מערכת חדשה בארגון?</summary><p>לא כדי להתחיל. האבחון הממוקד נעשה בליווי מקצועי באמצעות ALNA. ההמשך נקבע לפי הצורך.</p></details><details id="q2"><summary>כמה זמן ומעורבות נדרשים מאיתנו?</summary><p>שאלון קצר למשתתפים, מסמכים קיימים, אשת קשר, שיחת מיקוד ופגישת ממצאים. עד 10 ימי עסקים מקבלת המידע שסוכם.</p></details><details id="q3"><summary>מי מקבל את ההחלטות המקצועיות?</summary><p>אנשי המקצוע והארגון. ALNA מחברת ומארגנת את המידע ומתעדת את ההחלטות. שיקול הדעת נשאר אצל האנשים.</p></details><details id="q4"><summary>מה קורה אחרי האבחון?</summary><p>מגדירים צעדים, אחריות ומדדים. אפשר להמשיך בליווי, לתעד את הביצוע ולבדוק מה השתנה.</p></details><details id="q5"><summary>כמה זה עולה?</summary><p>המחיר נקבע לפי התהליך, היקף העבודה והליווי. בשיחת ההיכרות נציג את האפשרויות והעלות, לפני שמתחילים.</p></details><details id="q6"><summary>מי מלווה את התהליך?</summary><p>יועצת מלווה: יועצת ארגונית או עובדת סוציאלית שמכירה עמותות מבפנים. היא עובדת עם המערכת, בוחנת את הממצאים יחד אתכם ומאשרת כל המלצה לפני שהיא מגיעה אליכם.</p></details><details id="q7"><summary>במה ALNA שונה מדוח אבחון רגיל?</summary><p>דוח רגיל נגמר כשהוא נמסר. ב-ALNA כל המלצה מגיעה עם מה שראינו אצלכם, מה שידוע מהמחקר ומה היא לא פותרת, ולצידה מדד הצלחה וקו אדום שמגדירים מראש. אחר כך חוזרים לבדוק: מה עבד, מה לא, ולאן ממשיכים. כך יש לכם גם בסיס מוכן לדיווח לתורמים ולבקשות מענק.</p></details><details id="q8"><summary>איך מוגנות התשובות של הצוות?</summary><p>השאלון לצוות אנונימי, ובדוח אין ציטוטים. ככה אנשים יכולים להגיד מה באמת קורה.</p></details></div>
-    <div class="sectcta"><p>לא מצאתם תשובה?</p><a class="btn btn-ink" href="https://calendly.com/alna-insights">שאלו אותנו בשיחת היכרות ←</a></div>
+    <div class="faq" id="faqs">
+      <details id="q0"><summary>צריך להטמיע מערכת חדשה כדי להתחיל?</summary><p>לא. אפשר להתחיל עם המידע שכבר קיים אצלכם. איש או אשת מקצוע מלווים את הבדיקה באמצעות ALNA.</p></details>
+      <details id="q1"><summary>מה אם כבר ניסינו לפתור את הבעיה?</summary><p>נבחן יחד מה בחרתם לעשות, מה התבצע ומה השתנה. גם ניסיון שלא הביא לתוצאה הרצויה יכול לעזור לבחור מה לבדוק הפעם.</p></details>
+      <details id="q2"><summary>מי מחליט מה ליישם?</summary><p>אתם. בוחרים יחד עם מי שמלווה אתכם במה להתמקד ומי יוביל את הפעולה בארגון.</p></details>
+      <details id="q3"><summary>מה קורה אחרי הצגת הממצאים?</summary><p>קובעים מה ייבדק ומתי. אם תרצו ליווי נוסף, נסכם מראש מה הוא כולל ומה עלותו.</p></details>
+      <details id="q4"><summary>כמה זה עולה?</summary><p>המחיר תלוי בתהליך ובהיקף הליווי. אחרי שנבין מה תרצו לבדוק, תקבלו הצעה לפני תחילת העבודה.</p></details>
+      <details id="q5"><summary>איזה מידע צריך לשלוח בהתחלה?</summary><p>מספיק תיאור קצר של התהליך. אין לשלוח בפנייה הראשונה מסמכים, שמות או פרטים מזהים של מקבלי שירות. לפני איסוף חומרים נסכם איזה מידע דרוש ומי יקבל גישה אליו. פרטים נוספים ב<a href="privacy-policy.html">מדיניות הפרטיות</a>.</p></details>
+    </div>
   </div>
 </section>
 
-<section class="band final">
+<section class="band final" id="contact">
   <div class="wrap">
-    <h2>יש תהליך בארגון שהייתם רוצים לשפר?</h2>
-    <p>בשיחת היכרות קצרה נבחן יחד במה כדאי להתמקד, והאם ALNA מתאימה לכם.</p>
-    <a class="btn btn-gold" href="https://calendly.com/alna-insights">קביעת שיחת היכרות ←</a>
+    <h2>איזו החלטה עומדת כרגע על הפרק אצלכם?</h2>
+    <p>כתבו לנו בכמה מילים מה חוזר על עצמו ומה כבר ניסיתם. נחזור אליכם במייל עם הצעה לצעד ראשון.</p>
+    <a class="btn btn-gold" id="mailbtn" data-ev="mail_open" href="mailto:hello@alnasystems.com?subject=%D7%91%D7%93%D7%99%D7%A7%D7%AA%20%D7%AA%D7%94%D7%9C%D7%99%D7%9A%20%D7%91%D7%90%D7%A8%D7%92%D7%95%D7%9F&amp;body=%D7%9E%D7%94%20%D7%94%D7%99%D7%99%D7%A0%D7%95%20%D7%A8%D7%95%D7%A6%D7%99%D7%9D%20%D7%9C%D7%A9%D7%A4%D7%A8%3A%0A%D7%9E%D7%94%20%D7%9B%D7%91%D7%A8%20%D7%A0%D7%99%D7%A1%D7%99%D7%A0%D7%95%3A%0A">פתיחת מייל ל-ALNA ←</a>
+    <div class="copyrow"><span>או כתבו ישירות:</span><code id="addr">hello@alnasystems.com</code><button type="button" id="copyaddr">העתקה</button><span id="copied" role="status" aria-live="polite"></span></div>
+    <p class="alt2"><a href="https://calendly.com/alna-insights">מעדיפים לקבוע שיחה? ←</a></p>
   </div>
 </section>
-<a class="btn btn-gold float" id="float" href="https://calendly.com/alna-insights">בואו נבחן תהליך אחד ←</a>
+<a class="btn btn-gold float" id="float" href="#contact">כתבו לנו ←</a>
 </main>
 <footer class="site">
   <div class="fgrid">
@@ -263,94 +269,75 @@ pause.onclick=()=>{paused=!paused;pause.setAttribute('aria-pressed',paused);paus
 reduce.addEventListener('change',start);
 start();
 
-const br=[['חסרות ידיים','גיוס או הקצאה מחדש'],['פער ידע','הדרכה ונוהל כתוב'],['סדרי עדיפויות שונים','הסכמה של ההנהלה על מה קודם'],['אחריות לא ברורה','הגדרה מי עושה מה ומתי']];
-const bwrap=document.getElementById('branches');
-bwrap.innerHTML=br.map(([c,f],i)=>`<button class="br" type="button" id="br${i}" style="--d:0"><span class="cause"><b>${c}</b></span><span class="arr" aria-hidden="true">←</span><span class="fix">${f}</span></button>`).join('');
-bwrap.addEventListener('click',e=>{const b=e.target.closest('.br');if(!b)return;bwrap.querySelectorAll('.br').forEach(x=>x.classList.toggle('on',x===b))});
-const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){bwrap.querySelectorAll('.br').forEach((b,i)=>setTimeout(()=>b.style.setProperty('--d',1),reduce.matches?0:i*160));io.disconnect()}})},{threshold:.3});
-io.observe(bwrap);
 
-const faq=[
- ['מה ALNA עושה בפועל?','בפועל אתם מקבלים תמונה אחת של תהליך שתקוע: מה קורה, למה, מה כדאי לשנות קודם ואיך תדעו שזה עבד. הממצאים וההמלצות מוצגים לכם בפגישה, ואתם מחליטים מה מיישמים ומי אחראי.'],
- ['האם צריך להטמיע מערכת חדשה בארגון?','לא כדי להתחיל. האבחון הממוקד נעשה בליווי מקצועי באמצעות ALNA. ההמשך נקבע לפי הצורך.'],
- ['כמה זמן ומעורבות נדרשים מאיתנו?','שאלון קצר למשתתפים, מסמכים קיימים, אשת קשר, שיחת מיקוד ופגישת ממצאים. עד 10 ימי עסקים מקבלת המידע שסוכם.'],
- ['מי מקבל את ההחלטות המקצועיות?','אנשי המקצוע והארגון. ALNA מחברת ומארגנת את המידע ומתעדת את ההחלטות. שיקול הדעת נשאר אצל האנשים.'],
- ['מה קורה אחרי האבחון?','מגדירים צעדים, אחריות ומדדים. אפשר להמשיך בליווי, לתעד את הביצוע ולבדוק מה השתנה.'],
- ['כמה זה עולה?','המחיר נקבע לפי התהליך, היקף העבודה והליווי. בשיחת ההיכרות נציג את האפשרויות והעלות, לפני שמתחילים.'],
- ['מי מלווה את התהליך?','יועצת מלווה: יועצת ארגונית או עובדת סוציאלית שמכירה עמותות מבפנים. היא עובדת עם המערכת, בוחנת את הממצאים יחד אתכם ומאשרת כל המלצה לפני שהיא מגיעה אליכם.'],
- ['במה ALNA שונה מדוח אבחון רגיל?','דוח רגיל נגמר כשהוא נמסר. ב-ALNA כל המלצה מגיעה עם מה שראינו אצלכם, מה שידוע מהמחקר ומה היא לא פותרת, ולצידה מדד הצלחה וקו אדום שמגדירים מראש. אחר כך חוזרים לבדוק: מה עבד, מה לא, ולאן ממשיכים. כך יש לכם גם בסיס מוכן לדיווח לתורמים ולבקשות מענק.'],
- ['איך מוגנות התשובות של הצוות?','השאלון לצוות אנונימי, ובדוח אין ציטוטים. ככה אנשים יכולים להגיד מה באמת קורה.']
-];
+
 const J=[
- ['מבינים','מה באמת קורה?','מחברים נתונים, מסמכים ושאלון קצר לצוות. השאלון אנונימי ובלי ציטוטים. ALNA מסמנת מה ידוע, מה רק נראה כך, ומה עוד חסר.',
+ ['מבינים','מה ידוע ומה עוד חסר?','הזמן מתחלק לשני חלקים: עד שהסיכום עובר לצוות המטפל, ועד שמישהו מתקשר לקבוע פגישה. עדיין צריך לבדוק כמה מהזמן הוא המתנה לתור פנוי.',
  `<div class="ah">מקורות שחוברו</div>
   <div class="srcs">
-   <div class="src an" style="--d:.1s"><span class="ic">XLS</span><b>אקסל פניות 2026</b><small>412 שורות</small><div class="pb"><i style="--w:100%"></i></div></div>
-   <div class="src an" style="--d:.5s"><span class="ic">PDF</span><b>נוהל קליטה</b><small>6 עמודים</small><div class="pb"><i style="--w:100%"></i></div></div>
-   <div class="src an" style="--d:.9s"><span class="ic q">שאלון</span><b>שאלון לצוות</b><small>14 מתוך 20 ענו · אנונימי</small><div class="pb"><i style="--w:70%"></i></div></div>
+   <div class="src an" style="--d:.1s"><span class="ic">XLS</span><b>רישום העברות</b><small>40 העברות ברבעון</small><div class="pb"><i style="--w:100%"></i></div></div>
+   <div class="src an" style="--d:.5s"><span class="ic">PDF</span><b>נוהל העברה</b><small>3 עמודים</small><div class="pb"><i style="--w:100%"></i></div></div>
+   <div class="src an" style="--d:.9s"><span class="ic q">שאלון</span><b>שאלון לצוות</b><small>16 מתוך 22 ענו · אנונימי</small><div class="pb"><i style="--w:73%"></i></div></div>
   </div>
   <div class="find an" style="--d:1.7s"><span class="fl">ממצא</span>
-   <div class="fx"><div class="big8"><b>8</b><span>/10</span></div><div><p>רשומות בלי תוכנית קשר עם מי שממתין לשירות</p><div class="jdots">${'<i></i>'.repeat(8)}<i class="ok"></i><i class="ok"></i></div></div></div>
-   <div class="ev3"><span class="k">ידוע · מהאקסל</span><span class="s">נראה כך · מהשאלון: אף אחד לא יודע מי אמור לחזור אליהם</span><span class="m">חסר · זמן המתנה לפי סוג פנייה</span></div>
+   <div class="fx"><div class="big8"><b>23</b><span> ימים</span></div><div><p>בממוצע, מההחלטה להעביר אדם לצוות המטפל ועד הפגישה הראשונה שם</p></div></div>
+   <div class="ev3"><span class="k">ידוע · מרישום ההעברות: הסיכום עובר בממוצע אחרי 9 ימים</span><span class="s">עלה בשאלון · לא ברור מי מתקשר לקבוע את הפגישה</span><span class="m">חסר · כמה מהזמן הוא המתנה לתור פנוי</span></div>
   </div>`],
- ['מחליטים','לא עוד המלצה מהבטן.','ALNA מציעה דרכי פעולה מתוך ספרייה מתועדת. לכל אחת: מה ראינו אצלכם, מה ידוע מהמחקר ומהשטח, ומה היא לא פותרת. היועצת המלווה ואתם בוחרים.',
- `<div class="ah">התאמה מספריית דרכי הפעולה</div>
-  <div class="opt top an" style="--d:.1s"><b>קשר קבוע עם ממתינים</b><span class="mt">מתאים לממצא</span><div class="mb"><i style="--w:90%"></i></div></div>
-  <div class="opt an" style="--d:.35s"><b>מסירת מידע בנקודת מעבר</b><span class="mt">מתאים חלקית</span><div class="mb"><i style="--w:52%"></i></div></div>
-  <div class="opt no an" style="--d:.6s"><b>גיוס עובדת נוספת</b><span class="mt">לא נתמך בנתונים שנבדקו</span><div class="mb"><i style="--w:14%"></i></div></div>
+ ['מחליטים','מה כדאי לנסות קודם?','הצוותים וההנהלה בוחרים לנסות סיכום קצר ביום ההחלטה ושיחת העברה בין שני הצוותים, קודם בצוות אחד.',
+ `<div class="ah">דרכי פעולה מהספרייה</div>
+  <div class="opt top an" style="--d:.1s"><b>שיחת העברה בין הצוות הקולט לצוות המטפל</b><span class="mt">מתאים לבדיקה</span></div>
+  <div class="opt an" style="--d:.35s"><b>תבנית סיכום קצרה שנשלחת ביום ההחלטה</b><span class="mt">מתאים לבדיקה</span></div>
+  <div class="opt no an" style="--d:.6s"><b>תוספת תקן לצוות המטפל</b><span class="mt">חסר מידע</span></div>
   <div class="det an" style="--d:1.1s">
-   <p><b>מה ידוע:</b> שירותים בבריטניה הגדירו קשר קבוע עם ממתינים: מי מתקשרת, מתי, ולאן פונים אם המצב מחמיר.</p>
-   <p class="jsm">חוזק הראיות: דיווחים מהשטח, לא ניסוי מבוקר. לכן מודדים אצלכם.</p>
-   <p class="jsm">מה זה לא פותר: זה לא מקצר את התור.</p>
-   <span class="stamp">✓ אושר על ידי היועצת המלווה</span>
+   <p><b>מה ידוע:</b> מעבר שבו הצוות הקולט מציג את האדם ישירות לצוות המטפל מתואר בשירותים רבים כדרך לצמצם נשירה בין שלבים.</p>
+   <p class="jsm">חוזק הראיות: בעיקר דיווחים מהשטח ומחקרי תצפית. לכן מודדים אצלכם.</p>
+   <p class="jsm">מה זה לא פותר: אם אין תור פנוי בצוות המטפל, ההמתנה תישאר.</p>
+   <span class="stamp">✓ נבחר יחד עם מי שמלווה את הארגון</span>
   </div>`],
- ['מיישמים','צעד קטן, עם בעלים.','תוכנית פעולה: מה עושים, מי אחראית ועד מתי. מתחילים בקטן, כדי לא להעמיס עוד על צוות עייף.',
- `<div class="ah">תוכנית פעולה · 4 משימות, לא יותר</div>
+ ['מיישמים','מי עושה מה?','רכזת הקליטה שולחת סיכום ביום ההחלטה. מנהלת הצוות המטפל מקיימת שיחת העברה קצרה, ובה כבר נקבעת הפגישה הראשונה.',
+ `<div class="ah">תוכנית פעולה · צוות אחד</div>
   <div class="tasks">
-   <div class="tk an done" style="--d:.1s"><span class="ck"></span><b>לקבוע ערוץ ומועד קשר לכל ממתין</b><span class="ow">רכזת קליטה</span><span class="wk">שבוע 1</span></div>
-   <div class="tk an done" style="--d:.45s"><span class="ck"></span><b>להגדיר אחראית וגיבוי</b><span class="ow">מנהלת השירות</span><span class="wk">שבוע 1</span></div>
-   <div class="tk an prog" style="--d:.8s"><span class="ck"></span><b>מספר למענה אנושי</b><span class="ow">עובדת סוציאלית</span><span class="wk">שבוע 2</span></div>
-   <div class="tk an" style="--d:1.15s"><span class="ck"></span><b>תזכורת קשר כל 14 יום</b><span class="ow">רכזת קליטה</span><span class="wk">שבוע 2</span></div>
+   <div class="tk an done" style="--d:.1s"><span class="ck"></span><b>לשלוח סיכום העברה ביום ההחלטה</b><span class="ow">רכזת הקליטה</span><span class="wk">שבוע 1</span></div>
+   <div class="tk an prog" style="--d:.45s"><span class="ck"></span><b>שיחת העברה של 10 דקות בין הצוותים</b><span class="ow">מנהלת הצוות המטפל</span><span class="wk">שבוע 2</span></div>
+   <div class="tk an" style="--d:.8s"><span class="ck"></span><b>לקבוע את הפגישה הראשונה כבר בשיחת ההעברה</b><span class="ow">הצוות המטפל</span><span class="wk">שבוע 2</span></div>
   </div>
-  <div class="tsum an" style="--d:1.6s"><div class="pb big"><i style="--w:50%"></i></div><span>2 מתוך 4 הושלמו</span></div>`],
- ['בודקים','יד על הדופק.','מדד הצלחה וקווים אדומים שהגדרתם מראש. חוזרים לבדוק אותם במועד שקבעתם. ובקרוב גם התראה כשמדד חוצה קו אדום.',
+  <div class="tsum an" style="--d:1.3s"><div class="pb big"><i style="--w:33%"></i></div><span>1 מתוך 3 הושלמו</span></div>`],
+ ['בודקים','מה השתנה עבור מי שעובר בין הצוותים?','אחרי רבעון בודקים כמה ימים עוברים עד הפגישה הראשונה, וכמה אנשים לא הגיעו אליה בכלל.',
  `<div class="dash">
-   <div class="chart an" style="--d:.1s"><div class="ah">ממתינים שקיבלו קשר כמו שסוכם</div>
-    <div class="plot">${[20,31,44,52,61,68,74,79].map((v,i)=>`<div class="col" style="--h:${v}%;--d2:${.2+i*.12}s"><i></i><em>${v}%</em></div>`).join('')}<div class="tgt"><span>יעד 70%</span></div></div>
-    <div class="xl">${[1,2,3,4,5,6,7,8].map(w=>`<span>ש${w}</span>`).join('')}</div>
+   <div class="chart an" style="--d:.1s"><div class="ah">ימים בממוצע עד הפגישה הראשונה · היעד שסוכם 14</div>
+    <div class="plot">${[23,19,15,12].map((v,i)=>`<div class="col" style="--h:${v*4}%;--d2:${.2+i*.15}s"><i></i><em>${v}</em></div>`).join('')}<div class="tgt" style="bottom:56%"></div></div>
+    <div class="xl">${['חודש 1','חודש 2','חודש 3','בדיקה'].map(w=>`<span>${w}</span>`).join('')}</div>
    </div>
    <div class="side">
-    <div class="gauge an" style="--d:.6s"><div class="ah">קו אדום · עומס הצוות</div><div class="gm"><i style="--w:27%"></i><span class="rl"></span></div><p>העומס עלה רק <b>4%</b>. הקו האדום: 10%. בטווח.</p></div>
-    <div class="alert an" style="--d:1.1s"><b>התראה כשקו אדום נחצה</b><span class="soon">בקרוב</span></div>
+    <div class="gauge an" style="--d:.6s"><div class="ah">לא הגיעו לפגישה הראשונה</div><p>ברבעון הקודם: <b>9</b>. ברבעון הזה: <b>4</b>.</p></div>
    </div>
   </div>`],
- ['לומדים','ההחלטה הבאה לא מתחילה מאפס.','מה עבד, מה לא ולמה, נשמר. ממנו נבנית ההחלטה הבאה, וגם הדיווח לתורמים ולקולות קוראים.',
- `<div class="ah">יומן החלטות · מחזור 1 נסגר</div>
+ ['לומדים','מה נחליט בפגישה הבאה?','אם הסיכום עובר בזמן והפגישה עדיין מתעכבת, נבדוק את זמינות התורים. אם הזמן התקצר, נבחן הרחבה לצוותים נוספים.',
+ `<div class="ah">סיכום פגישת ההמשך</div>
   <div class="res">
-   <div class="rt w an" style="--d:.1s"><small>עבד</small><b>79%</b><span>ממתינים עם קשר כמו שסוכם. בהתחלה: 20%</span></div>
-   <div class="rt n an" style="--d:.4s"><small>לא השתנה</small><b>אורך התור</b><span>כמו שנאמר מראש</span></div>
+   <div class="rt w an" style="--d:.1s"><small>השתפר</small><b>12 ימים</b><span>עד הפגישה הראשונה. בהתחלה: 23</span></div>
+   <div class="rt n an" style="--d:.4s"><small>לא השתנה</small><b>תורים פנויים</b><span>כמו שנאמר מראש</span></div>
    <div class="rt l an" style="--d:.7s"><small>נשמר</small><b>מה שנלמד</b><span>חוזר להחלטה הבאה</span></div>
   </div>
-  <div class="nxt an" style="--d:1.2s"><div><small>ההחלטה הבאה</small><b>לבדוק את הקיבולת בקליטה, עם 8 שבועות של נתונים ביד</b></div><button type="button" class="cyc" data-go="0">↻ פתיחת המחזור הבא</button></div>
-  <div class="rep an" style="--d:1.6s"><span class="doc" aria-hidden="true"><i></i><i></i><i></i></span><b>דוח התקדמות לתורמים ולהנהלה</b><span class="rdy">מוכן</span></div>`]
+  <div class="nxt an" style="--d:1.2s"><div><small>ההחלטה הבאה</small><b>להרחיב לשני צוותים נוספים, ולבדוק את זמינות התורים בצוות המטפל</b></div><button type="button" class="cyc" data-go="0">↻ חזרה לשלב הראשון</button></div>`]
 ];
 let ji=0;
 const jt=document.getElementById('jtabs');
 jt.innerHTML=J.map((s,i)=>`<button type="button" role="tab" id="jtab${i}" aria-controls="jpanel"><b>${i+1}</b>${s[0]}<span class="tf" aria-hidden="true"></span></button>`).join('');
 const je=document.getElementById('je'),jp=document.getElementById('jplay'),jpt=document.getElementById('jplayt'),jpr=document.getElementById('jprog'),jpanel=document.getElementById('jpanel');
-const jshow=i=>{ji=(i+J.length)%J.length;const s=J[ji];document.getElementById('jt').textContent=s[1];document.getElementById('js').innerHTML=s[2];je.classList.remove('go');je.innerHTML=s[3];document.getElementById('jcount').textContent=`שלב ${ji+1} מתוך ${J.length}`;document.querySelector('.syn').textContent=ji>2?'נתונים סינתטיים · המעקב בפיתוח':'נתונים סינתטיים';jt.querySelectorAll('button').forEach((b,k)=>{b.setAttribute('aria-selected',k===ji);b.classList.toggle('done',k<ji)});requestAnimationFrame(()=>requestAnimationFrame(()=>je.classList.add('go')))};
+const jshow=i=>{ji=(i+J.length)%J.length;const s=J[ji];document.getElementById('jt').textContent=s[1];document.getElementById('js').innerHTML=s[2];je.classList.remove('go');je.innerHTML=s[3];document.getElementById('jcount').textContent=`שלב ${ji+1} מתוך ${J.length}`;document.querySelector('.syn').textContent=ji>2?'נתונים בדויים · המחשה של פגישת ההמשך':'נתונים בדויים';jt.querySelectorAll('button').forEach((b,k)=>{b.setAttribute('aria-selected',k===ji);b.classList.toggle('done',k<ji)});requestAnimationFrame(()=>requestAnimationFrame(()=>je.classList.add('go')))};
 const STEP=6500;let auto=null;
 const bars=()=>[jpr,...jt.querySelectorAll('.tf')];
 const resetBars=()=>bars().forEach(b=>{b.style.transition='none';b.style.width='0'});
 const runBar=()=>{resetBars();const t=jt.children[ji].querySelector('.tf');requestAnimationFrame(()=>requestAnimationFrame(()=>[jpr,t].forEach(b=>{b.style.transition=`width ${STEP}ms linear`;b.style.width='100%'})))};
-const stop=()=>{clearInterval(auto);auto=null;jpanel.classList.remove('playing');jp.setAttribute('aria-pressed','false');jpt.textContent=ji===J.length-1?'לצפות שוב בדמו':'הפעלת הדמו';resetBars()};
-const startAuto=(user)=>{if(ji===J.length-1)ji=0;jshow(ji);jpanel.classList.add('playing');jp.setAttribute('aria-pressed','true');jpt.textContent='עצירת הדמו';runBar();
+const stop=()=>{clearInterval(auto);auto=null;jpanel.classList.remove('playing');jp.setAttribute('aria-pressed','false');jpt.textContent=ji===J.length-1?'לצפות שוב בהדגמה':'הפעלת ההדגמה';resetBars()};
+const startAuto=(user)=>{if(ji===J.length-1)ji=0;jshow(ji);jpanel.classList.add('playing');jp.setAttribute('aria-pressed','true');jpt.textContent='השהיה';runBar();
  const r=jpanel.getBoundingClientRect();if(user&&(r.top<0||r.bottom>innerHeight))document.getElementById('jtabs').scrollIntoView({behavior:'smooth',block:'start'});
  auto=setInterval(()=>{if(ji===J.length-1){stop();return}jshow(ji+1);runBar()},STEP)};
 jp.onclick=()=>{auto?stop():startAuto(true)};
-jt.addEventListener('click',e=>{const b=e.target.closest('button');if(b){const n=[...jt.children].indexOf(b);stop();jshow(n);jpt.textContent='הפעלת הדמו'}});
-document.getElementById('jprev').onclick=()=>{stop();jshow(ji-1);jpt.textContent='הפעלת הדמו'};document.getElementById('jnext').onclick=()=>{stop();jshow(ji+1);jpt.textContent='הפעלת הדמו'};
-je.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){stop();jshow(+b.dataset.go);jpt.textContent='הפעלת הדמו';jt.scrollIntoView({behavior:'smooth',block:'start'})}});
+jt.addEventListener('click',e=>{const b=e.target.closest('button');if(b){const n=[...jt.children].indexOf(b);stop();jshow(n);jpt.textContent='הפעלת ההדגמה'}});
+document.getElementById('jprev').onclick=()=>{stop();jshow(ji-1);jpt.textContent='הפעלת ההדגמה'};document.getElementById('jnext').onclick=()=>{stop();jshow(ji+1);jpt.textContent='הפעלת ההדגמה'};
+je.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){stop();jshow(+b.dataset.go);jpt.textContent='הפעלת ההדגמה';jt.scrollIntoView({behavior:'smooth',block:'start'})}});
 jt.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){stop();jshow(ji+1);jt.children[ji].focus()}if(e.key==='ArrowRight'){stop();jshow(ji-1);jt.children[ji].focus()}});
 jshow(0);
 /* the demo starts by itself the first time the section is seen, unless the visitor prefers reduced motion */
@@ -360,7 +347,7 @@ if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduc
 const fl=document.getElementById('float'),hero=document.querySelector('.hero'),fin=document.querySelector('.final');
 const vis=new Map();
 const fo=new IntersectionObserver(es=>{es.forEach(en=>vis.set(en.target,en.isIntersecting));fl.classList.toggle('show',!vis.get(hero)&&!vis.get(fin)&&![...document.querySelectorAll('.sectcta')].some(s=>vis.get(s)))},{threshold:0});
-fo.observe(hero);fo.observe(fin);document.querySelectorAll('.sectcta').forEach(s=>{fo.observe(s)});
+fo.observe(hero);fo.observe(fin);const cb=document.getElementById('copyaddr'),cs=document.getElementById('copied');cb.onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText('hello@alnasystems.com').then(()=>{cs.textContent='הכתובת הועתקה'},()=>{cs.textContent='אפשר לסמן ולהעתיק את הכתובת'})};document.querySelectorAll('.sectcta').forEach(s=>{fo.observe(s)});
 }
 </script>
 <script>
@@ -370,13 +357,13 @@ hd.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{hd.class
 addEventListener('keydown',e=>{if(e.key==='Escape'&&hd.classList.contains('open')){hd.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.focus()}});
 const sc=()=>hd.classList.toggle('scrolled',scrollY>10);addEventListener('scroll',sc,{passive:true});sc();}
 </script><!-- ============ COOKIE CONSENT ============ -->
-<div id="cookie-consent-banner" role="region" aria-label="הודעת עוגיות" style="display:none;position:fixed;bottom:0;right:0;left:0;z-index:90;background:#214669;color:#FAF8F2;padding:18px 24px;box-shadow:0 -10px 30px rgba(0,0,0,.25);flex-direction:column;gap:14px;align-items:center;text-align:center">
+<div id="cookie-consent-banner" role="region" aria-label="הודעת עוגיות" style="display:none;position:fixed;bottom:0;right:0;left:0;z-index:90;background:#182D57;color:#FCF6EA;padding:18px 24px;box-shadow:0 -10px 30px rgba(0,0,0,.25);flex-direction:column;gap:14px;align-items:center;text-align:center">
   <div style="max-width:760px;font-size:14.5px;line-height:1.6;color:#dfe4e9">
-    האתר משתמש בעוגיות אנליטיות כדי להבין כיצד משתמשים באתר ולשפר אותו. ניתן לאשר או לדחות את השימוש בהן. פרטים נוספים ב<a href="privacy-policy.html" style="color:#D4A017;text-decoration:underline">מדיניות הפרטיות</a>.
+    האתר משתמש בעוגיות אנליטיות כדי להבין כיצד משתמשים באתר ולשפר אותו. ניתן לאשר או לדחות את השימוש בהן. פרטים נוספים ב<a href="privacy-policy.html" style="color:#D4A653;text-decoration:underline">מדיניות הפרטיות</a>.
   </div>
   <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center">
-    <button id="cookie-accept" type="button" style="background:#D4A017;color:#214669;font-weight:700;font-size:14.5px;padding:10px 26px;border-radius:7px;border:none;cursor:pointer">מאשר/ת</button>
-    <button id="cookie-decline" type="button" style="background:transparent;color:#FAF8F2;font-weight:600;font-size:14.5px;padding:10px 26px;border-radius:7px;border:1px solid rgba(245,241,234,.35);cursor:pointer">דוחה</button>
+    <button id="cookie-accept" type="button" style="background:#E6B858;color:#182D57;font-weight:700;font-size:14.5px;padding:10px 26px;border-radius:7px;border:none;cursor:pointer">מאשר/ת</button>
+    <button id="cookie-decline" type="button" style="background:transparent;color:#FCF6EA;font-weight:600;font-size:14.5px;padding:10px 26px;border-radius:7px;border:1px solid rgba(245,241,234,.35);cursor:pointer">דוחה</button>
   </div>
 </div>
 

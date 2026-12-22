@@ -42,16 +42,16 @@
 /* VOICE  occasion: a confident, warm landing page for managers of care and welfare NGOs
    IDEA   two streams (cool numbers, warm voices of the team) that meet in one gold point: the insight
    PICTURE hero animation: scattered data chips and speech bubbles converge into one gold insight card
-   COLOURS: official ALNA brand kit (blue #214669, gold #D4A017, cream #FAF8F2, white).
+   COLOURS: official ALNA brand kit (blue #182D57, gold #D4A653, cream #FCF6EA, white).
    TYPE   Heebo for titles and text (her choice, 11.12)
    LAYOUT laptop: text start / picture end in a full-bleed ink band; phone: title, picture, buttons */
 /* ALNA brand palette, official kit 03.12.2026 (brand/official-kit/palette).
-   Four brand colors: blue #214669, gold #D4A017, cream #FAF8F2, white #FFFFFF.
-   Helper shades taken from the kit's own guide page: muted text #526172, gold for text #7F600D, borders #EAE6DF / #DCCBB3.
+   Four brand colors: blue #182D57, gold #D4A653, cream #FCF6EA, white #FFFFFF.
+   Helper shades taken from the kit's own guide page: muted text #56637C, gold for text #856021, borders #E6E8F0 / #D4D9E6.
    Everything else on the site is a tint of these. Light theme only. */
 :root{color-scheme:light;
---blue:#214669;--gold:#D4A017;--cream:#FAF8F2;--white:#FFFFFF;
---muted:#526172;--goldtext:#7F600D;--line:#EAE6DF;--line2:#DCCBB3;
+--blue:#182D57;--gold:#E6B858;--cream:#FCF6EA;--white:#FFFFFF;
+--muted:#56637C;--goldtext:#856021;--line:#E6E8F0;--line2:#D4D9E6;
 --paper:var(--cream);--card:var(--white);--ink:var(--blue);--deep:var(--blue);--goldink:var(--blue);
 --soft:color-mix(in srgb,#fff 78%,var(--blue));
 --data:color-mix(in srgb,var(--blue) 45%,#fff);--team:var(--gold);--teamink:var(--goldtext)}
@@ -449,6 +449,6 @@ footer.site .fbot span{display:flex;flex-wrap:wrap;gap:16px}
 .hero h1 span{color:var(--blue)}
 .hero h1 mark{color:inherit;background:linear-gradient(transparent 68%,color-mix(in srgb,var(--gold) 55%,transparent) 68% 92%,transparent 92%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .08em}
 
-#library .libintro{font-size:18px;line-height:1.75;color:#526172;max-width:760px;margin:0 0 28px}
+#library .libintro{font-size:18px;line-height:1.75;color:#56637C;max-width:760px;margin:0 0 28px}
 #library .libmore{margin-top:22px;font-weight:700}
-#library .libmore a{color:#7F600D;text-decoration:none;border-bottom:2px solid #D4A017}
+#library .libmore a{color:#856021;text-decoration:none;border-bottom:2px solid #D4A653}

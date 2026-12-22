@@ -1,0 +1,17 @@
+/* Palette R2 · 22.12 · ink and indigo blue, warm gold. Shared by consultants.html and index.html.
+   Loaded after home-r2.css. Logo files are not changed. System alert colours are not touched. */
+:root{
+--blue:#182D57;--indigo:#344F92;--body:#42506A;--muted:#56637C;
+--gold:#E6B858;--goldink:#17284B;--accent:#D4A653;--goldtext:#856021;
+--cream:#FCF6EA;--row:#F6F7FC;--halo:#E6EAFA;
+--card:#FFFFFF;--line:#E6E8F0;--line2:#D4D9E6;
+--team:var(--accent);--teamink:var(--goldtext)}
+body{color:var(--body)}
+:where(.hero,.band:not(.loop)) :is(h1,h2,h3){color:var(--blue)}
+.hero h1 span{color:var(--indigo)}
+.eyebrow{color:var(--goldtext)}
+.navc{color:var(--goldtext)}
+.mbtn{background:var(--blue);border-color:var(--blue)}
+.mbtn i{background:#fff}
+.btn-gold{background:var(--gold);color:var(--goldink)}
+.step:last-child{background:var(--gold);border-color:var(--gold)}

@@ -44,13 +44,13 @@
 }
 
 :root {
-  --navy: #214669;
-  --navy-light: #214669;
-  --gold: #D4A017;
-  --gold-dark: #7f600d;
-  --cream: #FAF8F2;
-  --tan: #DCCBB3;
-  --neutral: #EAE6DF;
+  --navy: #182D57;
+  --navy-light: #182D57;
+  --gold: #E6B858;
+  --gold-dark: #856021;
+  --cream: #FCF6EA;
+  --tan: #D4D9E6;
+  --neutral: #E6E8F0;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -173,8 +173,8 @@ a:focus-visible, button:focus-visible {
 }
 .language-menu summary::-webkit-details-marker { display: none; }
 .language-menu summary::marker { content: ""; }
-.language-menu summary:focus-visible { outline: 3px solid rgba(212,160,23,.42); outline-offset: 2px; }
-.language-menu-chevron { font-size: 11px; color: #7f600d; transition: transform .18s ease; }
+.language-menu summary:focus-visible { outline: 3px solid rgba(212,166,83,.42); outline-offset: 2px; }
+.language-menu-chevron { font-size: 11px; color: #856021; transition: transform .18s ease; }
 .language-menu[open] .language-menu-chevron { transform: rotate(180deg); }
 .language-menu-panel {
   position: absolute; z-index: 80; top: calc(100% + 8px); inset-inline-end: 0;
@@ -188,9 +188,9 @@ a:focus-visible, button:focus-visible {
   color: #273545 !important; border-radius: 7px; font-size: 14px !important;
   font-weight: 600 !important; line-height: 1.25; white-space: nowrap;
 }
-a.language-option:hover { background: #FAF8F2; color: #214669 !important; }
-.language-option.is-current { background: #FAF8F2; color: #214669 !important; }
-.language-check { color: #7f600d; font-weight: 800; }
+a.language-option:hover { background: #FCF6EA; color: #182D57 !important; }
+.language-option.is-current { background: #FCF6EA; color: #182D57 !important; }
+.language-check { color: #856021; font-weight: 800; }
 
 /* ---- mobile navigation ---- */
 .mobile-menu-toggle {
@@ -254,12 +254,12 @@ a.language-option:hover { background: #FAF8F2; color: #214669 !important; }
   font-size: 15px;
   font-weight: 600;
 }
-.mobile-nav-links .nav-link:hover { background: #EAE6DF; }
+.mobile-nav-links .nav-link:hover { background: #E6E8F0; }
 .mobile-nav-links .nav-link:focus-visible,
 .mobile-nav-cta:focus-visible {
   outline: 2px solid var(--gold);
   outline-offset: 2px;
-  background: #EAE6DF;
+  background: #E6E8F0;
 }
 .mobile-nav-cta {
   display: none;
