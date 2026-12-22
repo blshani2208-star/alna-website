@@ -18,7 +18,7 @@
                       },
                       {
                           "source":  "/en/sample-report.html",
-                          "destination":  "/sample-report-r04.html",
+                          "destination":  "/en/sample-report-r04.html",
                           "permanent":  true
                       },
                       {
@@ -204,6 +204,11 @@
                       {
                           "source":  "/en/process-improvement",
                           "destination":  "/en/process-improvement.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/en/sample-report-r04",
+                          "destination":  "/en/sample-report-r04.html",
                           "permanent":  true
                       },
                       {
