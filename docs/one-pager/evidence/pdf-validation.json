@@ -1,0 +1,36 @@
+{
+  "pages": 1,
+  "pageSize": [
+    595.276,
+    841.89
+  ],
+  "language": "he-IL",
+  "heeboEmbedded": [
+    {
+      "name": "/AAAAAA+Heebo-Regular",
+      "embedded": true
+    },
+    {
+      "name": "/AAAAAA+Heebo-Medium",
+      "embedded": true
+    }
+  ],
+  "originalAssetsFontsPreserved": {
+    "assets\\founder.jpg": true,
+    "assets\\logo-wordmark.png": true,
+    "fonts\\Heebo.ttf": true,
+    "fonts\\HeeboMedium.ttf": true
+  },
+  "links": [
+    "https://calendly.com/alna-insights",
+    "https://alnasystems.com/",
+    "mailto:alna.insights@gmail.com"
+  ],
+  "pdfSha256": "9254a6772f14dda1f39b56ca283dac50915183b3f05b434a0dc936054834903c",
+  "renderedBy": [
+    "PDFium",
+    "Poppler"
+  ],
+  "visualInspection": "PASS; RTL, spacing, no clipping or overlap",
+  "reviewOnly": true
+}

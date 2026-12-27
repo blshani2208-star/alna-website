@@ -1,18 +1,12 @@
 {
-  "approvedBy": "User",
-  "approvalDate": "2026-12-08",
-  "pdf": "ALNA-One-Pager-HE.pdf",
-  "pdfSha256": "6ef3fc273986066ef23b83d430ec78e21166328b977424cded7f9be6e3e05b92",
-  "source": "build.py",
-  "language": "he-IL",
+  "status": "PENDING_USER_REVIEW",
+  "approved": false,
+  "pdfSha256": "9254a6772f14dda1f39b56ca283dac50915183b3f05b434a0dc936054834903c",
   "pages": 1,
-  "words": 235,
-  "branding": {
-    "blue": "#214669",
-    "cream": "#FAF8F2",
-    "gold": "#D4A017"
-  },
-  "reviewedArtifact": "C:\\ALNA-Work\\artifacts\\ALNA-ONE-PAGER-FINAL-REVIEW-R01-20261208",
-  "sent": false,
-  "websiteContentChanged": false
+  "previousApprovedPdfSha256": "6ef3fc273986066ef23b83d430ec78e21166328b977424cded7f9be6e3e05b92",
+  "previousApprovedMain": "cfc3487a9551ad7240b19cc9276f1e763bddf791",
+  "heroApprovedByUser": true,
+  "heroReviewCommit": "8577f75996955cdcddf7fbf185b43b706a8a689a",
+  "heroNotPublished": true,
+  "sent": false
 }
