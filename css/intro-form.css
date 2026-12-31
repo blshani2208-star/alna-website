@@ -36,3 +36,7 @@
 .final .thanks p{color:var(--body);margin:10px auto 22px}
 .final .thanks:focus{outline:none}
 @media(max-width:600px){.intro .pair{grid-template-columns:minmax(0,1fr)}.intro .send .btn{width:100%;justify-content:center}}
+.final h1{color:#fff;font-size:clamp(34px,5vw,56px)}
+.final .other{margin-top:18px}
+.final .other a{color:var(--gold);font-weight:700}
+.final .go{margin-top:26px}
