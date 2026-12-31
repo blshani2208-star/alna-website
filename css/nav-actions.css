@@ -1,16 +1,20 @@
-/* Top navigation: organizations write to us, consultants sign in or sign up */
-html body header.top nav .nav-pro{display:inline-flex;align-items:center;gap:14px;padding:4px 4px 4px 4px;padding-inline-start:16px;border:1.5px solid #182D57;border-radius:999px;white-space:nowrap}
-html body header.top nav a.nav-login{font-weight:700}
-html body header.top nav a.nav-register{display:inline-flex;align-items:center;justify-content:center;min-height:34px;box-sizing:border-box;padding:2px 16px;border-radius:999px;background:#182D57;color:#fff;font-weight:700;white-space:nowrap;text-decoration:none}
-html body header.top nav a.nav-register:hover{background:#344F92;color:#fff}
-html body header.top nav a:focus-visible{outline:3px solid #E6B858;outline-offset:3px;border-radius:6px}
-html body header.top>.btn{white-space:nowrap}
-@media(min-width:1241px){html body header.top{flex-wrap:nowrap;gap:16px;padding-inline:max(3vw,16px)}html body header.top nav{flex-wrap:nowrap;align-items:center;gap:clamp(13px,1.35vw,24px);margin-inline-start:auto}html body header.top nav a{font-size:clamp(15px,1.15vw,16px);white-space:nowrap}
-/* The consultants page already has a gold sign up button in the header */
-html body header.top:has(>.btn[href*="consultant-signup"]) nav a.nav-register{display:none}html body header.top:has(>.btn[href*="consultant-signup"]) nav .nav-pro{padding-inline-end:16px;min-height:34px}}
-/* Up to this width the links move into the menu button, and the way for organizations stays in sight */
-@media(max-width:1240px){html body header.top .mbtn{display:inline-flex;order:3}html body header.top nav{display:none!important;position:absolute;top:100%;inset-inline:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:4px max(5vw,16px) 16px;box-shadow:0 14px 28px rgb(33 70 105 / .14)}html body header.top.open nav{display:flex!important}html body header.top nav a{padding:13px 0;border-top:1px solid #E1E5EE;font-size:18px}
-html body header.top>.btn{margin-inline-start:auto}html body header.top>.btn.org{display:inline-flex}
-html body header.top nav .nav-pro{display:grid;grid-template-columns:1fr 1fr;gap:10px;border:0;border-top:1px solid #E1E5EE;border-radius:0;padding:0 0 4px}html body header.top nav .nav-pro .navc{grid-column:1/-1;border-top:0;padding-bottom:4px}
-html body header.top nav a.nav-login,html body header.top nav a.nav-register{display:flex;align-items:center;justify-content:center;min-height:46px;padding:0 16px;border:1.5px solid #182D57;border-radius:999px}}
-@media(max-width:640px){html body header.top{gap:10px}html body header.top>.btn.org{font-size:15px;padding:0 16px;min-height:44px}html body header.top>.btn.org .for{display:none}}
+/* Top of every page: organizations go to the short questions, consultants sign up, everyone with an account signs in */
+html body header.top .ways{display:flex;align-items:center;gap:10px;margin-inline-start:auto}
+html body header.top .way{display:inline-flex;align-items:center;justify-content:center;gap:5px;box-sizing:border-box;min-height:44px;padding:0 16px;border:1.5px solid transparent;border-radius:999px;font:700 15px/1.2 Heebo,Arial,sans-serif;white-space:nowrap;text-decoration:none;opacity:1}
+html body header.top .way-org{background:#E6B858;color:#182D57}html body header.top .way-org:hover{background:#D4A653;color:#182D57}
+html body header.top .way-up{background:#182D57;color:#fff}html body header.top .way-up:hover{background:#344F92;color:#fff}
+html body header.top .way-in{border-color:#182D57;background:#fff;color:#182D57}html body header.top .way-in:hover{background:#FCF6EA}
+html body header.top .way-pro{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;padding-inline:16px 3px;gap:12px;border:1.5px solid #182D57;border-radius:999px;background:#fff}
+html body header.top .way-pro>a:first-child{font:700 15px/1.2 Heebo,Arial,sans-serif;color:#182D57;text-decoration:none;white-space:nowrap;padding:12px 0}
+html body header.top .way-pro .way-up{min-height:35px}
+html body header.top a:focus-visible{outline:3px solid #E6B858;outline-offset:3px}html body header.top .way-org:focus-visible{outline-color:#182D57}
+html body header.top .menu-way{display:none}
+@media(min-width:1301px){html body header.top{flex-wrap:nowrap;gap:16px;padding-inline:max(2.4vw,16px)}html body header.top nav{flex-wrap:nowrap;align-items:center;gap:clamp(12px,1.25vw,24px);margin-inline-start:auto}html body header.top nav a{font-size:15.5px;white-space:nowrap}html body header.top .ways{margin-inline-start:0}}
+/* Up to this width the page links move into the menu button; the ways stay in sight as long as they fit */
+@media(max-width:1300px){html body header.top{gap:12px}html body header.top .mbtn{display:inline-flex;flex:none}html body header.top nav{display:none!important;position:absolute;top:100%;inset-inline:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;max-height:calc(100dvh - 84px);overflow:auto;padding:4px max(5vw,16px) 20px;box-shadow:0 14px 28px rgb(33 70 105 / .14)}html body header.top.open nav{display:flex!important}html body header.top nav>a{padding:11px 0;border-top:1px solid #E1E5EE;font-size:18px}}
+@media(max-width:900px){html body header.top .ways .way-pro{display:none}
+html body header.top .menu-way{display:block;order:-1;padding:14px 0;border-top:1px solid #E1E5EE}html body header.top .menu-way:first-of-type{border-top:0}
+html body header.top .menu-way p{margin:0 0 10px;font-size:16px;line-height:1.45;color:#3E4A66}html body header.top .menu-way .mw-h{margin:0 0 2px;font-size:18px;font-weight:700;color:#182D57}
+html body header.top .menu-way .way{display:flex;width:100%;min-height:48px;font-size:17px}html body header.top .menu-way .mw-more{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0;border:0;font-size:16px;text-decoration:underline}}
+@media(max-width:640px){html body header.top .ways .way-org{display:none}}
+@media print{html body header.top .ways{display:none}}
