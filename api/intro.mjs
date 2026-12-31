@@ -63,7 +63,7 @@ function tooMany(address, now) {
 export async function POST(request) {
   const preview = process.env.VERCEL_ENV === 'preview' && process.env.VERCEL_URL ? 'https://' + process.env.VERCEL_URL : null;
   const origin = request.headers.get('origin');
-  if (!ORIGINS.has(origin) && origin !== preview && origin !== process.env.ALNA_LOCAL_ORIGIN) return answer(403, 'NOT_FROM_THE_SITE');
+  if (!origin || !ORIGINS.has(origin) && origin !== preview && origin !== process.env.ALNA_LOCAL_ORIGIN) return answer(403, 'NOT_FROM_THE_SITE');
   if (!/^application\/json\b/i.test(request.headers.get('content-type') ?? '')) return answer(400, 'NOT_VALID');
   let body;
   try {
