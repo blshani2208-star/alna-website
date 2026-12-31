@@ -1,0 +1,10 @@
+/* Sign in and sign up in the top navigation */
+html body header.top nav a.nav-register{display:inline-flex;align-items:center;justify-content:center;min-height:38px;box-sizing:border-box;padding:4px 16px;border:1.5px solid #182D57;border-radius:999px;color:#182D57;font-weight:700;white-space:nowrap;text-decoration:none}
+html body header.top nav a.nav-register:hover{background:#182D57;color:#fff}
+html body header.top nav a.nav-register:focus-visible{outline:3px solid #E6B858;outline-offset:3px}
+@media(max-width:900px){html body header.top nav a.nav-register{margin-top:10px;min-height:46px;border-color:#E6B858;background:#E6B858;color:#17284B}}
+/* Middle widths: one row, and the page's own gold button gives its place to sign up */
+@media(min-width:901px) and (max-width:1330px){html body header.top{flex-wrap:nowrap;gap:14px}html body header.top nav{flex-wrap:nowrap;gap:clamp(8px,1.3vw,18px);margin-inline-start:auto}html body header.top nav a{font-size:clamp(14px,1.45vw,16px);white-space:nowrap}html body header.top nav a.nav-register{padding-inline:12px}html body header.top>.btn{display:none}}
+@media(min-width:901px){html body header.top nav{align-items:center}}
+/* The consultants page already has a gold sign up button in the header */
+@media(min-width:1331px){html body header.top:has(>.btn[href*="consultant-signup"]) nav a.nav-register{display:none}}
